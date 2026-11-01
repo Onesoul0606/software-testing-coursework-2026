@@ -1,0 +1,72 @@
+{
+  "python": "3.11.17 (main, Oct  1 2026, 14:32:31) [GCC 13.3.0]",
+  "executable": "/opt/hostedtoolcache/Python/3.11.17/x64/bin/python",
+  "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+  "os": "posix",
+  "sources": {
+    "tests/ci/run_suite.py": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/ci/run_suite.py",
+      "bytes": 13427,
+      "sha256": "f49de0d446eec4149b1b8da4e398a9dbd306113fd020b8cbedf475e2617feaf5"
+    },
+    "tests/integration/test_coursework_routes.py": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/integration/test_coursework_routes.py",
+      "bytes": 25750,
+      "sha256": "6025a949c8066daf8e07ece9cb3fa02e005bd35e2a6deae06a82e286ce2d7a7b"
+    },
+    "tests/integration/route_reference.py": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/integration/route_reference.py",
+      "bytes": 8552,
+      "sha256": "49a08c4a5928a1898553180ade3a371f7b281c6bc36071e307612d7908163e50"
+    },
+    "tests/integration/ilp_fixture.py": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/integration/ilp_fixture.py",
+      "bytes": 8501,
+      "sha256": "cd17233487a6b3c1b2e2f9bb728e002e6c7cbb64e7e681f5adf90d3c9293e5b1"
+    },
+    "drone-service/pom.xml": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/drone-service/pom.xml",
+      "bytes": 2108,
+      "sha256": "504dfd5bd2db698828210ef7146657476f5c21cc984d14cd87c81857bc9eb5ef"
+    },
+    "area-editor-service/pom.xml": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/area-editor-service/pom.xml",
+      "bytes": 1708,
+      "sha256": "172c2b5dfc77d30caf7adae66210b04d33e19e0b00641ae38e645fc8338d1f7e"
+    },
+    "frontend/package-lock.json": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/frontend/package-lock.json",
+      "bytes": 130368,
+      "sha256": "b77fb220e04f09a0ad47b0f9d2b9d82634071f0f1284591fc19bad7de8f222f1"
+    }
+  },
+  "jars": {
+    "drone-service": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/drone-service/target/ilp_submission_2-0.0.1-SNAPSHOT.jar",
+      "bytes": 25268158,
+      "sha256": "2ee55cc7a15676dfa04bbce913dfce931ace3dddcfb33117337882865f81e535"
+    },
+    "area-editor-service": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/area-editor-service/target/ilp_submission_3-0.0.1-SNAPSHOT.jar",
+      "bytes": 21045078,
+      "sha256": "9105194e02ca7e3b55c8b85a8a4b4c59c55d1aaa76dcac9f43ad069118749d41"
+    }
+  },
+  "java": {
+    "executable": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "selected_from": "JAVA_HOME",
+    "java_home_env": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64",
+    "java_home_property": "/usr/lib/jvm/temurin-21-jdk-amd64",
+    "settings": "Property settings:\n    file.encoding = UTF-8\n    file.separator = /\n    java.class.path = \n    java.class.version = 65.0\n    java.home = /usr/lib/jvm/temurin-21-jdk-amd64\n    java.io.tmpdir = /tmp\n    java.library.path = /opt/hostedtoolcache/Python/3.11.17/x64/lib\n        /usr/java/packages/lib\n        /usr/lib64\n        /lib64\n        /lib\n        /usr/lib\n    java.runtime.name = OpenJDK Runtime Environment\n    java.runtime.version = 21.0.13+9-LTS\n    java.specification.name = Java Platform API Specification\n    java.specification.vendor = Oracle Corporation\n    java.specification.version = 21\n    java.vendor = Eclipse Adoptium\n    java.vendor.url = https://adoptium.net/\n    java.vendor.url.bug = https://github.com/adoptium/adoptium-support/issues\n    java.vendor.version = Temurin-21.0.13+9\n    java.version = 21.0.13\n    java.version.date = 2026-10-20\n    java.vm.compressedOopsMode = 32-bit\n    java.vm.info = mixed mode, sharing\n    java.vm.name = OpenJDK 64-Bit Server VM\n    java.vm.specification.name = Java Virtual Machine Specification\n    java.vm.specification.vendor = Oracle Corporation\n    java.vm.specification.version = 21\n    java.vm.vendor = Eclipse Adoptium\n    java.vm.version = 21.0.13+9-LTS\n    jdk.debug = release\n    line.separator = \\n \n    native.encoding = UTF-8\n    os.arch = amd64\n    os.name = Linux\n    os.version = 7.0.0-1017-azure\n    path.separator = :\n    stderr.encoding = UTF-8\n    stdout.encoding = UTF-8\n    sun.arch.data.model = 64\n    sun.boot.library.path = /usr/lib/jvm/temurin-21-jdk-amd64/lib\n    sun.cpu.endian = little\n    sun.io.unicode.encoding = UnicodeLittle\n    sun.java.launcher = SUN_STANDARD\n    sun.jnu.encoding = UTF-8\n    sun.management.compiler = HotSpot 64-Bit Tiered Compilers\n    user.dir = /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026\n    user.home = /home/runner\n    user.language = en\n    user.name = runner\n\nopenjdk version \"21.0.13\" 2026-10-20 LTS\nOpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)\n",
+    "notes": []
+  },
+  "java_binary": {
+    "path": "/usr/lib/jvm/temurin-21-jdk-amd64/bin/java",
+    "bytes": 12328,
+    "sha256": "9cad3f2620d3ef2ed10b26f922af7e773d54fdaa05f615d6d6df014f3fec4155"
+  },
+  "node": {
+    "executable": "/opt/hostedtoolcache/node/22.23.4/x64/bin/node",
+    "version": "v22.23.4"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schema": "st-unittest-gate-v1",
+  "suite": "coursework-http",
+  "run_id": "coursework-http",
+  "started_utc": "2026-11-01T00:49:44.395656+00:00",
+  "finished_utc": "2026-11-01T00:50:12.539027+00:00",
+  "elapsed_seconds": 28.143364219999995,
+  "git": {
+    "head": {
+      "exit": 0,
+      "value": "9abc9a410139b04e6ca3cb27753f06729c50cf32\n"
+    },
+    "status": {
+      "exit": 0,
+      "value": ""
+    }
+  },
+  "command": [
+    "/opt/hostedtoolcache/Python/3.11.17/x64/bin/python",
+    "-B",
+    "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/ci/run_suite.py",
+    "--suite",
+    "coursework-http",
+    "--output",
+    "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.build/ci/lo53/41258347505-1/coursework-http",
+    "--timeout",
+    "300",
+    "--worker"
+  ],
+  "worker_pid": 3385,
+  "worker_exit": 0,
+  "gate_exit": 0,
+  "status": "PASS",
+  "boundary": null,
+  "forced_cleanup": null,
+  "evidence_error": null,
+  "runner": {
+    "status": "PASS",
+    "gate_exit_code": 0,
+    "started_utc": "2026-11-01T00:49:44.630771+00:00",
+    "finished_utc": "2026-11-01T00:50:12.498390+00:00",
+    "discovery": {
+      "pattern": "test_coursework_routes.py",
+      "minimum_tests": 11,
+      "discovered": 11,
+      "inventory": [
+        "test_coursework_routes.CourseworkRouteTests.test_cw_actual_read_timeout_refuses_before_fixture_body_is_released",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_distinct_drones_have_exclusive_temperature_eligibility",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_editor_fault_boundary_is_explicitly_substituted",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_empty_dispatch_separates_received_requests_from_unavailable_sources",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_enclosed_clear_start_refuses_incomplete_outward_connection",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_multiple_deliveries_in_one_entry",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_original_thin_zone_is_retained_with_colliding_editor_id",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_separate_entries_with_same_drone_id",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_single_route_dynamic_thin_area_and_rejected_update",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_targeted_ilp_faults_reach_restrictions_after_healthy_prerequisites",
+        "test_coursework_routes.CourseworkRouteTests.test_cw_two_valid_empty_sources_still_return_a_complete_nonempty_route"
+      ],
+      "import_errors": []
+    },
+    "counts": {
+      "discovered": 11,
+      "started": 11,
+      "executed_non_skipped": 11,
+      "passed": 11,
+      "failed": 0,
+      "errored": 0,
+      "skipped": 0,
+      "unfinished": 0,
+      "unittest_failure_events": 0,
+      "unittest_error_events": 0,
+      "unittest_skip_events": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0
+    },
+    "methods": {
+      "test_coursework_routes.CourseworkRouteTests.test_cw_actual_read_timeout_refuses_before_fixture_body_is_released": {
+        "started_utc": "2026-11-01T00:49:54.509042+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:05.890625+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_distinct_drones_have_exclusive_temperature_eligibility": {
+        "started_utc": "2026-11-01T00:50:05.890664+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:05.975124+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_editor_fault_boundary_is_explicitly_substituted": {
+        "started_utc": "2026-11-01T00:50:05.975154+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:06.148177+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_empty_dispatch_separates_received_requests_from_unavailable_sources": {
+        "started_utc": "2026-11-01T00:50:06.148206+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:11.450080+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_enclosed_clear_start_refuses_incomplete_outward_connection": {
+        "started_utc": "2026-11-01T00:50:11.450124+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:11.582703+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_multiple_deliveries_in_one_entry": {
+        "started_utc": "2026-11-01T00:50:11.582743+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:11.629859+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_original_thin_zone_is_retained_with_colliding_editor_id": {
+        "started_utc": "2026-11-01T00:50:11.629890+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:11.813856+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_separate_entries_with_same_drone_id": {
+        "started_utc": "2026-11-01T00:50:11.813904+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:11.897514+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_single_route_dynamic_thin_area_and_rejected_update": {
+        "started_utc": "2026-11-01T00:50:11.897550+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:12.115473+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_targeted_ilp_faults_reach_restrictions_after_healthy_prerequisites": {
+        "started_utc": "2026-11-01T00:50:12.115505+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:12.223582+00:00"
+      },
+      "test_coursework_routes.CourseworkRouteTests.test_cw_two_valid_empty_sources_still_return_a_complete_nonempty_route": {
+        "started_utc": "2026-11-01T00:50:12.223604+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-01T00:50:12.258139+00:00"
+      }
+    },
+    "subtest_events": [],
+    "failures": [],
+    "errors": [],
+    "skips": [],
+    "extra_cleanup_errors": []
+  },
+  "raw_logs": {
+    "stdout.log": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.build/ci/lo53/41258347505-1/coursework-http/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr.log": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.build/ci/lo53/41258347505-1/coursework-http/stderr.log",
+      "bytes": 2051,
+      "sha256": "c235197a056de20ce8061c4dea3b297bf08cd8990c45c0b8a35b8cc30995bdd2"
+    }
+  },
+  "execution_context": {
+    "declared_github_actions": true,
+    "github_run_id": "41258347505",
+    "github_run_attempt": "1",
+    "github_sha": "9abc9a410139b04e6ca3cb27753f06729c50cf32"
+  }
+}

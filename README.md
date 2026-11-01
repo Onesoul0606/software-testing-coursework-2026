@@ -2,6 +2,8 @@
 
 This repository contains the area editor, drone-delivery service and React map used as the System Under Test (SUT). It combines the ILP V2 drone project with the V3 editor/frontend project. The planner combines original ILP restrictions with accepted editor areas. Only limits 0/-1 block its 2D routes.
 
+Repository: [software-testing-coursework-2026](https://github.com/Onesoul0606/software-testing-coursework-2026). The [1 November hosted CI run](https://github.com/Onesoul0606/software-testing-coursework-2026/actions/runs/41258347505) passed all build, test and fixture-based container stages.
+
 ## Coursework
 
 - [LO1 Requirements and test choices](docs/coursework/LO1.md)
@@ -44,6 +46,10 @@ The planner/editor ports are 8080/8081. ILP_ENDPOINT selects the original source
 
 ## Recorded results
 
-The LO notes link to selected [coursework records](evidence/coursework/). These are historical results, not a fresh execution of this folder. Old paths inside them identify where they ran; use the commands above to rerun the current tests. The saved control implementation under evidence explains the automation experiments and is not a current CI entry point.
+The LO notes link to selected [coursework records](evidence/coursework/). LO2 records instrumentation and HTTP observations; LO3 records input, state and Java results; LO5 records inspection and automation checks. The October records are historical. Old paths identify where they ran.
+
+The [1 November hosted run](https://github.com/Onesoul0606/software-testing-coursework-2026/actions/runs/41258347505) tested clean commit [9abc9a4](https://github.com/Onesoul0606/software-testing-coursework-2026/commit/9abc9a410139b04e6ca3cb27753f06729c50cf32). Selected original checkout, build, gate and cleanup records are retained under [github-actions/41258347505-1](evidence/coursework/lo54/github-actions/41258347505-1/). [LO5](docs/coursework/LO5.md#hosted-execution) explains their scope.
+
+The earlier local replay failed at Docker. Its synthetic failure cases test the automation. The saved control implementation under evidence is an archived experiment script with missing historical inputs, not a current CI entry point.
 
 The retained Java XML copies have the local library-search-path value replaced by an omission notice. Testcase outcomes and timestamps are preserved. Other retained result files have not been rewritten for this submission.

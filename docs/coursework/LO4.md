@@ -8,9 +8,9 @@ For CRUD, I would target all 18 transitions and seven rejected mutations, compar
 
 For the provider, the target is all 14 selected conditional directions with a trustworthy runtime report. Only static disassembly exists. The tool, source and class must match; source-directed inputs are not a runtime numerator.
 
-For routes, the selected target is all 12 scenarios with complete nonempty or justified refusal observations. Some have only narrower support. Safe outward followed by failed return and exact System contact remain important omissions. Two separate witnesses are also needed for the unchanged 50,000 A* and greedy limits. Empty paths and 495 membership returns do not identify those exits.
+For routes, the selected target is all 12 scenarios with complete nonempty or justified refusal observations. The retrospective [LO3 calculation](LO3.md#routes-and-faults) qualifies 7/12; the other five have partial, lower-level or missing evidence. Safe outward followed by failed return and exact System contact remain important omissions. Two separate witnesses are also needed for the unchanged 50,000 A* and greedy limits. Empty paths and 495 membership returns do not identify those exits.
 
-For faults, the target is all 14 source/mechanism cells. There are eleven eligible cells from 13 observations, but no completed formal aggregate. Both refused-connection System witnesses and editor held-body timeout remain missing. Empty-dispatch attempt absence also needs stronger evidence than server silence.
+For faults, the target is all 14 source/mechanism cells. Applying the [LO3 eligibility rule](LO3.md#routes-and-faults) gives 11/14 from 13 observations. Duplicate editor snapshot variants count once. Both refused-connection System witnesses and editor held-body timeout remain missing. Empty-dispatch attempt absence also needs stronger evidence than server silence.
 
 The 8/8 classes, 12/12 boundary slots and 29/29 source frames should be retained in later regression. Their small domains explain the target; passing them does not close wider input or geometry requirements.
 

@@ -23,7 +23,7 @@ Five methods in [CourseworkInstrumentationTests](../../drone-service/src/test/ja
 - **Geometry queries:** the [enclosed-start case](../../evidence/coursework/lo23/java-final/enclosed-clear-start.json) records 495 real membership returns at 18 positions, all false, followed by an empty outward path. Segment crossings block the moves although endpoints are clear. These are not 495 iterations or proof of cap exhaustion.
 - **Empty dispatch:** the [MVC test](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkInstrumentationTests.java) asserts zero totals, empty paths and no mocked planner interaction. Its pass is recorded in the regression report below. This establishes the controller boundary; System network attempts need separate evidence.
 
-The retained [Java regression report](../../evidence/coursework/lo31/final-surefire/drone-service/TEST-ilp.ilp_submission_2.integration.CourseworkInstrumentationTests.xml) includes these five methods. The detailed observations above come from the earlier LO2 instrumentation run.
+The retained [Java regression report](../../evidence/coursework/lo31/final-surefire/drone-service/TEST-ilp.ilp_submission_2.integration.CourseworkInstrumentationTests.xml) includes these five methods. The detailed observations above come from the earlier LO2 instrumentation run. The older HTTP observations do not include their shared runtime/source-identity records. The later [hosted HTTP gate](../../evidence/coursework/lo54/github-actions/41258347505-1/coursework-http/summary.json) verifies the submitted tests from a clean commit, but cannot identify the builds used for those earlier observations.
 
 ## Supporting tools and evaluation
 
