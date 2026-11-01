@@ -1,0 +1,211 @@
+{
+  "control" : {
+    "totalCost" : 3.5,
+    "totalMoves" : 15,
+    "dronePaths" : [ {
+      "droneId" : "d1",
+      "deliveries" : [ {
+        "deliveryId" : 7,
+        "flightPath" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 1.5E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 3.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 4.5E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 6.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 7.499999999999999E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 8.999999999999999E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 9.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 9.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 7.5E-4,
+          "lat" : 1.8369701987210296E-20
+        }, {
+          "lng" : 6.000000000000001E-4,
+          "lat" : 3.673940397442059E-20
+        }, {
+          "lng" : 4.500000000000001E-4,
+          "lat" : 5.510910596163089E-20
+        }, {
+          "lng" : 3.0000000000000014E-4,
+          "lat" : 7.347880794884118E-20
+        }, {
+          "lng" : 1.5000000000000015E-4,
+          "lat" : 9.184850993605148E-20
+        }, {
+          "lng" : 1.6263032587282567E-19,
+          "lat" : 1.1021821192326178E-19
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ]
+      } ]
+    } ]
+  },
+  "events" : [ {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51334/drones",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51334/drones",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51334/service-points",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51334/service-points",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51334/restricted-areas",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51334/restricted-areas",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51334/editor/api/areas",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51334/editor/api/areas",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51334/drones-for-service-points",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51334/drones-for-service-points",
+    "event" : "http-response"
+  } ],
+  "observed" : {
+    "totalCost" : 3.5,
+    "totalMoves" : 15,
+    "dronePaths" : [ {
+      "droneId" : "d1",
+      "deliveries" : [ {
+        "deliveryId" : 7,
+        "flightPath" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 1.5E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 3.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 4.5E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 6.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 7.499999999999999E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 8.999999999999999E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 9.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 9.0E-4,
+          "lat" : 0.0
+        }, {
+          "lng" : 7.5E-4,
+          "lat" : 1.8369701987210296E-20
+        }, {
+          "lng" : 6.000000000000001E-4,
+          "lat" : 3.673940397442059E-20
+        }, {
+          "lng" : 4.500000000000001E-4,
+          "lat" : 5.510910596163089E-20
+        }, {
+          "lng" : 3.0000000000000014E-4,
+          "lat" : 7.347880794884118E-20
+        }, {
+          "lng" : 1.5000000000000015E-4,
+          "lat" : 9.184850993605148E-20
+        }, {
+          "lng" : 1.6263032587282567E-19,
+          "lat" : 1.1021821192326178E-19
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ]
+      } ]
+    } ]
+  },
+  "received" : [ "/drones", "/service-points", "/restricted-areas", "/editor/api/areas", "/drones-for-service-points" ],
+  "provider_returns" : [ [ {
+    "id" : 1,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.002,
+      "lat" : 0.001
+    }, {
+      "lng" : 0.003,
+      "lat" : 0.001
+    }, {
+      "lng" : 0.003,
+      "lat" : 0.002
+    }, {
+      "lng" : 0.002,
+      "lat" : 0.002
+    }, {
+      "lng" : 0.002,
+      "lat" : 0.001
+    } ],
+    "noFlyZone" : true
+  }, {
+    "id" : 1,
+    "name" : "edited",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.002,
+      "lat" : -0.002
+    }, {
+      "lng" : 0.003,
+      "lat" : -0.002
+    }, {
+      "lng" : 0.003,
+      "lat" : -0.001
+    }, {
+      "lng" : 0.002,
+      "lat" : -0.001
+    }, {
+      "lng" : 0.002,
+      "lat" : -0.002
+    } ],
+    "noFlyZone" : true
+  } ] ]
+}

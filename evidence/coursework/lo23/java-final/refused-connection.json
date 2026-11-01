@@ -1,0 +1,13 @@
+{
+  "events" : [ {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51339/restricted-areas",
+    "event" : "attempt"
+  }, {
+    "exception" : "ConnectException",
+    "url" : "http://127.0.0.1:51339/restricted-areas",
+    "event" : "execution-exception"
+  } ],
+  "server_received" : [ ],
+  "boundary" : "Integration actual client; not System planner-stage observation"
+}

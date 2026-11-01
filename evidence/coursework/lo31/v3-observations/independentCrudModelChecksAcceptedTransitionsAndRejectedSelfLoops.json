@@ -1,0 +1,3729 @@
+{
+  "observations" : [ {
+    "label" : "initial-empty-control",
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ ],
+          "total" : 0
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : { }
+  }, {
+    "command" : {
+      "label" : "create-A",
+      "action" : "CREATE",
+      "alias" : "A",
+      "payload" : {
+        "name" : "Alpha",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : true
+    },
+    "model_before" : { },
+    "expected_status" : 201,
+    "actual_response" : {
+      "status" : 201,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 4,
+          "name" : "Alpha",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.8254655",
+          "updatedAt" : "2026-10-27T17:55:24.8254655"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8254655"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8254655"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "create-B",
+      "action" : "CREATE",
+      "alias" : "B",
+      "payload" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      }
+    },
+    "expected_status" : 201,
+    "actual_response" : {
+      "status" : 201,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 5,
+          "name" : "Beta",
+          "type" : "restricted",
+          "limits" : {
+            "lower" : 10,
+            "upper" : 20
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.835979",
+          "updatedAt" : "2026-10-27T17:55:24.835979"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8254655"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8254655"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "retrieve-A",
+      "action" : "GET",
+      "alias" : "A",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 4,
+          "name" : "Alpha",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.8254655",
+          "updatedAt" : "2026-10-27T17:55:24.8254655"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8254655"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8254655"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "rename-A-retain-null-and-omitted",
+      "action" : "UPDATE",
+      "alias" : "A",
+      "payload" : {
+        "name" : "Alpha renamed",
+        "type" : null,
+        "limits" : null
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 4,
+          "name" : "Alpha renamed",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.8254655",
+          "updatedAt" : "2026-10-27T17:55:24.8464883"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8464883"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8464883"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "retrieve-unaffected-B",
+      "action" : "GET",
+      "alias" : "B",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 5,
+          "name" : "Beta",
+          "type" : "restricted",
+          "limits" : {
+            "lower" : 10,
+            "upper" : 20
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.835979",
+          "updatedAt" : "2026-10-27T17:55:24.835979"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8464883"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8464883"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "compatible-type-and-limits-A",
+      "action" : "UPDATE",
+      "alias" : "A",
+      "payload" : {
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        }
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 4,
+          "name" : "Alpha renamed",
+          "type" : "restricted",
+          "limits" : {
+            "lower" : 20,
+            "upper" : 40
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.8254655",
+          "updatedAt" : "2026-10-27T17:55:24.8549925"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "reject-incompatible-type-A",
+      "action" : "UPDATE",
+      "alias" : "A",
+      "payload" : {
+        "name" : "must not leak",
+        "type" : "no-fly"
+      },
+      "valid" : false
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 400,
+    "actual_response" : {
+      "status" : 400,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "No-fly limits must be lower=0, upper=-1"
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "reject-degenerate-geometry-A",
+      "action" : "UPDATE",
+      "alias" : "A",
+      "payload" : {
+        "name" : "must not leak",
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 1.0,
+          "lat" : 1.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : false
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 400,
+    "actual_response" : {
+      "status" : 400,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "Invalid vertices coordinates"
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "reject-create-C",
+      "action" : "CREATE",
+      "alias" : "C",
+      "payload" : {
+        "name" : "Rejected",
+        "type" : "unknown",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : false
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 400,
+    "actual_response" : {
+      "status" : 400,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "Unknown area type: unknown"
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "retrieve-unchanged-A",
+      "action" : "GET",
+      "alias" : "A",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 4,
+          "name" : "Alpha renamed",
+          "type" : "restricted",
+          "limits" : {
+            "lower" : 20,
+            "upper" : 40
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.8254655",
+          "updatedAt" : "2026-10-27T17:55:24.8549925"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          }, {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "4" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 4,
+            "name" : "Alpha renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 20,
+              "upper" : 40
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8254655",
+            "updatedAt" : "2026-10-27T17:55:24.8549925"
+          },
+          "error" : null
+        }
+      },
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "delete-A",
+      "action" : "DELETE",
+      "alias" : "A",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "4" : {
+        "name" : "Alpha renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 20,
+          "upper" : 40
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 4,
+        "createdAt" : "2026-10-27T17:55:24.8254655"
+      },
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : null,
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "retrieve-absent-A",
+      "action" : "GET",
+      "alias" : "A",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 404,
+    "actual_response" : {
+      "status" : 404,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "Area not found"
+      }
+    },
+    "model_after" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "valid-update-absent-A",
+      "action" : "UPDATE",
+      "alias" : "A",
+      "payload" : {
+        "name" : "absent"
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 404,
+    "actual_response" : {
+      "status" : 404,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "Area not found"
+      }
+    },
+    "model_after" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "repeat-delete-A",
+      "action" : "DELETE",
+      "alias" : "A",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 404,
+    "actual_response" : {
+      "status" : 404,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "Area not found"
+      }
+    },
+    "model_after" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "create-C-after-delete",
+      "action" : "CREATE",
+      "alias" : "C",
+      "payload" : {
+        "name" : "Gamma",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      }
+    },
+    "expected_status" : 201,
+    "actual_response" : {
+      "status" : 201,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 6,
+          "name" : "Gamma",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.8878887",
+          "updatedAt" : "2026-10-27T17:55:24.8878887"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      },
+      "6" : {
+        "name" : "Gamma",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 6,
+        "createdAt" : "2026-10-27T17:55:24.8878887"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          }, {
+            "id" : 6,
+            "name" : "Gamma",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8878887",
+            "updatedAt" : "2026-10-27T17:55:24.8878887"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      },
+      "6" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 6,
+            "name" : "Gamma",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8878887",
+            "updatedAt" : "2026-10-27T17:55:24.8878887"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "retrieve-retained-B",
+      "action" : "GET",
+      "alias" : "B",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      },
+      "6" : {
+        "name" : "Gamma",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 6,
+        "createdAt" : "2026-10-27T17:55:24.8878887"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 5,
+          "name" : "Beta",
+          "type" : "restricted",
+          "limits" : {
+            "lower" : 10,
+            "upper" : 20
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-10-27T17:55:24.835979",
+          "updatedAt" : "2026-10-27T17:55:24.835979"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      },
+      "6" : {
+        "name" : "Gamma",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 6,
+        "createdAt" : "2026-10-27T17:55:24.8878887"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          }, {
+            "id" : 6,
+            "name" : "Gamma",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8878887",
+            "updatedAt" : "2026-10-27T17:55:24.8878887"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "5" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 5,
+            "name" : "Beta",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.835979",
+            "updatedAt" : "2026-10-27T17:55:24.835979"
+          },
+          "error" : null
+        }
+      },
+      "6" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 6,
+            "name" : "Gamma",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8878887",
+            "updatedAt" : "2026-10-27T17:55:24.8878887"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "delete-B",
+      "action" : "DELETE",
+      "alias" : "B",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "5" : {
+        "name" : "Beta",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 5,
+        "createdAt" : "2026-10-27T17:55:24.835979"
+      },
+      "6" : {
+        "name" : "Gamma",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 6,
+        "createdAt" : "2026-10-27T17:55:24.8878887"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : null,
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "6" : {
+        "name" : "Gamma",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 6,
+        "createdAt" : "2026-10-27T17:55:24.8878887"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 6,
+            "name" : "Gamma",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8878887",
+            "updatedAt" : "2026-10-27T17:55:24.8878887"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "6" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 6,
+            "name" : "Gamma",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-10-27T17:55:24.8878887",
+            "updatedAt" : "2026-10-27T17:55:24.8878887"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "delete-C",
+      "action" : "DELETE",
+      "alias" : "C",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "6" : {
+        "name" : "Gamma",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 6,
+        "createdAt" : "2026-10-27T17:55:24.8878887"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : null,
+        "error" : null
+      }
+    },
+    "model_after" : { },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ ],
+          "total" : 0
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : { }
+  } ],
+  "cleanup_remaining_areas" : 0
+}

@@ -1,0 +1,17 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: ilp-submission-2
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+ilp:
+  endpoint: ${ILP_ENDPOINT:https://ilp-rest-2025-bvh6e9hschfagrgy.ukwest-01.azurewebsites.net/}
+area-editor:
+  url: ${AREA_EDITOR_URL:http://localhost:8081}

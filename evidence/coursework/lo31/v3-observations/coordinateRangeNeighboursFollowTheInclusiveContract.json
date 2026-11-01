@@ -1,0 +1,82 @@
+{
+  "observations" : [ {
+    "actual" : true,
+    "expected" : true,
+    "lat" : 0.0,
+    "case" : "interior-control",
+    "lng" : 0.0
+  }, {
+    "actual" : false,
+    "expected" : false,
+    "lat" : 0.0,
+    "case" : "longitude/below-lower",
+    "lng" : -180.00000000000003
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : 0.0,
+    "case" : "longitude/exact-lower",
+    "lng" : -180.0
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : 0.0,
+    "case" : "longitude/inside-lower",
+    "lng" : -179.99999999999997
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : 0.0,
+    "case" : "longitude/inside-upper",
+    "lng" : 179.99999999999997
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : 0.0,
+    "case" : "longitude/exact-upper",
+    "lng" : 180.0
+  }, {
+    "actual" : false,
+    "expected" : false,
+    "lat" : 0.0,
+    "case" : "longitude/above-upper",
+    "lng" : 180.00000000000003
+  }, {
+    "actual" : false,
+    "expected" : false,
+    "lat" : -90.00000000000001,
+    "case" : "latitude/below-lower",
+    "lng" : 0.0
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : -90.0,
+    "case" : "latitude/exact-lower",
+    "lng" : 0.0
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : -89.99999999999999,
+    "case" : "latitude/inside-lower",
+    "lng" : 0.0
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : 89.99999999999999,
+    "case" : "latitude/inside-upper",
+    "lng" : 0.0
+  }, {
+    "actual" : true,
+    "expected" : true,
+    "lat" : 90.0,
+    "case" : "latitude/exact-upper",
+    "lng" : 0.0
+  }, {
+    "actual" : false,
+    "expected" : false,
+    "lat" : 90.00000000000001,
+    "case" : "latitude/above-upper",
+    "lng" : 0.0
+  } ],
+  "cleanup_remaining_areas" : 0
+}

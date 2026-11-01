@@ -1,0 +1,44 @@
+
+added 221 packages, and audited 222 packages in 5s
+
+50 packages are looking for funding
+  run `npm fund` for details
+
+2 vulnerabilities (1 moderate, 1 high)
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+
+> frontend@0.0.0 build
+> vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 79 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:   0.28 kB
+dist/assets/index-Csa1oQrm.css   26.69 kB │ gzip:   9.23 kB
+dist/assets/index-CT4Exa9B.js   366.20 kB │ gzip: 114.58 kB
+✓ built in 1.75s
+
+> frontend@0.0.0 lint
+> eslint .
+
+
+> frontend@0.0.0 test
+> node --test tests/*.test.js
+
+✔ API client preserves V3 paths, CRUD methods and JSON envelope (1.0589ms)
+✔ API client exposes backend errors (0.6382ms)
+✔ API client propagates network failure (0.133ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 57.8407

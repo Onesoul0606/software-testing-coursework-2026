@@ -1,0 +1,13 @@
+# Run from the repository root with the root Compose file FIRST.
+# Actual application containers; only the external ILP API is a deterministic fixture.
+services:
+  ilp-fixture:
+    image: python:3.11-alpine
+    command: ["python", "-u", "/fixture/ilp_fixture.py", "--host", "0.0.0.0", "--port", "9090"]
+    volumes:
+      - ./tests/integration/ilp_fixture.py:/fixture/ilp_fixture.py:ro
+  drone-service:
+    environment:
+      ILP_ENDPOINT: http://ilp-fixture:9090/
+    depends_on:
+      - ilp-fixture

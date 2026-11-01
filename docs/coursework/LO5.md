@@ -1,0 +1,47 @@
+# LO5 Code review and automation
+
+## Applied review
+
+I inspected route construction and restriction acquisition on 30 October 2026 using the [checklist](../../evidence/coursework/lo51/checklist-before-inspection.json). I worked from contracts, then control/data flow and resources, and finally checked alternative explanations. This was a single-reviewer inspection.
+
+I checked contracts, loop/exit boundaries, complete route connections, failure propagation, copying and identity, coordinate assumptions, resource use and diagnosis. The main findings were:
+
+- [Path reconstruction](../../drone-service/src/main/java/ilp/ilp_submission_2/service/PathPlanningService.java) prepends to an ArrayList, shifting m(m-1)/2 references for m positions. Order is correct, but work is quadratic.
+- [Canonical ring identity](../../drone-service/src/main/java/ilp/ilp_submission_2/integration/AreaNormalizer.java) retains 2n full candidate strings before choosing the minimum. Work and retained text grow quadratically; heap or latency impact was not measured.
+- Greedy fallback repeats the same sixteen-direction scan after no clear finite candidate was found. With stable restrictions and deterministic geometry, it cannot rescue that case.
+- Several normalisation errors lack stable private source/entry/rule fields. Causes and stack locations can survive, so diagnostic information is not entirely lost.
+- A generated eastward candidate from longitude 179.99999 can exceed 180 and reach throwing validation before a legal westward alternative. At the inspection this was an unexecuted domain/availability risk, not a confirmed flight-safety violation.
+- A path is added before actual cost rejection, which can leave returned paths while totals omit them. Post-detour maxMoves is not rechecked. These were already known limitations.
+
+I also checked alternative explanations. Final-connection and return-clearing guards exist; invalid source failures propagate; A* improvements create new nodes rather than rewriting queued scores. Missing tests do not prove these mechanisms are absent.
+
+Inspection identifies code mechanisms that passing examples may miss. It does not measure incident rates or performance benefit. None of these findings was added retrospectively to the Java campaign's 0/47 yield.
+
+## CI construction and automation
+
+The [workflow](../../.github/workflows/ci.yml) extends an [inherited pipeline](../../evidence/coursework/lo52/ci-before.yml). It adds explicit tool/action choices, identity recording, nonempty clean Java verification, reference/coursework HTTP gates, bounds, cleanup and diagnostic retention.
+
+One sequential job avoids transferring JARs and sharing mutable fixtures between jobs. Calibration precedes route judgements; builds and frontend dependencies precede HTTP. Parallel jobs could save time, but no measured bottleneck justified the extra coordination.
+
+[run_suite.py](../../tests/ci/run_suite.py) discovers exact identities and records actual unittest outcomes in an owned worker. Missing/import-invalid/zero/under-minimum discovery, skips, errors, cleanup failures and timeout cannot pass. The supervisor checks the record against the actual worker exit. Fresh output directories protect earlier results.
+
+The [helper controls](../../evidence/coursework/lo53/failure-propagation.json) cover fourteen failure/ownership situations, including skipped tests, collection failure, interruption, timeout and missing Java. These controlled automation checks are separate from the 79-test catalogue and are not SUT defects.
+
+## Verification results
+
+The [30 October local trace](../../evidence/coursework/lo54/cases/positive/replay.json) ran YAML shell blocks through Git Bash. Its host build/test blocks returned zero. The [calibration gate](../../evidence/coursework/lo54/cases/positive/gates/oracle/summary.json) records nine passes and the [coursework HTTP gate](../../evidence/coursework/lo54/cases/positive/gates/coursework-http/summary.json) records eleven. Node and baseline HTTP output are linked in [LO3](LO3.md).
+
+Docker config parsed, but [daemon calls failed](../../evidence/coursework/lo54/cases/positive/step-12.stderr), so up/smoke did not run and the aggregate local path failed. This was Windows with local tools, not the configured Ubuntu/Node 22 hosted environment.
+
+Selected negative controls show different failure mechanisms:
+
+- In an isolated copy, I replaced the existing analytic-crossing calibration method on its test class with a function calling `self.fail('VFY-LO5-07 isolated assertion stimulus')`. The [output](../../evidence/coursework/lo54/cases/oracle-assertion/step-06.stdout) records one failure among nine tests and gate exit 1. The [trace](../../evidence/coursework/lo54/cases/oracle-assertion/replay.json) marks later ordinary stages as skipped in the local model.
+- A module-level `RuntimeError` during import gives `IMPORT_ERROR` and gate exit 2 in the [import control](../../evidence/coursework/lo53/failure-propagation.json).
+- The [timeout-owned-child control](../../evidence/coursework/lo53/failure-propagation.json) uses a one-second gate bound with a parent and child that sleep for 60 seconds. It records gate exit 124 and the owned child dead. This checks automation timeout and cleanup, not SUT latency.
+- The [all-skipped control](../../evidence/coursework/lo53/failure-propagation.json) records nine skips, zero non-skipped methods and gate exit 1.
+- The collector-error control makes `runner.json` a directory. Its [stderr](../../evidence/coursework/lo53/probes/collector-error/stderr.log.txt) prints nine tests OK before the record write raises `PermissionError`; the [collector-error result](../../evidence/coursework/lo53/failure-propagation.json) records gate exit 3.
+- The [synthetic Docker case](../../evidence/coursework/lo54/cases/container-cleanup/replay.json) used a command stub and reused the earlier successful prefix. Its stimulus expected startup exit 17, logs exit 9 and a `down` attempt. The trace records startup 17 and cleanup 1. The individual `down` result is not established, and real containers were not started.
+
+These are controlled automation tests, not product defects. The saved [helper-control implementation](../../evidence/coursework/lo53/check_failures.py) defines the wrapper inputs and exit checks; its old HTTP cleanup inputs are not included for standalone replay. The actual workflow attempts logs and down separately after an attempted container stage. Experiment-driver success does not turn a failed gate into a pass.
+
+Hosted setup, upload, cancellation and recovery from runner loss remain unverified. Automation repeats selected tests; it does not supply missing return/cap, runtime coverage, performance or human results.

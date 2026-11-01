@@ -1,0 +1,2117 @@
+{
+  "geometry_probes" : [ {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.0E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.5E-4,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.3858192987669299E-4,
+    "lat" : 5.740251485476346E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.0606601717798212E-4,
+    "lat" : 1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.740251485476347E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 9.184850993605148E-21,
+    "lat" : 1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.7402514854763454E-5,
+    "lat" : 1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798211E-4,
+    "lat" : 1.0606601717798212E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.3858192987669299E-4,
+    "lat" : 5.740251485476348E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : -1.5E-4,
+    "lat" : 1.8369701987210296E-20
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : -1.38581929876693E-4,
+    "lat" : -5.740251485476345E-5
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : -1.0606601717798214E-4,
+    "lat" : -1.0606601717798211E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : -5.740251485476342E-5,
+    "lat" : -1.38581929876693E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : -2.7554552980815444E-20,
+    "lat" : -1.5E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 5.7402514854763495E-5,
+    "lat" : -1.3858192987669299E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 1.060660171779821E-4,
+    "lat" : -1.0606601717798214E-4
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 0.0,
+    "lat" : 0.0
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  }, {
+    "inside" : false,
+    "lng" : 1.38581929876693E-4,
+    "lat" : -5.740251485476343E-5
+  } ],
+  "frame" : [ {
+    "id" : 20,
+    "name" : "frame-0",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : -5.0E-5,
+      "lat" : -5.0E-5
+    }, {
+      "lng" : -2.5E-5,
+      "lat" : -5.0E-5
+    }, {
+      "lng" : -2.5E-5,
+      "lat" : 5.0E-5
+    }, {
+      "lng" : -5.0E-5,
+      "lat" : 5.0E-5
+    } ]
+  }, {
+    "id" : 21,
+    "name" : "frame-1",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 2.5E-5,
+      "lat" : -5.0E-5
+    }, {
+      "lng" : 5.0E-5,
+      "lat" : -5.0E-5
+    }, {
+      "lng" : 5.0E-5,
+      "lat" : 5.0E-5
+    }, {
+      "lng" : 2.5E-5,
+      "lat" : 5.0E-5
+    } ]
+  }, {
+    "id" : 22,
+    "name" : "frame-2",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : -2.5E-5,
+      "lat" : -5.0E-5
+    }, {
+      "lng" : 2.5E-5,
+      "lat" : -5.0E-5
+    }, {
+      "lng" : 2.5E-5,
+      "lat" : -2.5E-5
+    }, {
+      "lng" : -2.5E-5,
+      "lat" : -2.5E-5
+    } ]
+  }, {
+    "id" : 23,
+    "name" : "frame-3",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : -2.5E-5,
+      "lat" : 2.5E-5
+    }, {
+      "lng" : 2.5E-5,
+      "lat" : 2.5E-5
+    }, {
+      "lng" : 2.5E-5,
+      "lat" : 5.0E-5
+    }, {
+      "lng" : -2.5E-5,
+      "lat" : 5.0E-5
+    } ]
+  } ],
+  "events" : [ {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51337/drones",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51337/drones",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51337/service-points",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51337/service-points",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51337/restricted-areas",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51337/restricted-areas",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51337/editor/api/areas",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51337/editor/api/areas",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51337/drones-for-service-points",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51337/drones-for-service-points",
+    "event" : "http-response"
+  } ],
+  "response" : {
+    "totalCost" : 0.0,
+    "totalMoves" : 0,
+    "dronePaths" : [ {
+      "droneId" : "d1",
+      "deliveries" : [ {
+        "deliveryId" : 7,
+        "flightPath" : [ ]
+      } ]
+    } ]
+  },
+  "scope" : "Real neighbour probes and outward refusal; not cap exhaustion or failed return"
+}

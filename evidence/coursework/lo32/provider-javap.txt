@@ -1,0 +1,170 @@
+Compiled from "RestrictedAreaProvider.java"
+public class ilp.ilp_submission_2.integration.RestrictedAreaProvider {
+  private final ilp.ilp_submission_2.client.IlpRestClient ilp;
+
+  private final org.springframework.web.client.RestTemplate http;
+
+  private final java.lang.String editorUrl;
+
+  public ilp.ilp_submission_2.integration.RestrictedAreaProvider(ilp.ilp_submission_2.client.IlpRestClient, org.springframework.web.client.RestTemplate, java.lang.String);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #7                  // Field ilp:Lilp/ilp_submission_2/client/IlpRestClient;
+       9: aload_0
+      10: aload_2
+      11: putfield      #13                 // Field http:Lorg/springframework/web/client/RestTemplate;
+      14: aload_0
+      15: aload_3
+      16: ldc           #17                 // String /+$
+      18: ldc           #19                 // String
+      20: invokevirtual #21                 // Method java/lang/String.replaceAll:(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      23: invokedynamic #27,  0             // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+      28: putfield      #31                 // Field editorUrl:Ljava/lang/String;
+      31: return
+    LineNumberTable:
+      line 17: 0
+      line 18: 4
+      line 19: 9
+      line 20: 14
+      line 21: 31
+    LocalVariableTable:
+      Start  Length  Slot  Name   Signature
+          0      32     0  this   Lilp/ilp_submission_2/integration/RestrictedAreaProvider;
+          0      32     1   ilp   Lilp/ilp_submission_2/client/IlpRestClient;
+          0      32     2  http   Lorg/springframework/web/client/RestTemplate;
+          0      32     3 editorUrl   Ljava/lang/String;
+
+  public java.util.List<ilp.ilp_submission_2.model.RestrictedArea> getRestrictedAreas();
+    Code:
+       0: new           #35                 // class java/util/LinkedHashMap
+       3: dup
+       4: invokespecial #37                 // Method java/util/LinkedHashMap."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: getfield      #7                  // Field ilp:Lilp/ilp_submission_2/client/IlpRestClient;
+      12: invokevirtual #38                 // Method ilp/ilp_submission_2/client/IlpRestClient.getRestrictedAreas:()Ljava/util/List;
+      15: astore_2
+      16: aload_2
+      17: ifnonnull     30
+      20: new           #44                 // class ilp/ilp_submission_2/integration/AreaSourceException
+      23: dup
+      24: ldc           #46                 // String ILP returned no area snapshot
+      26: invokespecial #48                 // Method ilp/ilp_submission_2/integration/AreaSourceException."<init>":(Ljava/lang/String;)V
+      29: athrow
+      30: aload_2
+      31: invokeinterface #51,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      36: astore_3
+      37: aload_3
+      38: invokeinterface #57,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      43: ifeq          69
+      46: aload_3
+      47: invokeinterface #63,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      52: checkcast     #67                 // class ilp/ilp_submission_2/model/RestrictedArea
+      55: astore        4
+      57: aload_1
+      58: aload         4
+      60: invokestatic  #69                 // Method ilp/ilp_submission_2/integration/AreaNormalizer.normalize:(Lilp/ilp_submission_2/model/RestrictedArea;)Lilp/ilp_submission_2/model/RestrictedArea;
+      63: invokestatic  #75                 // Method add:(Ljava/util/Map;Lilp/ilp_submission_2/model/RestrictedArea;)V
+      66: goto          37
+      69: aload_0
+      70: getfield      #13                 // Field http:Lorg/springframework/web/client/RestTemplate;
+      73: aload_0
+      74: getfield      #31                 // Field editorUrl:Ljava/lang/String;
+      77: ldc           #79                 // class ilp/ilp_submission_2/integration/EditorAreasResponse
+      79: iconst_0
+      80: anewarray     #2                  // class java/lang/Object
+      83: invokevirtual #81                 // Method org/springframework/web/client/RestTemplate.getForObject:(Ljava/lang/String;Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+      86: checkcast     #79                 // class ilp/ilp_submission_2/integration/EditorAreasResponse
+      89: astore_3
+      90: aload_3
+      91: ifnull        124
+      94: getstatic     #87                 // Field java/lang/Boolean.TRUE:Ljava/lang/Boolean;
+      97: aload_3
+      98: invokevirtual #93                 // Method ilp/ilp_submission_2/integration/EditorAreasResponse.success:()Ljava/lang/Boolean;
+     101: invokevirtual #97                 // Method java/lang/Boolean.equals:(Ljava/lang/Object;)Z
+     104: ifeq          124
+     107: aload_3
+     108: invokevirtual #101                // Method ilp/ilp_submission_2/integration/EditorAreasResponse.data:()Lilp/ilp_submission_2/integration/EditorAreasResponse$Data;
+     111: ifnull        124
+     114: aload_3
+     115: invokevirtual #101                // Method ilp/ilp_submission_2/integration/EditorAreasResponse.data:()Lilp/ilp_submission_2/integration/EditorAreasResponse$Data;
+     118: invokevirtual #105                // Method ilp/ilp_submission_2/integration/EditorAreasResponse$Data.areas:()Ljava/util/List;
+     121: ifnonnull     134
+     124: new           #44                 // class ilp/ilp_submission_2/integration/AreaSourceException
+     127: dup
+     128: ldc           #110                // String Editor returned an invalid area snapshot
+     130: invokespecial #48                 // Method ilp/ilp_submission_2/integration/AreaSourceException."<init>":(Ljava/lang/String;)V
+     133: athrow
+     134: aload_3
+     135: invokevirtual #101                // Method ilp/ilp_submission_2/integration/EditorAreasResponse.data:()Lilp/ilp_submission_2/integration/EditorAreasResponse$Data;
+     138: invokevirtual #105                // Method ilp/ilp_submission_2/integration/EditorAreasResponse$Data.areas:()Ljava/util/List;
+     141: invokeinterface #51,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     146: astore        4
+     148: aload         4
+     150: invokeinterface #57,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     155: ifeq          182
+     158: aload         4
+     160: invokeinterface #63,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     165: checkcast     #112                // class ilp/ilp_submission_2/integration/EditorAreasResponse$Area
+     168: astore        5
+     170: aload_1
+     171: aload         5
+     173: invokestatic  #114                // Method ilp/ilp_submission_2/integration/EditorAreaAdapter.convert:(Lilp/ilp_submission_2/integration/EditorAreasResponse$Area;)Lilp/ilp_submission_2/model/RestrictedArea;
+     176: invokestatic  #75                 // Method add:(Ljava/util/Map;Lilp/ilp_submission_2/model/RestrictedArea;)V
+     179: goto          148
+     182: aload_1
+     183: invokeinterface #120,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+     188: invokestatic  #126                // InterfaceMethod java/util/List.copyOf:(Ljava/util/Collection;)Ljava/util/List;
+     191: areturn
+     192: astore_2
+     193: new           #44                 // class ilp/ilp_submission_2/integration/AreaSourceException
+     196: dup
+     197: ldc           #132                // String Restricted-area source unavailable
+     199: aload_2
+     200: invokespecial #134                // Method ilp/ilp_submission_2/integration/AreaSourceException."<init>":(Ljava/lang/String;Ljava/lang/Throwable;)V
+     203: athrow
+    Exception table:
+       from    to  target type
+           8   191   192   Class org/springframework/web/client/RestClientException
+    LineNumberTable:
+      line 23: 0
+      line 25: 8
+      line 26: 16
+      line 27: 30
+      line 28: 69
+      line 29: 90
+      line 30: 115
+      line 31: 134
+      line 32: 182
+      line 33: 192
+      line 34: 193
+    LocalVariableTable:
+      Start  Length  Slot  Name   Signature
+         57       9     4  area   Lilp/ilp_submission_2/model/RestrictedArea;
+        170       9     5  area   Lilp/ilp_submission_2/integration/EditorAreasResponse$Area;
+         16     176     2 originals   Ljava/util/List;
+         90     102     3 response   Lilp/ilp_submission_2/integration/EditorAreasResponse;
+        193      11     2    ex   Lorg/springframework/web/client/RestClientException;
+          0     204     0  this   Lilp/ilp_submission_2/integration/RestrictedAreaProvider;
+          8     196     1 merged   Ljava/util/Map;
+
+  private static void add(java.util.Map<java.lang.String, ilp.ilp_submission_2.model.RestrictedArea>, ilp.ilp_submission_2.model.RestrictedArea);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokestatic  #137                // Method ilp/ilp_submission_2/integration/AreaNormalizer.key:(Lilp/ilp_submission_2/model/RestrictedArea;)Ljava/lang/String;
+       5: aload_1
+       6: invokeinterface #141,  3          // InterfaceMethod java/util/Map.putIfAbsent:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      11: pop
+      12: return
+    LineNumberTable:
+      line 38: 0
+      line 39: 12
+    LocalVariableTable:
+      Start  Length  Slot  Name   Signature
+          0      13     0 merged   Ljava/util/Map;
+          0      13     1  area   Lilp/ilp_submission_2/model/RestrictedArea;
+}

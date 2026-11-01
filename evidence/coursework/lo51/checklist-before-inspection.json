@@ -1,0 +1,52 @@
+{
+  "defined_utc": "2026-10-30T13:16:42.216588+00:00",
+  "purpose": "Fixed before recording current LO5.1 candidates/findings. Prior LO1-LO4/source knowledge is acknowledged, not a blinded or independent-human review.",
+  "criteria": [
+    {
+      "id": "RC-01",
+      "title": "Requirements and contract",
+      "repeatable_question": "Compare approved 2D complete-or-withheld and required-source contracts with concrete input/normal/failure/output paths; do not invent altitude/completeness guarantees."
+    },
+    {
+      "id": "RC-02",
+      "title": "Control flow and termination",
+      "repeatable_question": "Trace early returns, short-circuit/postincrement bounds, fallback and return-stage gates; distinguish bounded loops from a total-request resource bound."
+    },
+    {
+      "id": "RC-03",
+      "title": "Safety invariants",
+      "repeatable_question": "For emitted flight fragments check movement/joins/target/hover/depot composition and all-path refusal; reject vacuous empty evidence."
+    },
+    {
+      "id": "RC-04",
+      "title": "Dependency/error semantics",
+      "repeatable_question": "Trace URL, HTTP/conversion/null/envelope/normalisation errors to public refusal; distinguish valid empty sources and intentional empty-input bypass."
+    },
+    {
+      "id": "RC-05",
+      "title": "Data consistency and identity",
+      "repeatable_question": "Trace snapshot ownership/mutation, canonical keys, source precedence/altitude meaning and downstream use without assuming atomic cross-source versions."
+    },
+    {
+      "id": "RC-06",
+      "title": "Numerical and boundary behaviour",
+      "repeatable_question": "Check finite/range/type preconditions, inclusive segment tests, thresholds/tolerance dimensions and rounded key equivalence; separate demonstrated violation from numerical risk."
+    },
+    {
+      "id": "RC-07",
+      "title": "Complexity and resources",
+      "repeatable_question": "Inspect actually repeated geometry/allocation/string work, frontier/stale entries, nested candidate/edge loops and source sequencing; no p95 or SLA inference."
+    },
+    {
+      "id": "RC-08",
+      "title": "Testability and maintenance",
+      "repeatable_question": "Locate duplicated/unreachable control flow, private exit/stage ambiguity and failure-context loss; show an actual developer/verification consequence, not style preference."
+    }
+  ],
+  "passes": [
+    "Contract-led source trace",
+    "Implementation-led control/data/resource inspection",
+    "Targeted alternative-explanation check where needed"
+  ],
+  "new_SUT_execution": false
+}

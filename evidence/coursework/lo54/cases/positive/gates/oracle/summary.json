@@ -1,0 +1,145 @@
+{
+  "schema": "st-unittest-gate-v1",
+  "suite": "oracle",
+  "run_id": "oracle",
+  "started_utc": "2026-10-30T15:53:24.839887+00:00",
+  "finished_utc": "2026-10-30T15:53:25.077652+00:00",
+  "elapsed_seconds": 0.23400000000037835,
+  "git": {
+    "head": {
+      "exit": 0,
+      "value": "8f104558e13d9c11ab597d02f7b8cfaf371ddb20\n"
+    },
+    "status": {
+      "exit": 0,
+      "value": " M .github/workflows/ci.yml\n M .gitignore\n M AGENTS.md\n M README.md\n D area-editor-service/README.md\n M area-editor-service/cw3_explanation.md\n D area-editor-service/cw3_explanation.pdf\n D area-editor-service/docker-compose.yml\n D area-editor-service/nginx.conf\n D area-editor-service/screenshot1.png\n D area-editor-service/screenshot2.png\n D docs/CHANGE_SUMMARY.md\n D docs/INTEGRATION_ANALYSIS.md\n M docs/KNOWN_LIMITATIONS.md\n D docs/ORIGINAL_FUNCTIONALITY.md\n D docs/ST_COURSEWORK_HANDOFF.md\n M docs/TEST_BASELINE.md\n D frontend/README.md\n M frontend/index.html\n D frontend/public/vite.svg\n D frontend/src/App.css\n D frontend/src/assets/react.svg\n M tests/integration/ilp_fixture.py\n?? area-editor-service/src/test/java/ilp/ilp_submission_3/CourseworkTechniqueTests.java\n?? docs/SUT_REFERENCE.md\n?? docs/coursework/LO1/requirements.md\n?? docs/coursework/LO1/test-strategy.md\n?? docs/coursework/LO1/traceability.md\n?? docs/coursework/LO2/instrumentation.md\n?? docs/coursework/LO2/lo2-final-review.md\n?? docs/coursework/LO2/test-instrumentation-evaluation.md\n?? docs/coursework/LO2/test-plan-evaluation.md\n?? docs/coursework/LO2/test-plan.md\n?? docs/coursework/LO3/lo3-final-review.md\n?? docs/coursework/LO3/testing-adequacy-criteria.md\n?? docs/coursework/LO3/testing-results-evaluation.md\n?? docs/coursework/LO3/testing-results.md\n?? docs/coursework/LO3/testing-techniques.md\n?? docs/coursework/LO3/testing-yield-audit.md\n?? docs/coursework/LO4/lo4-final-review.md\n?? docs/coursework/LO4/testing-gaps-and-omissions.md\n?? docs/coursework/LO4/testing-target-achievement-plan.md\n?? docs/coursework/LO4/testing-target-comparison.md\n?? docs/coursework/LO4/testing-target-levels.md\n?? docs/coursework/LO5/ci-pipeline-design.md\n?? docs/coursework/LO5/code-review-inspection.md\n?? docs/coursework/LO5/test-automation.md\n?? drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkInstrumentationTests.java\n?? drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkTechniqueTests.java\n?? tests/ci/run_suite.py\n?? tests/integration/route_reference.py\n?? tests/integration/test_coursework_routes.py\n?? tests/integration/test_route_reference.py\n"
+    }
+  },
+  "command": [
+    "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "-B",
+    "C:\\Users\\User\\ilp-software-testing\\.build\\lo54\\20261030T154553Z\\cases\\positive\\repo\\tests\\ci\\run_suite.py",
+    "--suite",
+    "oracle",
+    "--output",
+    "C:\\Users\\User\\ilp-software-testing\\.build\\lo54\\20261030T154553Z\\cases\\positive\\repo\\.build\\ci\\lo53\\lo54-20261030T154553Z-positive-1\\oracle",
+    "--timeout",
+    "60",
+    "--worker"
+  ],
+  "worker_pid": 25612,
+  "worker_exit": 0,
+  "gate_exit": 0,
+  "status": "PASS",
+  "boundary": null,
+  "forced_cleanup": null,
+  "evidence_error": null,
+  "runner": {
+    "status": "PASS",
+    "gate_exit_code": 0,
+    "started_utc": "2026-10-30T15:53:25.056928+00:00",
+    "finished_utc": "2026-10-30T15:53:25.062146+00:00",
+    "discovery": {
+      "pattern": "test_route_reference.py",
+      "minimum_tests": 9,
+      "discovered": 9,
+      "inventory": [
+        "test_route_reference.RectangleReferenceTests.test_adjacent_binary64_clearance_is_unresolved_not_safe",
+        "test_route_reference.RectangleReferenceTests.test_analytic_crossing_interval_and_disjoint_control",
+        "test_route_reference.RectangleReferenceTests.test_inclusive_contact_directions_and_zero_length",
+        "test_route_reference.RectangleReferenceTests.test_rejects_invalid_and_nonrectangular_domain",
+        "test_route_reference.RectangleReferenceTests.test_safe_structured_route_keeps_hover_and_return_observations",
+        "test_route_reference.RectangleReferenceTests.test_separate_entries_are_not_concatenated_and_empty_is_not_success",
+        "test_route_reference.RectangleReferenceTests.test_strict_depot_threshold_and_remaining_connection",
+        "test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside",
+        "test_route_reference.RectangleReferenceTests.test_unsafe_later_segment_delivery_entry_and_return_are_detected"
+      ],
+      "import_errors": []
+    },
+    "counts": {
+      "discovered": 9,
+      "started": 9,
+      "executed_non_skipped": 9,
+      "passed": 9,
+      "failed": 0,
+      "errored": 0,
+      "skipped": 0,
+      "unfinished": 0,
+      "unittest_failure_events": 0,
+      "unittest_error_events": 0,
+      "unittest_skip_events": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0
+    },
+    "methods": {
+      "test_route_reference.RectangleReferenceTests.test_adjacent_binary64_clearance_is_unresolved_not_safe": {
+        "started_utc": "2026-10-30T15:53:25.056928+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.056928+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_analytic_crossing_interval_and_disjoint_control": {
+        "started_utc": "2026-10-30T15:53:25.056928+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.056928+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_inclusive_contact_directions_and_zero_length": {
+        "started_utc": "2026-10-30T15:53:25.056928+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.057929+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_rejects_invalid_and_nonrectangular_domain": {
+        "started_utc": "2026-10-30T15:53:25.057929+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.057929+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_safe_structured_route_keeps_hover_and_return_observations": {
+        "started_utc": "2026-10-30T15:53:25.057929+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.057929+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_separate_entries_are_not_concatenated_and_empty_is_not_success": {
+        "started_utc": "2026-10-30T15:53:25.057929+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.058925+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_strict_depot_threshold_and_remaining_connection": {
+        "started_utc": "2026-10-30T15:53:25.058925+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.059928+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside": {
+        "started_utc": "2026-10-30T15:53:25.059928+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.059928+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_unsafe_later_segment_delivery_entry_and_return_are_detected": {
+        "started_utc": "2026-10-30T15:53:25.059928+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-10-30T15:53:25.062146+00:00"
+      }
+    },
+    "subtest_events": [],
+    "failures": [],
+    "errors": [],
+    "skips": [],
+    "extra_cleanup_errors": []
+  },
+  "raw_logs": {
+    "stdout.log": {
+      "path": "C:\\Users\\User\\ilp-software-testing\\.build\\lo54\\20261030T154553Z\\cases\\positive\\repo\\.build\\ci\\lo53\\lo54-20261030T154553Z-positive-1\\oracle\\stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr.log": {
+      "path": "C:\\Users\\User\\ilp-software-testing\\.build\\lo54\\20261030T154553Z\\cases\\positive\\repo\\.build\\ci\\lo53\\lo54-20261030T154553Z-positive-1\\oracle\\stderr.log",
+      "bytes": 1630,
+      "sha256": "4d837884b7427ece527f8bd127b81b136d2c33d953546bdb9afbb6b4c077b38b"
+    }
+  },
+  "execution_context": {
+    "declared_github_actions": false,
+    "github_run_id": "lo54-20261030T154553Z-positive",
+    "github_run_attempt": "1",
+    "github_sha": "8f104558e13d9c11ab597d02f7b8cfaf371ddb20"
+  }
+}

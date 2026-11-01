@@ -1,0 +1,49 @@
+# Software Testing coursework
+
+This repository contains the area editor, drone-delivery service and React map used as the System Under Test (SUT). It combines the ILP V2 drone project with the V3 editor/frontend project. The planner combines original ILP restrictions with accepted editor areas. Only limits 0/-1 block its 2D routes.
+
+## Coursework
+
+- [LO1 Requirements and test choices](docs/coursework/LO1.md)
+- [LO2 Plan and instrumentation](docs/coursework/LO2.md)
+- [LO3 Results and evaluation](docs/coursework/LO3.md)
+- [LO4 Limitations and further testing](docs/coursework/LO4.md)
+- [LO5 Code review and automation](docs/coursework/LO5.md)
+
+The portfolio and self-evaluation are separate submission documents.
+
+## Test provenance
+
+The catalogue has 79 methods:
+
+- Two context-load tests came from the original ILP projects.
+- Forty-eight were added during SUT preparation and integration: 38 Java, three Node and seven HTTP methods.
+- Twenty-nine were added in LO2/LO3: nine Java, nine independent-reference calibration and eleven coursework HTTP methods.
+
+The preparation tests support the coursework but are not original ILP tests or later LO additions. Calibration tests check the reference, not the application. The fixed LO3 yield uses 47 behavioural Java specifications, not the complete catalogue.
+
+Coursework additions are in the drone [instrumentation](drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkInstrumentationTests.java) and [technique](drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkTechniqueTests.java) classes, the editor [technique class](area-editor-service/src/test/java/ilp/ilp_submission_3/CourseworkTechniqueTests.java), [HTTP tests](tests/integration/test_coursework_routes.py) and [reference calibration tests](tests/integration/test_route_reference.py).
+
+## Build and test
+
+Use Java 21, Node 22.20+ in the 22.x line, npm, Python 3.11+ and Git. Git is used by the gates to record identity. From the repository root on Windows:
+
+    .\drone-service\mvnw.cmd -f drone-service/pom.xml --batch-mode clean verify -DfailIfNoTests=true
+    .\area-editor-service\mvnw.cmd -f area-editor-service/pom.xml --batch-mode clean verify -DfailIfNoTests=true
+    npm.cmd --prefix frontend ci
+    npm.cmd --prefix frontend run build
+    npm.cmd --prefix frontend run lint
+    npm.cmd --prefix frontend test
+    python -B tests/ci/run_suite.py --suite oracle --timeout 60 --output .build/new-oracle-run
+    python -B -m unittest discover -s tests/integration -p 'test_system.py' -v
+    python -B tests/ci/run_suite.py --suite coursework-http --timeout 300 --output .build/new-http-run
+
+Build both JARs and install frontend dependencies before HTTP tests. Use fresh output names. On POSIX, use `sh drone-service/mvnw`, `sh area-editor-service/mvnw`, npm and python3. The HTTP tests own their local processes and replace external ILP with a fixture.
+
+The planner/editor ports are 8080/8081. ILP_ENDPOINT selects the original source; AREA_EDITOR_URL selects the editor. [Compose](docker-compose.yml) and its [fixture overlay](tests/integration/docker-compose.fixture.yml) support the separate [deployment smoke check](tests/integration/verify_container_deployment.py).
+
+## Recorded results
+
+The LO notes link to selected [coursework records](evidence/coursework/). These are historical results, not a fresh execution of this folder. Old paths inside them identify where they ran; use the commands above to rerun the current tests. The saved control implementation under evidence explains the automation experiments and is not a current CI entry point.
+
+The retained Java XML copies have the local library-search-path value replaced by an omission notice. Testcase outcomes and timestamps are preserved. Other retained result files have not been rewritten for this submission.

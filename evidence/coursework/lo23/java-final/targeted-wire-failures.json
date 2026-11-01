@@ -1,0 +1,59 @@
+[ {
+  "fault" : "http-error",
+  "received" : [ "/drones", "/service-points", "/restricted-areas" ],
+  "provider_refused" : true,
+  "events" : [ {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51332/drones",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51332/drones",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51332/service-points",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51332/service-points",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51332/restricted-areas",
+    "event" : "attempt"
+  }, {
+    "status" : 503,
+    "url" : "http://127.0.0.1:51332/restricted-areas",
+    "event" : "http-response"
+  } ]
+}, {
+  "fault" : "malformed-json",
+  "received" : [ "/drones", "/service-points", "/restricted-areas" ],
+  "provider_refused" : true,
+  "events" : [ {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51332/drones",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51332/drones",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51332/service-points",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51332/service-points",
+    "event" : "http-response"
+  }, {
+    "method" : "GET",
+    "url" : "http://127.0.0.1:51332/restricted-areas",
+    "event" : "attempt"
+  }, {
+    "status" : 200,
+    "url" : "http://127.0.0.1:51332/restricted-areas",
+    "event" : "http-response"
+  } ]
+} ]

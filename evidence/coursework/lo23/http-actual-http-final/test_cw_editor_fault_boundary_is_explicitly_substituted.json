@@ -1,0 +1,2325 @@
+{
+  "observations": [
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        200,
+        {
+          "totalCost": "3.5",
+          "totalMoves": 15,
+          "dronePaths": [
+            {
+              "droneId": "d1",
+              "deliveries": [
+                {
+                  "deliveryId": 1,
+                  "flightPath": [
+                    {
+                      "lng": "0.0",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00015",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00030",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00045",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00060",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0007499999999999999",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0008999999999999999",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00090",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00090",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00075",
+                      "lat": "1.8369701987210296E-20"
+                    },
+                    {
+                      "lng": "0.0006000000000000001",
+                      "lat": "3.673940397442059E-20"
+                    },
+                    {
+                      "lng": "0.0004500000000000001",
+                      "lat": "5.510910596163089E-20"
+                    },
+                    {
+                      "lng": "0.00030000000000000014",
+                      "lat": "7.347880794884118E-20"
+                    },
+                    {
+                      "lng": "0.00015000000000000015",
+                      "lat": "9.184850993605148E-20"
+                    },
+                    {
+                      "lng": "1.6263032587282567E-19",
+                      "lat": "1.1021821192326178E-19"
+                    },
+                    {
+                      "lng": "0.0",
+                      "lat": "0.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "{\"totalCost\":3.5,\"totalMoves\":15,\"dronePaths\":[{\"droneId\":\"d1\",\"deliveries\":[{\"deliveryId\":1,\"flightPath\":[{\"lng\":0.0,\"lat\":0.0},{\"lng\":1.5E-4,\"lat\":0.0},{\"lng\":3.0E-4,\"lat\":0.0},{\"lng\":4.5E-4,\"lat\":0.0},{\"lng\":6.0E-4,\"lat\":0.0},{\"lng\":7.499999999999999E-4,\"lat\":0.0},{\"lng\":8.999999999999999E-4,\"lat\":0.0},{\"lng\":9.0E-4,\"lat\":0.0},{\"lng\":9.0E-4,\"lat\":0.0},{\"lng\":7.5E-4,\"lat\":1.8369701987210296E-20},{\"lng\":6.000000000000001E-4,\"lat\":3.673940397442059E-20},{\"lng\":4.500000000000001E-4,\"lat\":5.510910596163089E-20},{\"lng\":3.0000000000000014E-4,\"lat\":7.347880794884118E-20},{\"lng\":1.5000000000000015E-4,\"lat\":9.184850993605148E-20},{\"lng\":1.6263032587282567E-19,\"lat\":1.1021821192326178E-19},{\"lng\":0.0,\"lat\":0.0}]}]}]}"
+      ],
+      "public_response_at_ns": 11357015025100
+    },
+    {
+      "route_report": {
+        "verdict": "SAFE",
+        "observed_entries": 1,
+        "nonempty_deliveries": 1,
+        "entries": [
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "deliveries": [
+              {
+                "entry_index": 0,
+                "drone_id": "d1",
+                "delivery_index": 0,
+                "delivery_id": 1,
+                "points": [
+                  {
+                    "lng": "0",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/20000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/10000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "9/20000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/5000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "7499999999999999/10000000000000000000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "8999999999999999/10000000000000000000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "9/10000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "9/10000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/4000",
+                    "lat": "2296212748401287/125000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "6000000000000001/10000000000000000000",
+                    "lat": "3673940397442059/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "4500000000000001/10000000000000000000",
+                    "lat": "5510910596163089/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "15000000000000007/50000000000000000000",
+                    "lat": "3673940397442059/50000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "3000000000000003/20000000000000000000",
+                    "lat": "2296212748401287/25000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "16263032587282567/100000000000000000000000000000000000",
+                    "lat": "5510910596163089/50000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "0",
+                    "lat": "0"
+                  }
+                ],
+                "hover_indices": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 0,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 1,
+            "start": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 2,
+            "start": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 3,
+            "start": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 4,
+            "start": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 5,
+            "start": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 6,
+            "start": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 7,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 8,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 9,
+            "start": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 10,
+            "start": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 11,
+            "start": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 12,
+            "start": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 13,
+            "start": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 14,
+            "start": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 15,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "departure-or-join",
+            "segment_index": -1,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 0,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 1,
+            "start": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 2,
+            "start": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 3,
+            "start": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 4,
+            "start": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 5,
+            "start": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 6,
+            "start": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 7,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 8,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 9,
+            "start": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 10,
+            "start": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 11,
+            "start": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 12,
+            "start": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 13,
+            "start": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 14,
+            "start": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "strict-depot-closeness",
+            "verdict": "SAFE",
+            "distance_squared": "0",
+            "threshold_squared": "9/400000000"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "remaining-depot-connection",
+            "segment_index": -1,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          }
+        ],
+        "fixture_landmarks": [
+          {
+            "entry_index": 0,
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "target_waypoint_indices": [
+              7,
+              8
+            ]
+          }
+        ],
+        "expected_entries": 1,
+        "expected_nonempty_deliveries": 1
+      }
+    },
+    {
+      "label": "complete-safe-control",
+      "ilp": [
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11356999613200
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11356999747800,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11356999769600,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357001836500
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357001967600,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357001990100,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357003695600
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357003847400,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357003871400,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 9,
+          "endpoint": "drones-for-service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357011515600
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 10,
+          "endpoint": "drones-for-service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357011642200,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 133,
+          "body_sha256": "302bb78c13e59c5a2ac7f648866773442249968ddfd7e4fc346f11e282d20348",
+          "intended_body": "[{\"servicePointId\": 1, \"drones\": [{\"id\": \"d1\", \"availability\": [{\"dayOfWeek\": \"MONDAY\", \"from\": \"00:00:00\", \"until\": \"23:59:59\"}]}]}]"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 11,
+          "endpoint": "drones-for-service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357011664200,
+          "status": 200,
+          "body_sha256": "302bb78c13e59c5a2ac7f648866773442249968ddfd7e4fc346f11e282d20348"
+        }
+      ],
+      "editor": [
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357005921000
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "forwarded",
+          "monotonic_ns": 11357008600200,
+          "status": 200,
+          "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357008724300,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 100,
+          "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25",
+          "intended_body": "{\r\n  \"success\" : true,\r\n  \"data\" : {\r\n    \"areas\" : [ ],\r\n    \"total\" : 0\r\n  },\r\n  \"error\" : null\r\n}"
+        },
+        {
+          "case": "test_cw_editor_fault_boundary_is_explicitly_substituted",
+          "sequence": 3,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357008743500,
+          "status": 200,
+          "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25"
+        }
+      ]
+    },
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        503,
+        {
+          "error": "Required upstream data unavailable or invalid"
+        },
+        "{\"error\":\"Required upstream data unavailable or invalid\"}"
+      ],
+      "public_response_at_ns": 11357038385000
+    },
+    {
+      "label": "editor-injected-http-error",
+      "ilp": [
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357025007700
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357025161800,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357025188000,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357027379200
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357027501400,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357027521500,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357029607800
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357029722000,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357029739300,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        }
+      ],
+      "editor": [
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "http-error",
+          "event": "received",
+          "monotonic_ns": 11357031978300
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "http-error",
+          "event": "headers-sent",
+          "monotonic_ns": 11357032109500,
+          "status": 503,
+          "content_type": "application/json",
+          "content_length": 44,
+          "body_sha256": "4aa5d17654a30823a208520a0acf5516f3a138fc4f7f4ed91441a597bcb77506",
+          "intended_body": "{\"error\": \"synthetic-private-source-marker\"}"
+        },
+        {
+          "case": "editor-injected-http-error",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "http-error",
+          "event": "body-written",
+          "monotonic_ns": 11357032132300,
+          "status": 503,
+          "body_sha256": "4aa5d17654a30823a208520a0acf5516f3a138fc4f7f4ed91441a597bcb77506"
+        }
+      ]
+    },
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        503,
+        {
+          "error": "Required upstream data unavailable or invalid"
+        },
+        "{\"error\":\"Required upstream data unavailable or invalid\"}"
+      ],
+      "public_response_at_ns": 11357053613100
+    },
+    {
+      "label": "editor-injected-unsuccessful",
+      "ilp": [
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357043979600
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357044106100,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357044126600,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357046354000
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357046462200,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357046478900,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357048977700
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357049092100,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357049108400,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        }
+      ],
+      "editor": [
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "unsuccessful",
+          "event": "received",
+          "monotonic_ns": 11357051386000
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "unsuccessful",
+          "event": "headers-sent",
+          "monotonic_ns": 11357051510200,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 32,
+          "body_sha256": "9c08ab8b40573abb15f44963e5e37ee900f821be5ea3b9ac7d4b83053aa37d38",
+          "intended_body": "{\"success\": false, \"data\": null}"
+        },
+        {
+          "case": "editor-injected-unsuccessful",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "unsuccessful",
+          "event": "body-written",
+          "monotonic_ns": 11357051531100,
+          "status": 200,
+          "body_sha256": "9c08ab8b40573abb15f44963e5e37ee900f821be5ea3b9ac7d4b83053aa37d38"
+        }
+      ]
+    },
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        503,
+        {
+          "error": "Required upstream data unavailable or invalid"
+        },
+        "{\"error\":\"Required upstream data unavailable or invalid\"}"
+      ],
+      "public_response_at_ns": 11357078387200
+    },
+    {
+      "label": "editor-injected-missing",
+      "ilp": [
+        {
+          "case": "editor-injected-missing",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357071500500
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357071627300,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357071649400,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357073410600
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357073506100,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357073529100,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357075037200
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357075143900,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357075187500,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        }
+      ],
+      "editor": [
+        {
+          "case": "editor-injected-missing",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "missing",
+          "event": "received",
+          "monotonic_ns": 11357076561400
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "missing",
+          "event": "headers-sent",
+          "monotonic_ns": 11357076639200,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 29,
+          "body_sha256": "85ad9c4586b439a1f2ce5516c218bed3c64110ac93bb7c916894240392503053",
+          "intended_body": "{\"success\": true, \"data\": {}}"
+        },
+        {
+          "case": "editor-injected-missing",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "missing",
+          "event": "body-written",
+          "monotonic_ns": 11357076658700,
+          "status": 200,
+          "body_sha256": "85ad9c4586b439a1f2ce5516c218bed3c64110ac93bb7c916894240392503053"
+        }
+      ]
+    },
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        503,
+        {
+          "error": "Required upstream data unavailable or invalid"
+        },
+        "{\"error\":\"Required upstream data unavailable or invalid\"}"
+      ],
+      "public_response_at_ns": 11357090922500
+    },
+    {
+      "label": "editor-injected-null",
+      "ilp": [
+        {
+          "case": "editor-injected-null",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357083665500
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357083783200,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357083805100,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357085758800
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357085860700,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357085881800,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357087305000
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357087401400,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357087422100,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        }
+      ],
+      "editor": [
+        {
+          "case": "editor-injected-null",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "null",
+          "event": "received",
+          "monotonic_ns": 11357088966900
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "null",
+          "event": "headers-sent",
+          "monotonic_ns": 11357089061900,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 4,
+          "body_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "intended_body": "null"
+        },
+        {
+          "case": "editor-injected-null",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "null",
+          "event": "body-written",
+          "monotonic_ns": 11357089101300,
+          "status": 200,
+          "body_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+        }
+      ]
+    },
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        503,
+        {
+          "error": "Required upstream data unavailable or invalid"
+        },
+        "{\"error\":\"Required upstream data unavailable or invalid\"}"
+      ],
+      "public_response_at_ns": 11357103796700
+    },
+    {
+      "label": "editor-injected-malformed",
+      "ilp": [
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357095300300
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357095412800,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357095432800,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357096970100
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357097067600,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357097088700,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357098890400
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357098993300,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357099014600,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        }
+      ],
+      "editor": [
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "malformed",
+          "event": "received",
+          "monotonic_ns": 11357100657200
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "malformed",
+          "event": "headers-sent",
+          "monotonic_ns": 11357100733900,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 10,
+          "body_sha256": "1645a5bdde267735923e8fd0d50a4068131dc6bb80c59a93eefc8f60da830f02",
+          "intended_body": "[{not-json"
+        },
+        {
+          "case": "editor-injected-malformed",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "malformed",
+          "event": "body-written",
+          "monotonic_ns": 11357100754200,
+          "status": 200,
+          "body_sha256": "1645a5bdde267735923e8fd0d50a4068131dc6bb80c59a93eefc8f60da830f02"
+        }
+      ]
+    },
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        503,
+        {
+          "error": "Required upstream data unavailable or invalid"
+        },
+        "{\"error\":\"Required upstream data unavailable or invalid\"}"
+      ],
+      "public_response_at_ns": 11357142030500
+    },
+    {
+      "label": "editor-injected-invalid",
+      "ilp": [
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357134009100
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357134126800,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357134148400,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357135848900
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357135947100,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357135968800,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357137468400
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357137569700,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357137590400,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        }
+      ],
+      "editor": [
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "invalid",
+          "event": "received",
+          "monotonic_ns": 11357139083500
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "invalid",
+          "event": "headers-sent",
+          "monotonic_ns": 11357139233900,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 308,
+          "body_sha256": "d1811060a48f0c26cc049700908df7be210788c2b4c65a5810af07755b48ae32",
+          "intended_body": "{\"success\": true, \"data\": {\"areas\": [{\"id\": 1, \"name\": \"Original ILP no-fly zone\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": -3.1876, \"lat\": 55.9444}, {\"lng\": -3.1874}, {\"lng\": -3.1874, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9444}], \"type\": \"no-fly\"}]}}"
+        },
+        {
+          "case": "editor-injected-invalid",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "invalid",
+          "event": "body-written",
+          "monotonic_ns": 11357139256500,
+          "status": 200,
+          "body_sha256": "d1811060a48f0c26cc049700908df7be210788c2b4c65a5810af07755b48ae32"
+        }
+      ]
+    },
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        503,
+        {
+          "error": "Required upstream data unavailable or invalid"
+        },
+        "{\"error\":\"Required upstream data unavailable or invalid\"}"
+      ],
+      "public_response_at_ns": 11357173343200
+    },
+    {
+      "label": "editor-injected-mixed-invalid",
+      "ilp": [
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357165856400
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357166002400,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 183,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357166024700,
+          "status": 200,
+          "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357167866300
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357167968300,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357167989300,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11357169369400
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11357169463900,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11357169485700,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        }
+      ],
+      "editor": [
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "mixed-invalid",
+          "event": "received",
+          "monotonic_ns": 11357171135100
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "mixed-invalid",
+          "event": "headers-sent",
+          "monotonic_ns": 11357171256000,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 594,
+          "body_sha256": "2f47985471955c4b48401200028e6747bb28618f9cbee02b32efd78c7f184892",
+          "intended_body": "{\"success\": true, \"data\": {\"areas\": [{\"id\": 1, \"name\": \"Original ILP no-fly zone\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": -3.1876, \"lat\": 55.9444}, {\"lng\": -3.1874, \"lat\": 55.9444}, {\"lng\": -3.1874, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9444}], \"type\": \"no-fly\"}, {\"id\": 1, \"name\": \"Original ILP no-fly zone\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": -3.1876, \"lat\": 55.9444}, {\"lng\": -3.1874}, {\"lng\": -3.1874, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9444}], \"type\": \"no-fly\"}]}}"
+        },
+        {
+          "case": "editor-injected-mixed-invalid",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "mixed-invalid",
+          "event": "body-written",
+          "monotonic_ns": 11357171276700,
+          "status": 200,
+          "body_sha256": "2f47985471955c4b48401200028e6747bb28618f9cbee02b32efd78c7f184892"
+        }
+      ]
+    }
+  ],
+  "final_ilp_journal": [
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 0,
+      "endpoint": "drones",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11357165856400
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 1,
+      "endpoint": "drones",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11357166002400,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 183,
+      "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db",
+      "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 10.0, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 2,
+      "endpoint": "drones",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11357166024700,
+      "status": 200,
+      "body_sha256": "93616df17bebf3eb9ea9d361ba58a7064364c11017889ca5b2e04095422cb8db"
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 3,
+      "endpoint": "service-points",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11357167866300
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 4,
+      "endpoint": "service-points",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11357167968300,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 70,
+      "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+      "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 5,
+      "endpoint": "service-points",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11357167989300,
+      "status": 200,
+      "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 6,
+      "endpoint": "restricted-areas",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11357169369400
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 7,
+      "endpoint": "restricted-areas",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11357169463900,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 248,
+      "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+      "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 8,
+      "endpoint": "restricted-areas",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11357169485700,
+      "status": 200,
+      "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+    }
+  ],
+  "final_editor_journal": [
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 0,
+      "endpoint": "api/areas",
+      "mode": "mixed-invalid",
+      "event": "received",
+      "monotonic_ns": 11357171135100
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 1,
+      "endpoint": "api/areas",
+      "mode": "mixed-invalid",
+      "event": "headers-sent",
+      "monotonic_ns": 11357171256000,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 594,
+      "body_sha256": "2f47985471955c4b48401200028e6747bb28618f9cbee02b32efd78c7f184892",
+      "intended_body": "{\"success\": true, \"data\": {\"areas\": [{\"id\": 1, \"name\": \"Original ILP no-fly zone\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": -3.1876, \"lat\": 55.9444}, {\"lng\": -3.1874, \"lat\": 55.9444}, {\"lng\": -3.1874, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9444}], \"type\": \"no-fly\"}, {\"id\": 1, \"name\": \"Original ILP no-fly zone\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": -3.1876, \"lat\": 55.9444}, {\"lng\": -3.1874}, {\"lng\": -3.1874, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9446}, {\"lng\": -3.1876, \"lat\": 55.9444}], \"type\": \"no-fly\"}]}}"
+    },
+    {
+      "case": "editor-injected-mixed-invalid",
+      "sequence": 2,
+      "endpoint": "api/areas",
+      "mode": "mixed-invalid",
+      "event": "body-written",
+      "monotonic_ns": 11357171276700,
+      "status": 200,
+      "body_sha256": "2f47985471955c4b48401200028e6747bb28618f9cbee02b32efd78c7f184892"
+    }
+  ],
+  "controlled_payloads": {
+    "drones": [
+      {
+        "id": "d1",
+        "name": "Fixture drone",
+        "capability": {
+          "cooling": true,
+          "heating": true,
+          "capacity": 10.0,
+          "maxMoves": 1000,
+          "costPerMove": 0.1,
+          "costInitial": 1.0,
+          "costFinal": 1.0
+        }
+      }
+    ],
+    "service-points": [
+      {
+        "id": 1,
+        "name": "Fixture depot",
+        "location": {
+          "lng": 0,
+          "lat": 0
+        }
+      }
+    ],
+    "restricted-areas": [
+      {
+        "name": "original away from route",
+        "limits": {
+          "lower": 0,
+          "upper": -1
+        },
+        "vertices": [
+          {
+            "lng": 0.002,
+            "lat": 0.001
+          },
+          {
+            "lng": 0.003,
+            "lat": 0.001
+          },
+          {
+            "lng": 0.003,
+            "lat": 0.002
+          },
+          {
+            "lng": 0.002,
+            "lat": 0.002
+          },
+          {
+            "lng": 0.002,
+            "lat": 0.001
+          }
+        ],
+        "id": 1
+      }
+    ],
+    "drones-for-service-points": [
+      {
+        "servicePointId": 1,
+        "drones": [
+          {
+            "id": "d1",
+            "availability": [
+              {
+                "dayOfWeek": "MONDAY",
+                "from": "00:00:00",
+                "until": "23:59:59"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accepted_editor_model": {}
+}

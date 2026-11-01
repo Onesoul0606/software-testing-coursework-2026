@@ -1,0 +1,3095 @@
+[ {
+  "frame" : {
+    "label" : "NO_FLY/NO_FLY/SAME_RING/COLLIDING_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "SAME_RING",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/NO_FLY/SAME_RING/DISTINCT_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "SAME_RING",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/NO_FLY/OVERLAPPING_DISTINCT/COLLIDING_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/NO_FLY/OVERLAPPING_DISTINCT/DISTINCT_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/NO_FLY/DISJOINT/COLLIDING_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "DISJOINT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/NO_FLY/DISJOINT/DISTINCT_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "DISJOINT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/BOUNDED/SAME_RING/COLLIDING_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "SAME_RING",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/BOUNDED/SAME_RING/DISTINCT_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "SAME_RING",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/BOUNDED/OVERLAPPING_DISTINCT/COLLIDING_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/BOUNDED/OVERLAPPING_DISTINCT/DISTINCT_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/BOUNDED/DISJOINT/COLLIDING_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "DISJOINT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "NO_FLY/BOUNDED/DISJOINT/DISTINCT_ID_AND_NAME",
+    "original" : "NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "DISJOINT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/NO_FLY/SAME_RING/COLLIDING_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "SAME_RING",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/NO_FLY/SAME_RING/DISTINCT_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "SAME_RING",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/NO_FLY/OVERLAPPING_DISTINCT/COLLIDING_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/NO_FLY/OVERLAPPING_DISTINCT/DISTINCT_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/NO_FLY/DISJOINT/COLLIDING_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "DISJOINT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/NO_FLY/DISJOINT/DISTINCT_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "NO_FLY",
+    "relationship" : "DISJOINT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/BOUNDED/SAME_RING/COLLIDING_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "SAME_RING",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/BOUNDED/SAME_RING/DISTINCT_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "SAME_RING",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":2.0,\"lat\":2.0},{\"lng\":2.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":0.0},{\"lng\":0.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/BOUNDED/OVERLAPPING_DISTINCT/COLLIDING_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/BOUNDED/OVERLAPPING_DISTINCT/DISTINCT_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "OVERLAPPING_DISTINCT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":1.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":0.0},{\"lng\":3.0,\"lat\":2.0},{\"lng\":1.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 1.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 3.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 1.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/BOUNDED/DISJOINT/COLLIDING_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "DISJOINT",
+    "identity" : "COLLIDING_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":7,\"name\":\"original\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "UNBOUNDED_NON_NO_FLY/BOUNDED/DISJOINT/DISTINCT_ID_AND_NAME",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : "BOUNDED",
+    "relationship" : "DISJOINT",
+    "identity" : "DISTINCT_ID_AND_NAME"
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  }, {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "ILP-only/NO_FLY",
+    "original" : "NO_FLY",
+    "editor" : null,
+    "relationship" : null,
+    "identity" : null
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 0,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : true
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "ILP-only/UNBOUNDED_NON_NO_FLY",
+    "original" : "UNBOUNDED_NON_NO_FLY",
+    "editor" : null,
+    "relationship" : null,
+    "identity" : null
+  },
+  "original_input" : [ {
+    "id" : 7,
+    "name" : "original",
+    "limits" : {
+      "lower" : 20,
+      "upper" : -1
+    },
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    } ],
+    "noFlyZone" : false
+  } ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[]},\"error\":null}",
+  "expected" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 7,
+    "name" : "original",
+    "lower" : 20,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 0.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 2.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 0.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "Editor-only/NO_FLY",
+    "original" : null,
+    "editor" : "NO_FLY",
+    "relationship" : null,
+    "identity" : null
+  },
+  "original_input" : [ ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ],
+  "actual" : [ {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 0,
+    "upper" : -1,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : true
+  } ]
+}, {
+  "frame" : {
+    "label" : "Editor-only/BOUNDED",
+    "original" : null,
+    "editor" : "BOUNDED",
+    "relationship" : null,
+    "identity" : null
+  },
+  "original_input" : [ ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[{\"id\":99,\"name\":\"editor\",\"type\":\"restricted\",\"limits\":{\"lower\":20,\"upper\":40},\"vertices\":[{\"lng\":4.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":0.0},{\"lng\":6.0,\"lat\":2.0},{\"lng\":4.0,\"lat\":2.0}]}]},\"error\":null}",
+  "expected" : [ {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ],
+  "actual" : [ {
+    "id" : 99,
+    "name" : "editor",
+    "lower" : 20,
+    "upper" : 40,
+    "vertices" : [ {
+      "lng" : 4.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 0.0
+    }, {
+      "lng" : 6.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 2.0
+    }, {
+      "lng" : 4.0,
+      "lat" : 0.0
+    } ],
+    "noFly" : false
+  } ]
+}, {
+  "frame" : {
+    "label" : "both-valid-empty",
+    "original" : null,
+    "editor" : null,
+    "relationship" : null,
+    "identity" : null
+  },
+  "original_input" : [ ],
+  "editor_wire_input" : "{\"success\":true,\"data\":{\"areas\":[]},\"error\":null}",
+  "expected" : [ ],
+  "actual" : [ ]
+} ]

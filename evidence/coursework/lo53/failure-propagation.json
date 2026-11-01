@@ -1,0 +1,377 @@
+{
+  "status": "PASS",
+  "scope": "Isolated synthetic automation checks, not production tests or hosted CI failure verification",
+  "checks": [
+    {
+      "case": "missing",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\missing\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\missing\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "MISSING_TEST_FILE",
+      "worker_exit": 2,
+      "counts": null,
+      "child_dead": null
+    },
+    {
+      "case": "import",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\import\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\import\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "IMPORT_ERROR",
+      "worker_exit": 2,
+      "counts": null,
+      "child_dead": null
+    },
+    {
+      "case": "zero",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\zero\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\zero\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "ZERO_TESTS",
+      "worker_exit": 2,
+      "counts": null,
+      "child_dead": null
+    },
+    {
+      "case": "minimum",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\minimum\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\minimum\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "status": "DISCOVERY_CONTRACT_ERROR",
+      "worker_exit": 2,
+      "counts": null,
+      "child_dead": null
+    },
+    {
+      "case": "assertion",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\assertion\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\assertion\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "status": "TEST_FAILURE",
+      "worker_exit": 1,
+      "counts": {
+        "discovered": 9,
+        "started": 9,
+        "executed_non_skipped": 9,
+        "passed": 8,
+        "failed": 1,
+        "errored": 0,
+        "skipped": 0,
+        "unfinished": 0,
+        "unittest_failure_events": 1,
+        "unittest_error_events": 0,
+        "unittest_skip_events": 0,
+        "expected_failures": 0,
+        "unexpected_successes": 0
+      },
+      "child_dead": null
+    },
+    {
+      "case": "error",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\error\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\error\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "status": "TEST_FAILURE",
+      "worker_exit": 1,
+      "counts": {
+        "discovered": 9,
+        "started": 9,
+        "executed_non_skipped": 9,
+        "passed": 8,
+        "failed": 0,
+        "errored": 1,
+        "skipped": 0,
+        "unfinished": 0,
+        "unittest_failure_events": 0,
+        "unittest_error_events": 1,
+        "unittest_skip_events": 0,
+        "expected_failures": 0,
+        "unexpected_successes": 0
+      },
+      "child_dead": null
+    },
+    {
+      "case": "all-skipped",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\all-skipped\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\all-skipped\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "status": "TEST_FAILURE",
+      "worker_exit": 1,
+      "counts": {
+        "discovered": 9,
+        "started": 9,
+        "executed_non_skipped": 0,
+        "passed": 0,
+        "failed": 0,
+        "errored": 0,
+        "skipped": 9,
+        "unfinished": 0,
+        "unittest_failure_events": 0,
+        "unittest_error_events": 0,
+        "unittest_skip_events": 9,
+        "expected_failures": 0,
+        "unexpected_successes": 0
+      },
+      "child_dead": null
+    },
+    {
+      "case": "failure-and-cleanup",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\failure-and-cleanup\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\failure-and-cleanup\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "status": "TEST_FAILURE",
+      "worker_exit": 1,
+      "counts": {
+        "discovered": 9,
+        "started": 9,
+        "executed_non_skipped": 9,
+        "passed": 8,
+        "failed": 1,
+        "errored": 0,
+        "skipped": 0,
+        "unfinished": 0,
+        "unittest_failure_events": 1,
+        "unittest_error_events": 1,
+        "unittest_skip_events": 0,
+        "expected_failures": 0,
+        "unexpected_successes": 0
+      },
+      "child_dead": null
+    },
+    {
+      "case": "interrupted",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\interrupted\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\interrupted\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 130,
+      "actual_exit": 130,
+      "status": "INTERRUPTED",
+      "worker_exit": 130,
+      "counts": {
+        "discovered": 9,
+        "started": 1,
+        "executed_non_skipped": 1,
+        "passed": 0,
+        "failed": 0,
+        "errored": 0,
+        "skipped": 0,
+        "unfinished": 1,
+        "unittest_failure_events": 0,
+        "unittest_error_events": 0,
+        "unittest_skip_events": 0,
+        "expected_failures": 0,
+        "unexpected_successes": 0
+      },
+      "child_dead": null
+    },
+    {
+      "case": "collector-error",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\collector-error\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\collector-error\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 3,
+      "actual_exit": 3,
+      "status": "EVIDENCE_ERROR",
+      "worker_exit": 3,
+      "counts": null,
+      "child_dead": null
+    },
+    {
+      "case": "timeout-owned-child",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\timeout-owned-child\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\timeout-owned-child\\.build\\result",
+        "--timeout",
+        "1"
+      ],
+      "expected_exit": 124,
+      "actual_exit": 124,
+      "status": "TIMEOUT",
+      "worker_exit": 1,
+      "counts": null,
+      "child_dead": true
+    },
+    {
+      "case": "success-control",
+      "command": [
+        "C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "-B",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\success-control\\tests\\ci\\run_suite.py",
+        "--suite",
+        "oracle",
+        "--output",
+        "C:\\Users\\User\\ilp-software-testing\\.build\\lo53\\20261030T145953Z\\synthetic-wrapper-checks\\success-control\\.build\\result",
+        "--timeout",
+        "10"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "status": "PASS",
+      "worker_exit": 0,
+      "counts": {
+        "discovered": 9,
+        "started": 9,
+        "executed_non_skipped": 9,
+        "passed": 9,
+        "failed": 0,
+        "errored": 0,
+        "skipped": 0,
+        "unfinished": 0,
+        "unittest_failure_events": 0,
+        "unittest_error_events": 0,
+        "unittest_skip_events": 0,
+        "expected_failures": 0,
+        "unexpected_successes": 0
+      },
+      "child_dead": null
+    },
+    {
+      "case": "missing-java",
+      "actual_exit": 4,
+      "status": "PREREQUISITE_ERROR",
+      "worker_exit": 4
+    },
+    {
+      "case": "duplicate-evidence-directory",
+      "actual_exit": 3,
+      "original_evidence_unchanged": true
+    }
+  ],
+  "actual_http_owned_pids_dead": [
+    35004,
+    28080,
+    36264,
+    30216
+  ],
+  "http_cleanup": {
+    "processes": [
+      {
+        "pid": 35004,
+        "exit_code": 1
+      },
+      {
+        "pid": 28080,
+        "exit_code": 1
+      },
+      {
+        "pid": 36264,
+        "exit_code": 1
+      },
+      {
+        "pid": 30216,
+        "exit_code": 1
+      }
+    ],
+    "server_threads_alive": [
+      false,
+      false
+    ],
+    "active_requests": [
+      0,
+      0
+    ],
+    "errors": []
+  },
+  "helper_sha256": "f49de0d446eec4149b1b8da4e398a9dbd306113fd020b8cbedf475e2617feaf5"
+}

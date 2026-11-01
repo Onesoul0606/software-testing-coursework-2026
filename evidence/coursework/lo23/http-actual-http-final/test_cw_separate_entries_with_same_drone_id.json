@@ -1,0 +1,2220 @@
+{
+  "observations": [
+    {
+      "dispatches": [
+        {
+          "id": 1,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0009,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        },
+        {
+          "id": 2,
+          "date": "2026-10-12",
+          "time": "12:00:00",
+          "delivery": {
+            "lng": 0.0012,
+            "lat": 0
+          },
+          "requirements": {
+            "capacity": 1,
+            "cooling": false,
+            "heating": false
+          }
+        }
+      ],
+      "public_response": [
+        200,
+        {
+          "totalCost": "7.3",
+          "totalMoves": 33,
+          "dronePaths": [
+            {
+              "droneId": "d1",
+              "deliveries": [
+                {
+                  "deliveryId": 1,
+                  "flightPath": [
+                    {
+                      "lng": "0.0",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00015",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00030",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00045",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00060",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0007499999999999999",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0008999999999999999",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00090",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00090",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00075",
+                      "lat": "1.8369701987210296E-20"
+                    },
+                    {
+                      "lng": "0.0006000000000000001",
+                      "lat": "3.673940397442059E-20"
+                    },
+                    {
+                      "lng": "0.0004500000000000001",
+                      "lat": "5.510910596163089E-20"
+                    },
+                    {
+                      "lng": "0.00030000000000000014",
+                      "lat": "7.347880794884118E-20"
+                    },
+                    {
+                      "lng": "0.00015000000000000015",
+                      "lat": "9.184850993605148E-20"
+                    },
+                    {
+                      "lng": "1.6263032587282567E-19",
+                      "lat": "1.1021821192326178E-19"
+                    },
+                    {
+                      "lng": "0.0",
+                      "lat": "0.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "droneId": "d1",
+              "deliveries": [
+                {
+                  "deliveryId": 2,
+                  "flightPath": [
+                    {
+                      "lng": "0.0",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00015",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00030",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00045",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00060",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0007499999999999999",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0008999999999999999",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00105",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0012",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.0012",
+                      "lat": "0.0"
+                    },
+                    {
+                      "lng": "0.00105",
+                      "lat": "1.8369701987210296E-20"
+                    },
+                    {
+                      "lng": "0.00090",
+                      "lat": "3.673940397442059E-20"
+                    },
+                    {
+                      "lng": "0.00075",
+                      "lat": "5.510910596163089E-20"
+                    },
+                    {
+                      "lng": "0.0006000000000000001",
+                      "lat": "7.347880794884118E-20"
+                    },
+                    {
+                      "lng": "0.0004500000000000001",
+                      "lat": "9.184850993605148E-20"
+                    },
+                    {
+                      "lng": "0.00030000000000000014",
+                      "lat": "1.1021821192326178E-19"
+                    },
+                    {
+                      "lng": "0.00015000000000000015",
+                      "lat": "1.2858791391047207E-19"
+                    },
+                    {
+                      "lng": "1.6263032587282567E-19",
+                      "lat": "1.4695761589768237E-19"
+                    },
+                    {
+                      "lng": "0.0",
+                      "lat": "0.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "{\"totalCost\":7.3,\"totalMoves\":33,\"dronePaths\":[{\"droneId\":\"d1\",\"deliveries\":[{\"deliveryId\":1,\"flightPath\":[{\"lng\":0.0,\"lat\":0.0},{\"lng\":1.5E-4,\"lat\":0.0},{\"lng\":3.0E-4,\"lat\":0.0},{\"lng\":4.5E-4,\"lat\":0.0},{\"lng\":6.0E-4,\"lat\":0.0},{\"lng\":7.499999999999999E-4,\"lat\":0.0},{\"lng\":8.999999999999999E-4,\"lat\":0.0},{\"lng\":9.0E-4,\"lat\":0.0},{\"lng\":9.0E-4,\"lat\":0.0},{\"lng\":7.5E-4,\"lat\":1.8369701987210296E-20},{\"lng\":6.000000000000001E-4,\"lat\":3.673940397442059E-20},{\"lng\":4.500000000000001E-4,\"lat\":5.510910596163089E-20},{\"lng\":3.0000000000000014E-4,\"lat\":7.347880794884118E-20},{\"lng\":1.5000000000000015E-4,\"lat\":9.184850993605148E-20},{\"lng\":1.6263032587282567E-19,\"lat\":1.1021821192326178E-19},{\"lng\":0.0,\"lat\":0.0}]}]},{\"droneId\":\"d1\",\"deliveries\":[{\"deliveryId\":2,\"flightPath\":[{\"lng\":0.0,\"lat\":0.0},{\"lng\":1.5E-4,\"lat\":0.0},{\"lng\":3.0E-4,\"lat\":0.0},{\"lng\":4.5E-4,\"lat\":0.0},{\"lng\":6.0E-4,\"lat\":0.0},{\"lng\":7.499999999999999E-4,\"lat\":0.0},{\"lng\":8.999999999999999E-4,\"lat\":0.0},{\"lng\":0.00105,\"lat\":0.0},{\"lng\":0.0012,\"lat\":0.0},{\"lng\":0.0012,\"lat\":0.0},{\"lng\":0.00105,\"lat\":1.8369701987210296E-20},{\"lng\":9.0E-4,\"lat\":3.673940397442059E-20},{\"lng\":7.5E-4,\"lat\":5.510910596163089E-20},{\"lng\":6.000000000000001E-4,\"lat\":7.347880794884118E-20},{\"lng\":4.500000000000001E-4,\"lat\":9.184850993605148E-20},{\"lng\":3.0000000000000014E-4,\"lat\":1.1021821192326178E-19},{\"lng\":1.5000000000000015E-4,\"lat\":1.2858791391047207E-19},{\"lng\":1.6263032587282567E-19,\"lat\":1.4695761589768237E-19},{\"lng\":0.0,\"lat\":0.0}]}]}]}"
+      ],
+      "public_response_at_ns": 11362463476800
+    },
+    {
+      "route_report": {
+        "verdict": "SAFE",
+        "observed_entries": 2,
+        "nonempty_deliveries": 2,
+        "entries": [
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "deliveries": [
+              {
+                "entry_index": 0,
+                "drone_id": "d1",
+                "delivery_index": 0,
+                "delivery_id": 1,
+                "points": [
+                  {
+                    "lng": "0",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/20000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/10000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "9/20000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/5000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "7499999999999999/10000000000000000000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "8999999999999999/10000000000000000000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "9/10000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "9/10000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/4000",
+                    "lat": "2296212748401287/125000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "6000000000000001/10000000000000000000",
+                    "lat": "3673940397442059/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "4500000000000001/10000000000000000000",
+                    "lat": "5510910596163089/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "15000000000000007/50000000000000000000",
+                    "lat": "3673940397442059/50000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "3000000000000003/20000000000000000000",
+                    "lat": "2296212748401287/25000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "16263032587282567/100000000000000000000000000000000000",
+                    "lat": "5510910596163089/50000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "0",
+                    "lat": "0"
+                  }
+                ],
+                "hover_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "deliveries": [
+              {
+                "entry_index": 1,
+                "drone_id": "d1",
+                "delivery_index": 0,
+                "delivery_id": 2,
+                "points": [
+                  {
+                    "lng": "0",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/20000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/10000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "9/20000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/5000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "7499999999999999/10000000000000000000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "8999999999999999/10000000000000000000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "21/20000",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/2500",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "3/2500",
+                    "lat": "0"
+                  },
+                  {
+                    "lng": "21/20000",
+                    "lat": "2296212748401287/125000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "9/10000",
+                    "lat": "3673940397442059/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "3/4000",
+                    "lat": "5510910596163089/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "6000000000000001/10000000000000000000",
+                    "lat": "3673940397442059/50000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "4500000000000001/10000000000000000000",
+                    "lat": "2296212748401287/25000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "15000000000000007/50000000000000000000",
+                    "lat": "5510910596163089/50000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "3000000000000003/20000000000000000000",
+                    "lat": "12858791391047207/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "16263032587282567/100000000000000000000000000000000000",
+                    "lat": "14695761589768237/100000000000000000000000000000000000"
+                  },
+                  {
+                    "lng": "0",
+                    "lat": "0"
+                  }
+                ],
+                "hover_indices": [
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 0,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 1,
+            "start": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 2,
+            "start": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 3,
+            "start": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 4,
+            "start": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 5,
+            "start": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 6,
+            "start": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 7,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 8,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 9,
+            "start": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 10,
+            "start": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 11,
+            "start": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 12,
+            "start": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 13,
+            "start": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 14,
+            "start": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "waypoint",
+            "point_index": 15,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "departure-or-join",
+            "segment_index": -1,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 0,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 1,
+            "start": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 2,
+            "start": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 3,
+            "start": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 4,
+            "start": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 5,
+            "start": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 6,
+            "start": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 7,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 8,
+            "start": {
+              "lng": "9/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 9,
+            "start": {
+              "lng": "3/4000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 10,
+            "start": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 11,
+            "start": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 12,
+            "start": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 13,
+            "start": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "returned-segment",
+            "segment_index": 14,
+            "start": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "strict-depot-closeness",
+            "verdict": "SAFE",
+            "distance_squared": "0",
+            "threshold_squared": "9/400000000"
+          },
+          {
+            "entry_index": 0,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "kind": "remaining-depot-connection",
+            "segment_index": -1,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 0,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 1,
+            "start": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 2,
+            "start": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 3,
+            "start": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 4,
+            "start": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 5,
+            "start": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 6,
+            "start": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 7,
+            "start": {
+              "lng": "21/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "21/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 8,
+            "start": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 9,
+            "start": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 10,
+            "start": {
+              "lng": "21/20000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "21/20000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 11,
+            "start": {
+              "lng": "9/10000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 12,
+            "start": {
+              "lng": "3/4000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3/4000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 13,
+            "start": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 14,
+            "start": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 15,
+            "start": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 16,
+            "start": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "12858791391047207/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "12858791391047207/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 17,
+            "start": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "14695761589768237/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "14695761589768237/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "waypoint",
+            "point_index": 18,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "departure-or-join",
+            "segment_index": -1,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 0,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 1,
+            "start": {
+              "lng": "3/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 2,
+            "start": {
+              "lng": "3/10000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 3,
+            "start": {
+              "lng": "9/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 4,
+            "start": {
+              "lng": "3/5000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 5,
+            "start": {
+              "lng": "7499999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 6,
+            "start": {
+              "lng": "8999999999999999/10000000000000000000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "21/20000",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 7,
+            "start": {
+              "lng": "21/20000",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 8,
+            "start": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 9,
+            "start": {
+              "lng": "3/2500",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "21/20000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 10,
+            "start": {
+              "lng": "21/20000",
+              "lat": "2296212748401287/125000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "9/10000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 11,
+            "start": {
+              "lng": "9/10000",
+              "lat": "3673940397442059/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3/4000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 12,
+            "start": {
+              "lng": "3/4000",
+              "lat": "5510910596163089/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 13,
+            "start": {
+              "lng": "6000000000000001/10000000000000000000",
+              "lat": "3673940397442059/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 14,
+            "start": {
+              "lng": "4500000000000001/10000000000000000000",
+              "lat": "2296212748401287/25000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 15,
+            "start": {
+              "lng": "15000000000000007/50000000000000000000",
+              "lat": "5510910596163089/50000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "12858791391047207/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 16,
+            "start": {
+              "lng": "3000000000000003/20000000000000000000",
+              "lat": "12858791391047207/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "14695761589768237/100000000000000000000000000000000000"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "returned-segment",
+            "segment_index": 17,
+            "start": {
+              "lng": "16263032587282567/100000000000000000000000000000000000",
+              "lat": "14695761589768237/100000000000000000000000000000000000"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "strict-depot-closeness",
+            "verdict": "SAFE",
+            "distance_squared": "0",
+            "threshold_squared": "9/400000000"
+          },
+          {
+            "entry_index": 1,
+            "drone_id": "d1",
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "kind": "remaining-depot-connection",
+            "segment_index": -1,
+            "start": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "end": {
+              "lng": "0",
+              "lat": "0"
+            },
+            "restriction": "ILP:0:1",
+            "verdict": "SAFE",
+            "reason": "disjoint closed intervals, including sensitivity guard"
+          }
+        ],
+        "fixture_landmarks": [
+          {
+            "entry_index": 0,
+            "delivery_index": 0,
+            "delivery_id": 1,
+            "target_waypoint_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "entry_index": 1,
+            "delivery_index": 0,
+            "delivery_id": 2,
+            "target_waypoint_indices": [
+              8,
+              9
+            ]
+          }
+        ],
+        "expected_entries": 2,
+        "expected_nonempty_deliveries": 2
+      }
+    },
+    {
+      "label": "complete-safe-control",
+      "ilp": [
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 0,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11362430252700
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 1,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11362430390400,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 180,
+          "body_sha256": "820bea80c65d812b45242a7a505c9233844ccb4d7c7cf219d39ac2cdbfb7009b",
+          "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 1, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 2,
+          "endpoint": "drones",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11362430432600,
+          "status": 200,
+          "body_sha256": "820bea80c65d812b45242a7a505c9233844ccb4d7c7cf219d39ac2cdbfb7009b"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 3,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11362432231700
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 4,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11362432334600,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 70,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+          "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 5,
+          "endpoint": "service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11362432351500,
+          "status": 200,
+          "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 6,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11362433935100
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 7,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11362434041300,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 248,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+          "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 8,
+          "endpoint": "restricted-areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11362434062600,
+          "status": 200,
+          "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 9,
+          "endpoint": "drones-for-service-points",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11362460580400
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 10,
+          "endpoint": "drones-for-service-points",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11362460687000,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 133,
+          "body_sha256": "302bb78c13e59c5a2ac7f648866773442249968ddfd7e4fc346f11e282d20348",
+          "intended_body": "[{\"servicePointId\": 1, \"drones\": [{\"id\": \"d1\", \"availability\": [{\"dayOfWeek\": \"MONDAY\", \"from\": \"00:00:00\", \"until\": \"23:59:59\"}]}]}]"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 11,
+          "endpoint": "drones-for-service-points",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11362460707500,
+          "status": 200,
+          "body_sha256": "302bb78c13e59c5a2ac7f648866773442249968ddfd7e4fc346f11e282d20348"
+        }
+      ],
+      "editor": [
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 0,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "received",
+          "monotonic_ns": 11362435631900
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 1,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "forwarded",
+          "monotonic_ns": 11362458214400,
+          "status": 200,
+          "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 2,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "headers-sent",
+          "monotonic_ns": 11362458314400,
+          "status": 200,
+          "content_type": "application/json",
+          "content_length": 100,
+          "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25",
+          "intended_body": "{\r\n  \"success\" : true,\r\n  \"data\" : {\r\n    \"areas\" : [ ],\r\n    \"total\" : 0\r\n  },\r\n  \"error\" : null\r\n}"
+        },
+        {
+          "case": "capacity-one-separate-entries",
+          "sequence": 3,
+          "endpoint": "api/areas",
+          "mode": "healthy",
+          "event": "body-written",
+          "monotonic_ns": 11362458331000,
+          "status": 200,
+          "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25"
+        }
+      ]
+    }
+  ],
+  "final_ilp_journal": [
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 0,
+      "endpoint": "drones",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11362430252700
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 1,
+      "endpoint": "drones",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11362430390400,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 180,
+      "body_sha256": "820bea80c65d812b45242a7a505c9233844ccb4d7c7cf219d39ac2cdbfb7009b",
+      "intended_body": "[{\"id\": \"d1\", \"name\": \"Fixture drone\", \"capability\": {\"cooling\": true, \"heating\": true, \"capacity\": 1, \"maxMoves\": 1000, \"costPerMove\": 0.1, \"costInitial\": 1.0, \"costFinal\": 1.0}}]"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 2,
+      "endpoint": "drones",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11362430432600,
+      "status": 200,
+      "body_sha256": "820bea80c65d812b45242a7a505c9233844ccb4d7c7cf219d39ac2cdbfb7009b"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 3,
+      "endpoint": "service-points",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11362432231700
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 4,
+      "endpoint": "service-points",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11362432334600,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 70,
+      "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4",
+      "intended_body": "[{\"id\": 1, \"name\": \"Fixture depot\", \"location\": {\"lng\": 0, \"lat\": 0}}]"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 5,
+      "endpoint": "service-points",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11362432351500,
+      "status": 200,
+      "body_sha256": "b3b9ffbd08c3526f810b06033655ec5d05490ca22398ca83ff44d7f80b6c8cf4"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 6,
+      "endpoint": "restricted-areas",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11362433935100
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 7,
+      "endpoint": "restricted-areas",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11362434041300,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 248,
+      "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f",
+      "intended_body": "[{\"name\": \"original away from route\", \"limits\": {\"lower\": 0, \"upper\": -1}, \"vertices\": [{\"lng\": 0.002, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.001}, {\"lng\": 0.003, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.002}, {\"lng\": 0.002, \"lat\": 0.001}], \"id\": 1}]"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 8,
+      "endpoint": "restricted-areas",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11362434062600,
+      "status": 200,
+      "body_sha256": "172c25f28a885f06bb218ea31293d26287a862ec99079519972b70af64d2880f"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 9,
+      "endpoint": "drones-for-service-points",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11362460580400
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 10,
+      "endpoint": "drones-for-service-points",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11362460687000,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 133,
+      "body_sha256": "302bb78c13e59c5a2ac7f648866773442249968ddfd7e4fc346f11e282d20348",
+      "intended_body": "[{\"servicePointId\": 1, \"drones\": [{\"id\": \"d1\", \"availability\": [{\"dayOfWeek\": \"MONDAY\", \"from\": \"00:00:00\", \"until\": \"23:59:59\"}]}]}]"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 11,
+      "endpoint": "drones-for-service-points",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11362460707500,
+      "status": 200,
+      "body_sha256": "302bb78c13e59c5a2ac7f648866773442249968ddfd7e4fc346f11e282d20348"
+    }
+  ],
+  "final_editor_journal": [
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 0,
+      "endpoint": "api/areas",
+      "mode": "healthy",
+      "event": "received",
+      "monotonic_ns": 11362435631900
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 1,
+      "endpoint": "api/areas",
+      "mode": "healthy",
+      "event": "forwarded",
+      "monotonic_ns": 11362458214400,
+      "status": 200,
+      "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 2,
+      "endpoint": "api/areas",
+      "mode": "healthy",
+      "event": "headers-sent",
+      "monotonic_ns": 11362458314400,
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 100,
+      "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25",
+      "intended_body": "{\r\n  \"success\" : true,\r\n  \"data\" : {\r\n    \"areas\" : [ ],\r\n    \"total\" : 0\r\n  },\r\n  \"error\" : null\r\n}"
+    },
+    {
+      "case": "capacity-one-separate-entries",
+      "sequence": 3,
+      "endpoint": "api/areas",
+      "mode": "healthy",
+      "event": "body-written",
+      "monotonic_ns": 11362458331000,
+      "status": 200,
+      "body_sha256": "3f0d53a96f9496e09b2f76f72d2ef04f1616749c2986520d9077c897b5525d25"
+    }
+  ],
+  "controlled_payloads": {
+    "drones": [
+      {
+        "id": "d1",
+        "name": "Fixture drone",
+        "capability": {
+          "cooling": true,
+          "heating": true,
+          "capacity": 1,
+          "maxMoves": 1000,
+          "costPerMove": 0.1,
+          "costInitial": 1.0,
+          "costFinal": 1.0
+        }
+      }
+    ],
+    "service-points": [
+      {
+        "id": 1,
+        "name": "Fixture depot",
+        "location": {
+          "lng": 0,
+          "lat": 0
+        }
+      }
+    ],
+    "restricted-areas": [
+      {
+        "name": "original away from route",
+        "limits": {
+          "lower": 0,
+          "upper": -1
+        },
+        "vertices": [
+          {
+            "lng": 0.002,
+            "lat": 0.001
+          },
+          {
+            "lng": 0.003,
+            "lat": 0.001
+          },
+          {
+            "lng": 0.003,
+            "lat": 0.002
+          },
+          {
+            "lng": 0.002,
+            "lat": 0.002
+          },
+          {
+            "lng": 0.002,
+            "lat": 0.001
+          }
+        ],
+        "id": 1
+      }
+    ],
+    "drones-for-service-points": [
+      {
+        "servicePointId": 1,
+        "drones": [
+          {
+            "id": "d1",
+            "availability": [
+              {
+                "dayOfWeek": "MONDAY",
+                "from": "00:00:00",
+                "until": "23:59:59"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "accepted_editor_model": {}
+}

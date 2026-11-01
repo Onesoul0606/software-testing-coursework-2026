@@ -1,0 +1,23 @@
+test_adjacent_binary64_clearance_is_unresolved_not_safe (test_route_reference.RectangleReferenceTests.test_adjacent_binary64_clearance_is_unresolved_not_safe) ... ok
+test_analytic_crossing_interval_and_disjoint_control (test_route_reference.RectangleReferenceTests.test_analytic_crossing_interval_and_disjoint_control) ... FAIL
+test_inclusive_contact_directions_and_zero_length (test_route_reference.RectangleReferenceTests.test_inclusive_contact_directions_and_zero_length) ... ok
+test_rejects_invalid_and_nonrectangular_domain (test_route_reference.RectangleReferenceTests.test_rejects_invalid_and_nonrectangular_domain) ... ok
+test_safe_structured_route_keeps_hover_and_return_observations (test_route_reference.RectangleReferenceTests.test_safe_structured_route_keeps_hover_and_return_observations) ... ok
+test_separate_entries_are_not_concatenated_and_empty_is_not_success (test_route_reference.RectangleReferenceTests.test_separate_entries_are_not_concatenated_and_empty_is_not_success) ... ok
+test_strict_depot_threshold_and_remaining_connection (test_route_reference.RectangleReferenceTests.test_strict_depot_threshold_and_remaining_connection) ... ok
+test_thin_positive_area_crossing_with_both_endpoints_outside (test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside) ... ok
+test_unsafe_later_segment_delivery_entry_and_return_are_detected (test_route_reference.RectangleReferenceTests.test_unsafe_later_segment_delivery_entry_and_return_are_detected) ... ok
+
+======================================================================
+FAIL: test_analytic_crossing_interval_and_disjoint_control (test_route_reference.RectangleReferenceTests.test_analytic_crossing_interval_and_disjoint_control)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\User\ilp-software-testing\.build\lo54\20261030T154553Z\cases\oracle-assertion\repo\tests\integration\test_route_reference.py", line 108, in injected_assertion
+    self.fail('VFY-LO5-07 isolated assertion stimulus')
+AssertionError: VFY-LO5-07 isolated assertion stimulus
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+FAILED (failures=1)
+{"suite": "oracle", "status": "TEST_FAILURE", "worker_exit": 1, "gate_exit": 1, "output": "C:\\Users\\User\\ilp-software-testing\\.build\\lo54\\20261030T154553Z\\cases\\oracle-assertion\\repo\\.build\\ci\\lo53\\lo54-20261030T154553Z-oracle-assertion-1\\oracle"}

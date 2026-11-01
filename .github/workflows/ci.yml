@@ -1,0 +1,128 @@
+name: Build and test
+on:
+  push:
+    branches: [main, st-coursework]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+defaults:
+  run:
+    shell: bash
+jobs:
+  baseline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        id: checkout
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165 # v5.0.0
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: |
+            drone-service/pom.xml
+            area-editor-service/pom.xml
+            drone-service/.mvn/wrapper/maven-wrapper.properties
+            area-editor-service/.mvn/wrapper/maven-wrapper.properties
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c # v6.0.0
+        with:
+          python-version: '3.11'
+      - name: Record checkout and toolchain identity
+        run: |
+          mkdir -p .build/ci
+          {
+            printf 'event=%s\nrun=%s\nattempt=%s\nevent_sha=%s\n' "$GITHUB_EVENT_NAME" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$GITHUB_SHA"
+            git rev-parse HEAD
+            git status --porcelain
+            uname -a
+            java -version
+            node --version
+            npm --version
+            python --version
+            sh drone-service/mvnw -f drone-service/pom.xml --batch-mode --version
+            sh area-editor-service/mvnw -f area-editor-service/pom.xml --batch-mode --version
+            docker compose version
+          } > .build/ci/identity.txt 2>&1
+          sha256sum drone-service/pom.xml area-editor-service/pom.xml drone-service/.mvn/wrapper/maven-wrapper.properties area-editor-service/.mvn/wrapper/maven-wrapper.properties frontend/package-lock.json > .build/ci/config.sha256
+      - name: Independent oracle calibration
+        timeout-minutes: 3
+        run: python -B tests/ci/run_suite.py --suite oracle --timeout 60 --output ".build/ci/lo53/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/oracle"
+      - name: V2 build and tests
+        run: sh drone-service/mvnw -f drone-service/pom.xml --batch-mode clean verify -DfailIfNoTests=true
+      - name: V3 build and tests
+        run: sh area-editor-service/mvnw -f area-editor-service/pom.xml --batch-mode clean verify -DfailIfNoTests=true
+      - name: Frontend build, lint and tests
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+          npm run lint
+          npm test
+      - name: Inherited real-service integration
+        timeout-minutes: 10
+        run: |
+          sha256sum drone-service/target/*.jar area-editor-service/target/*.jar > .build/ci/jars.sha256
+          python - <<'PY'
+          import unittest
+          loader = unittest.TestLoader()
+          suite = loader.discover('tests/integration', pattern='test_system.py')
+          count = suite.countTestCases()
+          if loader.errors or count == 0:
+              raise SystemExit('Invalid or empty inherited HTTP test discovery: ' + repr(loader.errors))
+          print('Inherited HTTP tests discovered:', count)
+          PY
+          python -m unittest discover -s tests/integration -p 'test_system.py' -v
+      - name: Coursework actual-process HTTP tests
+        timeout-minutes: 10
+        run: python -B tests/ci/run_suite.py --suite coursework-http --timeout 300 --output ".build/ci/lo53/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/coursework-http"
+      - name: Build and verify container deployment (fixture ILP)
+        id: containers
+        timeout-minutes: 20
+        run: |
+          docker compose -f docker-compose.yml -f tests/integration/docker-compose.fixture.yml config --quiet
+          docker compose -f docker-compose.yml -f tests/integration/docker-compose.fixture.yml build
+          docker compose -f docker-compose.yml -f tests/integration/docker-compose.fixture.yml up -d
+          python tests/integration/verify_container_deployment.py
+      - name: Container logs and cleanup
+        if: always() && steps.containers.outcome != 'skipped'
+        timeout-minutes: 5
+        run: |
+          mkdir -p .build/ci
+          logs_status=0
+          docker compose -f docker-compose.yml -f tests/integration/docker-compose.fixture.yml logs --no-color > .build/ci/container.log 2>&1 || logs_status=$?
+          cleanup_status=0
+          docker compose -f docker-compose.yml -f tests/integration/docker-compose.fixture.yml down --remove-orphans > .build/ci/cleanup.log 2>&1 || cleanup_status=$?
+          cat .build/ci/container.log .build/ci/cleanup.log
+          printf 'logs_exit=%s\ncleanup_exit=%s\n' "$logs_status" "$cleanup_status" > .build/ci/cleanup-status.txt
+          test "$logs_status" -eq 0 && test "$cleanup_status" -eq 0
+      - name: Retain available diagnostics
+        if: always() && steps.checkout.outcome == 'success'
+        timeout-minutes: 5
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: ci-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            .build/ci/*.txt
+            .build/ci/*.sha256
+            .build/ci/*.log
+            .build/integration-*.log
+            .build/ci/lo53/${{ github.run_id }}-${{ github.run_attempt }}/
+            drone-service/target/surefire-reports/*.xml
+            drone-service/target/surefire-reports/*.txt
+            area-editor-service/target/surefire-reports/*.xml
+            area-editor-service/target/surefire-reports/*.txt
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
