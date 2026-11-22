@@ -52,4 +52,4 @@ The [1 November hosted run](https://github.com/Onesoul0606/software-testing-cour
 
 The earlier local replay failed at Docker. Its synthetic failure cases test the automation. The saved control implementation under evidence is an archived experiment script with missing historical inputs, not a current CI entry point.
 
-The retained Java XML copies have the local library-search-path value replaced by an omission notice. Testcase outcomes and timestamps are preserved. Other retained result files have not been rewritten for this submission.
+The retained Java XML copies have the local library-search-path value replaced by an omission notice. Testcase names, outcomes and durations are unchanged, and so are the application log timestamps inside `system-out`; the reports have no suite-level or testcase-level timestamp attribute. Other retained result files have not been rewritten for this submission.

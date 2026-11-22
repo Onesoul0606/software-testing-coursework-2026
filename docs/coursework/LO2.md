@@ -1,6 +1,6 @@
 # LO2 Plan and instrumentation
 
-The plan was recorded on 27 October 2026. I prioritised prohibited segments and incomplete restriction data, then worked from small expected results towards complete HTTP responses.
+This note summarises the test plan. The original plan was written in an earlier local working copy; that plan file was last modified on 27 October 2026, was never committed and is not part of this repository, so the repository itself does not evidence the date (see [Repository history](#repository-history)). I prioritised prohibited segments and incomplete restriction data, then worked from small expected results towards complete HTTP responses.
 
 ## Plan
 
@@ -34,3 +34,11 @@ The [fixture](../../tests/integration/ilp_fixture.py) records received endpoints
 These observations helped separate source, conversion and route failures. Their limits matter: a server write is not client parsing, a provider return is not every downstream use, and server silence is not proof of no client attempt. The delivery-ID dictionary can hide repeated occurrences, and phase-specific state snapshots would improve checking.
 
 Spies, snapshots and journals add work. No overhead study was run, so functional timings are not performance results. Setup failures were kept separate from product failures.
+
+## Repository history
+
+This repository's Git history starts on 1 November 2026. Its first commit (9abc9a4) imports the application, the tests and the retained records in one step, and the two later commits of that day only add documentation.
+
+The work before that date was done in a separate local working copy. Its own Git history ends on 14 October 2026 with the SUT baseline commit 8f10455, which is the commit named in the 30 October local gate records under [lo54/cases/positive](../../evidence/coursework/lo54/cases/positive/gates/oracle/summary.json). The coursework tests, the plan and the LO notes were written in that working copy after the baseline and were never committed there, so the order in which they were written is not visible in any Git history.
+
+This limits what the history can show. It cannot demonstrate test-first development or the evolution of the plan. What dates the earlier work is the content of the retained records: the 27 October log timestamps inside the [Java reports](../../evidence/coursework/lo31/final-surefire/), the 30 October timestamps in the [checklist](../../evidence/coursework/lo51/checklist-before-inspection.json) and the local gate summaries, and the 1 November hosted run records. Changes made from 22 November 2026 onwards are committed in small steps, so their order is visible.
