@@ -3,7 +3,7 @@
 Second JaCoCo measurement of the Java tests, taken after the tests and the fix added on 22 November 2026. Compare it with the [baseline](../lo34-coverage-2026-11-22-baseline/README.md) of the same day.
 
 - **Date:** 22 November 2026 (local run).
-- **Commit:** 7f94c1c.
+- **Commit:** 8406866.
 - **Environment:** Windows 11, OpenJDK 21.0.4 (Zulu), Maven 3.9.11 through the wrapper, JaCoCo 0.8.13.
 - **Commands**, from the repository root:
 
@@ -23,3 +23,5 @@ As in the baseline, only code executed inside the Maven test JVM is counted; the
 | `DroneController` | 16/58 (27.6%) | 9/52 (17.3%) |
 
 The new tests moved the figures very little. The CRUD and failure-class tests exercise editor branches that the October tests had already executed, so the editor figures are unchanged.
+
+**Commit identifiers.** The commit messages of this branch were rewritten later on 22 November 2026 without changing any file, so the commits named here have new identifiers with identical content: 7f94c1c is now 8406866. No data file in this folder was changed.
