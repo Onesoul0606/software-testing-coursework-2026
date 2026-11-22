@@ -94,7 +94,7 @@ That means no confirmed discoveries in that campaign, not defect-free software o
 
 ## Additions on 22 November 2026
 
-On 22 November I added six Java methods and one fix. They are reported here separately. None of the October counts or the 1 November catalogue figures above is changed by them, and no hosted run covers these commits yet; all results in this section are local.
+On 22 November I added tests in three steps and made one fix. This first part covers the first step, six Java methods; the later steps follow under their own headings, and the totals for the day are at the end. All of it is reported here separately from the October campaign. None of the October counts or the 1 November catalogue figures above is changed by them, and no hosted run covers these commits yet; all results in this section are local.
 
 | Method | Purpose | Result |
 | --- | --- | --- |
@@ -109,6 +109,58 @@ The [retained observations](../../evidence/coursework/lo3-additions-2026-11-22/R
 
 With the second trace, the CRUD model covers 18/18 transitions and 7/7 rejected mutations across two traces, compared with 14/18 and 5/7 in October. The R7 criterion defined in [LO1](LO1.md#requirements) is met by 12/12 failure classes. This shows the status, format and absence of raw exception detail for those twelve classes only; it says nothing about whether a person finds the messages useful.
 
-The Java suites now contain 34 drone-service and 21 area-editor-service methods, 55 in place of 49. With the unchanged three Node, nine calibration, seven baseline HTTP and eleven coursework HTTP methods, the catalogue has 85 identities in place of 79. All 85 passed locally on 22 November.
+After this first step the Java suites contained 34 drone-service and 21 area-editor-service methods, 55 in place of 49, and the catalogue had 85 identities in place of 79. All 85 passed locally.
 
-The antimeridian test exposed a product defect: a valid dispatch from a depot within one move of longitude 180 was refused with an exception when any no-fly zone existed. The [review findings log](REVIEW_FINDINGS.md) records it as F5, and the [before and after output](../../evidence/coursework/lo51-review-2026-11-22/README.md) is retained. For this addition set I count five behavioural methods and one confirmed defect, a yield of 1/5. The calibration method is excluded because it does not test the application. I do not combine this with the October 0/47: the denominators differ, and this defect was predicted by the 30 October inspection and then confirmed by a test written for it, so it credits the review more than any test-selection technique.
+The antimeridian test exposed a product defect: a valid dispatch from a depot within one move of longitude 180 was refused with an exception when any no-fly zone existed. The [review findings log](REVIEW_FINDINGS.md) records it as F5, and the [before and after output](../../evidence/coursework/lo51-review-2026-11-22/README.md) is retained. For this first step I count five behavioural methods and one confirmed defect, a yield of 1/5. The calibration method is excluded because it does not test the application. I do not combine this with the October 0/47: the denominators differ, and this defect was predicted by the 30 October inspection and then confirmed by a test written for it, so it credits the review more than any test-selection technique.
+
+### Route scenarios and fault cells
+
+The second step added tests for the five route scenarios and three fault cells that the [retrospective count](#routes-and-faults) had left open. The counting rules are the ones stated there. The October and 1 November figures of 7/12 and 11/14 stay as they are; the figures below are the combined position on 22 November.
+
+| Scenario or cell | New test | What makes it count |
+| --- | --- | --- |
+| Bounded restriction | `test_cw_bounded_zone_across_the_direct_route_does_not_block` | A bounded zone accepted through the editor lies across the route; the complete route is judged SAFE, equals the unobstructed route and is shown by the reference to cross the zone's rectangle |
+| Blocked start | `test_cw_blocked_start_withholds_the_assigned_path` | The reference places the depot inside an accepted no-fly zone; all sources answer; the delivery is assigned and its path withheld |
+| Blocked target | `test_cw_blocked_target_withholds_the_assigned_path` | The same with the delivery point inside the zone |
+| Exact contact | `test_cw_zone_edge_on_the_direct_line_forces_a_detour` | The outward leg of the unobstructed route lies exactly on the zone's bottom edge; with the zone present the route detours and the reference, which treats contact as unsafe, judges it SAFE |
+| Failed return | `test_cw_safe_outward_leg_with_blocked_return_withholds_the_whole_trip`, with `FailedReturnTests` at Integration level | The delivery point sits in a cup of thin walls with one slit. The reference shows that a reachable waypoint sees the delivery point and that all sixteen first moves of the return leg are blocked; the whole trip is withheld. A control cup whose slit admits one legal move gives a complete SAFE round trip |
+| ILP, refused connection | `test_cw_refused_ilp_restriction_connection_after_healthy_prerequisites` | The fixture answers `drones` and `service-points`, closing its listener before the second answer, so the restriction call has nothing to connect to; public 503 |
+| Editor, refused connection | `test_cw_refused_editor_connection_after_healthy_ilp_sources` | The editor-side listener is closed after the three ILP calls can still be answered; public 503 |
+| Editor, held-body timeout | `test_cw_editor_read_timeout_refuses_before_fixture_body_is_released` | The editor-side fixture sends headers and holds the body; the public 503 arrives before release, 10.0 seconds after the stall began |
+
+With these, all 12 route scenarios and all 14 fault cells have a passing System test: 12/12 and 14/14 on 22 November, against 7/12 and 11/14 before. Two qualifications apply. A System JVM carries no spies, so the claim that the return search actually ran in the failed-return case rests on the Integration test, which observes the sixteen membership queries around the delivery point. And a refused connection cannot be journalled by the server that refuses it, so for those two cells the eligibility rule's "the intended endpoint receives the fault" is replaced by evidence that the listener was closed and that a direct connection attempt failed. The [retained records](../../evidence/coursework/lo3-scenarios-2026-11-22/) hold the eight System observations and the two Integration records.
+
+The failed-return construction corrects an earlier statement. [LO4](LO4.md#how-the-testing-could-improve) said that a natural failed-return trigger was uncertain because a route could usually be retraced. It can be retraced only if the first move back is one of the sixteen legal directions; the cup blocks exactly those while leaving a line of sight for the final connection of the outward leg. The planner behaved as R3 requires: it withheld the trip. No defect was found in this step. The two 50,000-step search limits are still unobserved.
+
+### Mutation testing
+
+The third step measured how well the Java tests detect small seeded faults. PIT 1.30.2 mutated the eight in-scope classes with its default mutators and ran the JUnit tests of each service against every mutant. The HTTP suites take no part, so the scores describe the Java tests only. The [mutation record](../../evidence/coursework/lo34-mutation-2026-11-22/) gives the command, the complete mutant lists and a classified sample of survivors.
+
+| Service | Mutants | Detected | Survived | Not executed by any test | Mutation score | Test strength |
+| --- | --- | --- | --- | --- | --- | --- |
+| drone-service, first run | 468 | 276 | 141 | 51 | 59.0% | 66.2% |
+| area-editor-service, first run | 183 | 118 | 33 | 32 | 64.5% | 78.1% |
+| drone-service, after six added methods | 468 | 278 | 139 | 51 | 59.4% | 66.7% |
+| area-editor-service, after six added methods | 175 | 135 | 36 | 4 | 77.1% | 78.9% |
+
+The first run is the fair description of the suite. `RestrictedAreaProvider` scored 8/8, which agrees with its 14/14 branches. `PathPlanningService` scored 117/217 (53.9%) and `ValidationService` 75/134 (56.0%), far below what their line coverage of 81% and 93% suggests. Executing a line and checking what it computes are different things, and mutation testing shows the difference where coverage cannot.
+
+I read thirteen survivors against the source. Two are equivalent: for example, filtering the area list with an empty search term gives the same result as not filtering. Two differ only for an input that hits a tolerance or a coordinate limit exactly. Nine are real gaps. Three of those pointed at weak tests for a stated requirement, and I closed them: every valid polygon in the earlier tests was a triangle, so the comparison of non-adjacent edges was never needed (R1); the only collinear polygon started at the origin, where a wrong area formula still gives zero (R1); and no test had a route lying wholly inside one no-fly zone, where no edge is crossed and only the point-in-zone check protects the route (R3). [`PolygonValidityTests`](../../area-editor-service/src/test/java/ilp/ilp_submission_3/PolygonValidityTests.java) and [`EnclosingZoneTests`](../../drone-service/src/test/java/ilp/ilp_submission_2/service/EnclosingZoneTests.java) add six methods for these; all pass, so the application was right and the tests had been weak. I did not write tests for survivors in cost accounting, drone eligibility or identifier order, because none of R1-R7 covers them.
+
+The second run is higher partly because those six methods were aimed at survivors, so it overstates the suite as an independent measure. The editor's mutant count also differs between the runs (183 and 175) for unchanged code, which I could not explain. I therefore use the first-run scores when interpreting the result.
+
+Read as an estimate in the way the fault-based testing lecture describes, the first-run scores say that the Java tests would detect roughly six in ten faults of the kind PIT seeds in these classes. One real defect (F5) was found in the drone service on 22 November. If seeded and real faults were detected at the same rate, one found at 59% detection would suggest about 1.7 present and about 0.7 remaining. That figure is not reliable: it rests on a single defect, the defect was found by inspection rather than by the tests being scored, and seeded syntactic changes need not resemble real faults. What the survivors do show reliably is where the tests are thin: the point-on-segment and segment-intersection arithmetic in `GeometryService` and `AreaNormalizer` keeps 44 survivors and carries R3. I set no mutation target; any figure chosen now would be fitted to the measurement.
+
+### Totals at the end of 22 November
+
+| Suite | 1 November | End of 22 November |
+| --- | --- | --- |
+| Java, drone-service | 31 | 37 |
+| Java, area-editor-service | 18 | 26 |
+| Node | 3 | 3 |
+| Reference calibration | 9 | 9 |
+| Baseline HTTP | 7 | 7 |
+| Coursework HTTP | 11 | 19 |
+| Catalogue | 79 | 101 |
+
+All 101 passed locally on 22 November; no hosted run covers the additions yet. Of the 22 added methods, one calibrates a checker and 21 test the application. They exposed one product defect, F5, so the yield for the day's additions is 1/21, reported apart from the October 0/47. Structural coverage after all additions is in the [third snapshot](../../evidence/coursework/lo34-coverage-2026-11-22-final/): `ValidationService` rose from 60.3% to 81.7% of branches and `PathPlanningService` from 60.9% to 62.3%.

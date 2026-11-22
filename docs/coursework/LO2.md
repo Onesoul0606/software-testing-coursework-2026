@@ -22,13 +22,13 @@ The table compares the seven planned activities with what was done. It was compi
 | --- | --- | --- | --- |
 | P1 Validate the reference and fixture | Supporting | Nine calibration methods pass; they run as the first CI gate | Completed |
 | P2 Check supporting predicates | Unit | `ValidationTests` and `GeometryRegressionTests`; 8/8 coordinate classes and 12/12 boundary slots | Completed for coordinates. Polygon conditions are only partly exercised (60.3% of `ValidationService` branches) |
-| P3 Test planner and geometry collaboration | Integration | `PathPlanningRegressionTests` and the enclosed-start observation | Partial. No test reaches a failed return or either 50,000-step limit |
+| P3 Test planner and geometry collaboration | Integration | `PathPlanningRegressionTests` and the enclosed-start observation | Partial on 1 November. A failed return was reached on 22 November (`FailedReturnTests`); neither 50,000-step limit has been reached |
 | P4 Test acquisition and merging | Integration | `RestrictedAreaProviderTests`, 29/29 source frames, six envelope inputs; 14/14 provider branches | Completed |
-| P5 Inspect complete HTTP routes and edit visibility | System | 7/12 route scenarios with complete evidence | Partial. Bounded, blocked-start, blocked-target, exact-contact and failed-return scenarios are incomplete |
-| P6 Inject targeted failures with empty controls | System | 11/14 fault cells | Partial. Both refused-connection cells and the editor timeout are missing |
+| P5 Inspect complete HTTP routes and edit visibility | System | 7/12 route scenarios with complete evidence on 1 November; 12/12 after the five tests added on 22 November | Completed late |
+| P6 Inject targeted failures with empty controls | System | 11/14 fault cells on 1 November; 14/14 after the three tests added on 22 November | Completed late |
 | P7 Check state and error propagation | Integration | 14/18 CRUD transitions in October; 18/18 after the second trace on 22 November; R7 failure classes 12/12 on 22 November | Completed late |
 
-Three things were done that the plan did not contain. Structural coverage was not planned as a criterion and was first measured on 22 November. A response-time measurement for R6 was not planned because R6 had no limit until 22 November. The code inspection of 30 October was planned as an LO5 activity, not as part of this test plan, and one of its findings led to a new test and a fix. Human interpretation of error messages was never planned and was not done.
+Four things were done that the plan did not contain. Structural coverage was not planned as a criterion and was first measured on 22 November. Mutation testing was not planned either; it was run on 22 November and led to six further test methods. A response-time measurement for R6 was not planned because R6 had no limit until 22 November. The code inspection of 30 October was planned as an LO5 activity, not as part of this test plan, and one of its findings led to a new test and a fix. Human interpretation of error messages was never planned and was not done.
 
 ## Risks and mitigations
 

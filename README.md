@@ -25,7 +25,7 @@ The catalogue has 79 methods:
 - Forty-eight were added during SUT preparation and integration: 38 Java, three Node and seven HTTP methods.
 - Twenty-nine were added in LO2/LO3: nine Java, nine independent-reference calibration and eleven coursework HTTP methods.
 
-On 22 November 2026 six Java methods were added: one CRUD trace, three for the R7 failure classes and two from a review finding. The catalogue then has 85 methods, 55 of them Java. The hosted runs named in this README took place on 1 November and cover the 79-method catalogue; the 22 November additions have only been run locally. [LO3](docs/coursework/LO3.md#additions-on-22-november-2026) reports them separately.
+On 22 November 2026 twenty-two methods were added: fourteen Java methods (one CRUD trace, three for the R7 failure classes, two from a review finding, two for the failed-return scenario and six written from surviving mutants) and eight coursework HTTP methods for the missing route scenarios and fault cells. The catalogue then has 101 methods: 63 Java, three Node, nine calibration, seven baseline HTTP and nineteen coursework HTTP. The hosted runs named in this README took place on 1 November and cover the 79-method catalogue; the 22 November additions have only been run locally. [LO3](docs/coursework/LO3.md#additions-on-22-november-2026) reports them separately.
 
 The preparation tests support the coursework but are not original ILP tests or later LO additions. Calibration tests check the reference, not the application. The fixed LO3 yield uses 47 behavioural Java specifications, not the complete catalogue.
 
@@ -47,7 +47,12 @@ Use Java 21, Node 22.20+ in the 22.x line, npm, Python 3.11+ and Git. Git is use
 
 `clean verify` also writes a JaCoCo coverage report to `target/site/jacoco/index.html` in each service. It counts only the Java tests; the HTTP suites start the services as separate processes.
 
-The R6 response-time measurement is run by hand and is not part of CI:
+Mutation testing is run by hand through a Maven profile that is not bound to `verify`, so normal builds and CI do not run it. It takes about three minutes for the drone service and under half a minute for the editor, and writes its report to `target/pit-reports`:
+
+    .\drone-service\mvnw.cmd -f drone-service/pom.xml --batch-mode -Pmutation test-compile org.pitest:pitest-maven:mutationCoverage
+    .\area-editor-service\mvnw.cmd -f area-editor-service/pom.xml --batch-mode -Pmutation test-compile org.pitest:pitest-maven:mutationCoverage
+
+The R6 response-time measurement is also run by hand and is not part of CI:
 
     python -B tests/performance/measure_response_time.py --output .build/new-perf-run
 
@@ -63,7 +68,7 @@ The LO notes link to selected [coursework records](evidence/coursework/). LO2 re
 
 The [1 November hosted run](https://github.com/Onesoul0606/software-testing-coursework-2026/actions/runs/41258347505) tested clean commit [9abc9a4](https://github.com/Onesoul0606/software-testing-coursework-2026/commit/9abc9a410139b04e6ca3cb27753f06729c50cf32). Selected original checkout, build, gate and cleanup records are retained under [github-actions/41258347505-1](evidence/coursework/lo54/github-actions/41258347505-1/). [LO5](docs/coursework/LO5.md#hosted-execution) explains their scope.
 
-Records made on 22 November 2026 are in separate folders whose names end in that date: two [coverage snapshots](evidence/coursework/lo34-coverage-2026-11-22-baseline/), [observations of the added tests](evidence/coursework/lo3-additions-2026-11-22/), the [before and after output for review finding F5](evidence/coursework/lo51-review-2026-11-22/) and the [R6 response-time data](evidence/coursework/lo4-performance-2026-11-22/). Each has a README with the command, environment, commit and date. No earlier record was changed.
+Records made on 22 November 2026 are in separate folders whose names end in that date: three coverage snapshots ([baseline](evidence/coursework/lo34-coverage-2026-11-22-baseline/), [after the first additions](evidence/coursework/lo34-coverage-2026-11-22-after-additions/) and [final](evidence/coursework/lo34-coverage-2026-11-22-final/)), [observations of the first added tests](evidence/coursework/lo3-additions-2026-11-22/), the [records of the new route scenarios and fault cells](evidence/coursework/lo3-scenarios-2026-11-22/), the [mutation-testing results](evidence/coursework/lo34-mutation-2026-11-22/), the [before and after output for review finding F5](evidence/coursework/lo51-review-2026-11-22/) and the [R6 response-time data](evidence/coursework/lo4-performance-2026-11-22/). Each has a README with the command, environment, commit and date. No earlier record was changed.
 
 The earlier local replay failed at Docker. Its synthetic failure cases test the automation. The saved control implementation under evidence is an archived experiment script with missing historical inputs, not a current CI entry point.
 

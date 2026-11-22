@@ -54,7 +54,7 @@ Thirteen survivors of the first run were read against the source. Line numbers a
 | `PathPlanningService:79` arithmetic in the cost | Test gap, out of scope | Every fixture that checks cost uses a cost per move of 1.0. Cost accounting is not in R1-R7. |
 | `PathPlanningService:430` loop bound and increment | Test gap, no known input | No test reaches the 50,000-iteration limit. |
 | `PathPlanningService:483` `>=` changed to `>` | Not equivalent, no practical test | It needs a candidate position exactly on longitude -180. |
-| `GeometryService:119-126` and `AreaNormalizer:62-67` (37 survivors) | Test gap | Point-on-segment and segment-intersection arithmetic has few direct tests; it carries R3. |
+| `GeometryService:119-126` and `AreaNormalizer:62-67` (44 survivors) | Test gap | Point-on-segment and segment-intersection arithmetic has few direct tests; it carries R3. |
 
 Two of the thirteen are equivalent and two more cannot be distinguished by any practical input. The other nine are real gaps, three of which were closed on the same day.
 
