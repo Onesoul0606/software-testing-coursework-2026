@@ -55,8 +55,9 @@ class RecordingFixtureServer(ThreadingHTTPServer):
     """
     daemon_threads = False
 
-    def __init__(self, payloads=None, editor_origin=None):
-        super().__init__(("127.0.0.1", 0), RecordingFixtureHandler)
+    def __init__(self, payloads=None, editor_origin=None, port=0):
+        # A fixed port is only used to bring a deliberately stopped listener back on its old address.
+        super().__init__(("127.0.0.1", port), RecordingFixtureHandler)
         self.lock = threading.Lock()
         self.idle = threading.Condition(self.lock)
         self.active = 0
@@ -96,6 +97,14 @@ class RecordingFixtureServer(ThreadingHTTPServer):
         with self.idle:
             if not self.idle.wait_for(lambda: self.active == 0, timeout=10):
                 raise RuntimeError('Previous fixture request is still active')
+
+    def stop_listening(self):
+        """Stop accepting and close the listening socket, so that the next connection attempt is refused.
+
+        Safe to call from a request worker: requests already accepted finish on their own connections.
+        """
+        self.shutdown()
+        self.socket.close()
 
     def close(self):
         self.release.set()
@@ -152,10 +161,14 @@ class RecordingFixtureHandler(FixtureHandler):
                     del bad['vertices'][1]['lat']
                     areas = [good, bad] if mode == 'mixed-invalid' else [bad]
                     payload = {'success': True, 'data': {'areas': areas}} if key == 'api/areas' else areas
-                elif mode not in ('healthy', 'malformed', 'read-stall'):
+                elif mode not in ('healthy', 'malformed', 'read-stall', 'answer-then-stop-listening'):
                     raise ValueError(f'Unknown fixture mode: {mode}')
                 body = b'[{not-json' if mode == 'malformed' else json.dumps(payload).encode('utf-8')
             digest = hashlib.sha256(body).hexdigest()
+            if mode == 'answer-then-stop-listening':
+                # The listener is gone before this healthy answer is sent, so the client's next call is refused.
+                owner.stop_listening()
+                owner.record(case, key, mode, 'listener-closed')
             self.send_response(status)
             self.send_header('Content-Type', content_type)
             self.send_header('Content-Length', str(len(body)))

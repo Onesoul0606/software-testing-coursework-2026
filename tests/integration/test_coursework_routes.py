@@ -9,6 +9,7 @@ from datetime import date, datetime, timezone
 from decimal import Decimal
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -21,7 +22,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 from ilp_fixture import FIXTURES, RecordingFixtureServer
-from route_reference import SAFE, classify, observe_routes, expected_rectangles, point
+from route_reference import SAFE, UNSAFE, Rectangle, classify, observe_routes, expected_rectangles, point
 
 ROOT = Path(__file__).resolve().parents[2]
 DISPATCH = {"id": 1, "date": "2026-10-12", "time": "12:00:00",
@@ -55,6 +56,29 @@ def resolve_java():
     return {'executable': selected, 'selected_from': origin, 'java_home_env': configured,
             'java_home_property': home.group(1).strip() if home else None,
             'settings': settings.stderr, 'notes': notes}
+
+
+# Failed-return scenario (added 22 November 2026): the delivery point lies inside a cup of thin no-fly walls.
+# The approach waypoint is reachable in six moves (one at 67.5 degrees, five due east) and sees the delivery
+# point through a slit in the top wall. See FailedReturnTests.java for the same construction at Integration level.
+MOVE = 0.00015
+CUP_TARGET = {'lng': 0.000824767, 'lat': 0.000040101}
+CUP_APPROACH = (5*MOVE + MOVE*math.cos(math.radians(67.5)), MOVE*math.sin(math.radians(67.5)))
+
+
+def cup(slit_left, slit_right, inner=0.000025, outer=0.00005):
+    """Five original-source no-fly rectangles around CUP_TARGET; offsets are relative to it."""
+    x, y = CUP_TARGET['lng'], CUP_TARGET['lat']
+    walls = []
+    for index, (left, bottom, right, top) in enumerate([
+            (-outer, -outer, -inner, outer), (inner, -outer, outer, outer), (-inner, -outer, inner, -inner),
+            (-inner, inner, slit_left, outer), (slit_right, inner, inner, outer)]):
+        area = rectangle(round(x+left, 9), round(y+bottom, 9), round(x+right, 9), round(y+top, 9), f'cup wall {index}')
+        del area['type']
+        area['id'] = 30+index
+        area['vertices'].append(deepcopy(area['vertices'][0]))
+        walls.append(area)
+    return walls
 
 
 def rectangle(left, bottom, right, top, name='controlled zone'):
@@ -326,6 +350,35 @@ class CourseworkRouteTests(unittest.TestCase):
         self.assertNotIn('dronePaths', response)
         self.assertNotIn('synthetic-private-source-marker', raw)
 
+    @classmethod
+    def restart_fixture(cls, name):
+        """Bring a deliberately stopped fixture listener back on the same port for the remaining tests."""
+        old = getattr(cls, name)
+        old.close()
+        new = RecordingFixtureServer(old.payloads, editor_origin=old.editor_origin, port=old.server_port)
+        cls.servers[cls.servers.index(old)] = new
+        setattr(cls, name, new)
+        return new
+
+    def received(self, server):
+        return [e['endpoint'] for e in server.journal() if e['event'] == 'received']
+
+    def withheld(self, label, dispatches=None):
+        """Healthy sources, an assigned delivery and no returned path."""
+        self.window(label)
+        status, response, _ = self.plan(dispatches)
+        self.assertEqual(200, status)
+        self.assertEqual(1, len(response['dronePaths']))
+        deliveries = response['dronePaths'][0]['deliveries']
+        self.assertEqual([1], [d['deliveryId'] for d in deliveries])
+        self.assertTrue(all(not d['flightPath'] for d in deliveries))
+        self.assertEqual(0, response['totalMoves'])
+        self.capture(label)
+        self.assertEqual(['drones', 'service-points', 'restricted-areas', 'drones-for-service-points'],
+                         self.received(self.ilp))
+        self.assertTrue(any(e['event'] == 'forwarded' and e['status'] == 200 for e in self.proxy.journal()))
+        return response
+
     def test_cw_single_route_dynamic_thin_area_and_rejected_update(self):
         self.safe()
         ident = self.create(rectangle(0.00035, -0.0001, 0.00037, 0.0001))
@@ -480,6 +533,146 @@ class CourseworkRouteTests(unittest.TestCase):
         finally:
             self.ilp.release.set()
         self.capture('body-released-in-finally-after-public-refusal')
+
+    # ---- Added 22 November 2026: the five route scenarios and three fault cells missing from the first suite ----
+
+    def test_cw_bounded_zone_across_the_direct_route_does_not_block(self):
+        baseline = self.safe()
+        zone = rectangle(0.00035, -0.0001, 0.00037, 0.0001, 'bounded zone across the route')
+        zone['type'], zone['limits'] = 'restricted', {'lower': 20, 'upper': 40}
+        ident = self.create(zone)
+        response = self.safe()
+        self.assertEqual(baseline['dronePaths'], response['dronePaths'])
+        # Intended condition: the returned route really crosses the accepted bounded rectangle.
+        crossed = Rectangle.from_area('bounded', self.accepted[ident])
+        path = [point(p) for p in response['dronePaths'][0]['deliveries'][0]['flightPath']]
+        self.assertIn(UNSAFE, [classify(a, b, crossed)[0] for a, b in zip(path, path[1:])])
+        self.assertEqual([], [r for r in expected_rectangles([], self.accepted)])
+
+    def test_cw_blocked_start_withholds_the_assigned_path(self):
+        self.safe()
+        self.create(rectangle(-0.0001, -0.0001, 0.0001, 0.0001, 'zone over the depot'))
+        reference = expected_rectangles(self.data['restricted-areas'], self.accepted)
+        self.assertTrue(any(classify((0, 0), (0, 0), r)[0] == UNSAFE for r in reference))
+        target = point(DISPATCH['delivery'])
+        self.assertTrue(all(classify(target, target, r)[0] == SAFE for r in reference))
+        self.withheld('depot-inside-accepted-no-fly-zone')
+
+    def test_cw_blocked_target_withholds_the_assigned_path(self):
+        self.safe()
+        self.create(rectangle(0.0008, -0.0001, 0.001, 0.0001, 'zone over the delivery point'))
+        reference = expected_rectangles(self.data['restricted-areas'], self.accepted)
+        target = point(DISPATCH['delivery'])
+        self.assertTrue(any(classify(target, target, r)[0] == UNSAFE for r in reference))
+        self.assertTrue(all(classify((0, 0), (0, 0), r)[0] == SAFE for r in reference))
+        self.withheld('delivery-point-inside-accepted-no-fly-zone')
+
+    def test_cw_zone_edge_on_the_direct_line_forces_a_detour(self):
+        baseline = self.safe()
+        ident = self.create(rectangle(0.00035, 0.0, 0.00037, 0.0002, 'zone with an edge on the direct line'))
+        touching = Rectangle.from_area('edge', self.accepted[ident])
+        direct = [point(p) for p in baseline['dronePaths'][0]['deliveries'][0]['flightPath']]
+        # Intended condition: the outward leg of the unobstructed route lies exactly on latitude 0, which is the
+        # zone's bottom edge, so it touches the zone without entering it. (Return waypoints differ from 0 by
+        # rounding of sin(180 degrees), so only the outward leg is used for the contact claim.)
+        outward = direct[:direct.index(point(DISPATCH['delivery']))+1]
+        self.assertGreater(len(outward), 2)
+        self.assertTrue(all(p[1] == 0 for p in outward))
+        self.assertEqual(0, touching.bottom)
+        self.assertIn(UNSAFE, [classify(a, b, touching)[0] for a, b in zip(outward, outward[1:])])
+        response = self.safe()   # the reference treats contact as unsafe, so SAFE here means no contact
+        path = [point(p) for p in response['dronePaths'][0]['deliveries'][0]['flightPath']]
+        self.assertNotEqual(direct, path)
+        self.assertTrue(any(p[1] < 0 for p in path))
+
+    def test_cw_safe_outward_leg_with_blocked_return_withholds_the_whole_trip(self):
+        self.safe()
+        dispatch = deepcopy(DISPATCH)
+        dispatch['delivery'] = deepcopy(CUP_TARGET)
+        target = point(CUP_TARGET)
+        # Control: with a slit that also admits the 90 degree move, the same cup allows a complete round trip.
+        self.data['restricted-areas'] = cup(-0.000018, 0.000005)
+        self.window('cup-with-a-legal-return-direction')
+        self.safe([dispatch])
+        # Failed return: the slit lies strictly between the 90 and 112.5 degree moves.
+        self.data['restricted-areas'] = cup(-0.000018, -0.000002)
+        reference = expected_rectangles(self.data['restricted-areas'], {})
+        for p in [(0, 0), target]:
+            self.assertTrue(all(classify(p, p, r)[0] == SAFE for r in reference))
+        # Independent geometric argument: the approach waypoint sees the delivery point ...
+        self.assertTrue(all(classify(CUP_APPROACH, target, r)[0] == SAFE for r in reference))
+        self.assertLess(math.dist(CUP_APPROACH, (CUP_TARGET['lng'], CUP_TARGET['lat'])), MOVE)
+        # ... and none of the sixteen legal first moves of the return leg is clear.
+        blocked = 0
+        for k in range(16):
+            step = (CUP_TARGET['lng'] + MOVE*math.cos(math.radians(22.5*k)),
+                    CUP_TARGET['lat'] + MOVE*math.sin(math.radians(22.5*k)))
+            blocked += any(classify(target, step, r)[0] == UNSAFE for r in reference)
+        self.assertEqual(16, blocked)
+        self.withheld('outward-through-slit-return-blocked', [dispatch])
+        self.records.append({'scope': 'safe outward leg followed by a failed return; the return search itself is '
+                                      'witnessed at Integration level by FailedReturnTests',
+                             'first_return_moves_blocked': blocked})
+
+    def test_cw_refused_ilp_restriction_connection_after_healthy_prerequisites(self):
+        self.safe()
+        address = self.ilp.url
+        self.window('ilp-restrictions-refused', {'service-points': 'answer-then-stop-listening'})
+        try:
+            self.refusal()
+            journal = self.ilp.journal()
+            self.assertEqual(['drones', 'service-points'], self.received(self.ilp))
+            self.assertTrue(any(e['event'] == 'listener-closed' for e in journal))
+            self.assertTrue(any(e['event'] == 'body-written' and e['endpoint'] == 'service-points' for e in journal))
+            self.assertEqual([], self.proxy.journal())
+            with self.assertRaises(URLError):
+                request(address, '/restricted-areas', timeout=3)
+            self.records.append({'label': 'ilp-restrictions-refused', 'ilp': journal,
+                                 'listener': 'closed before the service-points answer; no request was accepted afterwards'})
+        finally:
+            self.restart_fixture('ilp')
+        self.assertEqual(address, self.ilp.url)
+        self.window('ilp-listener-restored')
+        self.safe()
+
+    def test_cw_refused_editor_connection_after_healthy_ilp_sources(self):
+        self.safe()
+        address = self.proxy.url
+        self.window('editor-refused')
+        self.proxy.close()
+        try:
+            with self.assertRaises(URLError):
+                request(address, '/api/areas', timeout=3)
+            self.refusal()
+            self.ilp.wait_idle()
+            journal = self.ilp.journal()
+            self.assertEqual(['drones', 'service-points', 'restricted-areas'], self.received(self.ilp))
+            self.assertTrue(any(e['event'] == 'body-written' and e['endpoint'] == 'restricted-areas' for e in journal))
+            self.records.append({'label': 'editor-refused', 'ilp': journal,
+                                 'listener': 'editor-side listener closed before the request; nothing could be received'})
+        finally:
+            self.restart_fixture('proxy')
+        self.assertEqual(address, self.proxy.url)
+        self.window('editor-listener-restored')
+        self.safe()
+
+    def test_cw_editor_read_timeout_refuses_before_fixture_body_is_released(self):
+        self.safe()
+        self.window('editor-body-read-timeout', editor_modes={'api/areas': 'read-stall'})
+        try:
+            self.refusal()
+            public_at = self.records[-1]['public_response_at_ns']
+            self.assertTrue(self.proxy.stalled.is_set())
+            stalled = next(e for e in self.proxy.journal() if e['event'] == 'stalled')
+            self.assertLess(stalled['monotonic_ns'], public_at)
+            self.assertFalse(any(e['event'] in ('released', 'body-written', 'forwarded')
+                                 for e in self.proxy.journal()))
+            self.assertEqual(['drones', 'service-points', 'restricted-areas'], self.received(self.ilp))
+            self.records.append({'read_timeout_configuration_ms': 5000, 'driver_bound_seconds': 20,
+                                 'stall_to_refusal_seconds': (public_at-stalled['monotonic_ns'])/1e9})
+        finally:
+            self.proxy.release.set()
+        self.capture('editor-body-released-in-finally-after-public-refusal')
 
 
 if __name__ == '__main__':

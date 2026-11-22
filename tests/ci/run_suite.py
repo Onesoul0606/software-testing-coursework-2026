@@ -15,7 +15,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
 SUITES = {'oracle': ('test_route_reference.py', 9),
-          'coursework-http': ('test_coursework_routes.py', 11)}
+          'coursework-http': ('test_coursework_routes.py', 19)}
 
 
 def now():
