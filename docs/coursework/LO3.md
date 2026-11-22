@@ -34,7 +34,7 @@ The CRUD model uses per-record states A (absent), N (no-fly) and B (bounded). It
 
 Retrieval, same-type updates and rejections preserve N or B. The 18-command trace covers 14 distinct edges and all three states. Missing edges are M10, M12, M13 and M15: bounded partial update, reverse conversion and two no-fly rejection edges. The rejected-mutation denominator is M04, M05, M06, M13, M14, M15 and M16; five are observed, with M13/M15 missing. Full state visitation does not cover these action differences.
 
-Six envelope inputs in the [V2 technique tests](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkTechniqueTests.java) target short-circuit positions and a healthy control. The [passing method](../../evidence/coursework/lo31/final-surefire/drone-service/TEST-ilp.ilp_submission_2.integration.CourseworkTechniqueTests.xml) supports these input distinctions. The provider disassembly has seven conditional instructions, giving 14 static directions. They check the original snapshot, iteration of each source list, and the editor envelope, success flag, data and areas list. Each decision has two directions. No runtime edge count or coverage percentage was measured.
+Six envelope inputs in the [V2 technique tests](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkTechniqueTests.java) target short-circuit positions and a healthy control. The [passing method](../../evidence/coursework/lo31/final-surefire/drone-service/TEST-ilp.ilp_submission_2.integration.CourseworkTechniqueTests.xml) supports these input distinctions. The provider disassembly has seven conditional instructions, giving 14 static directions. They check the original snapshot, iteration of each source list, and the editor envelope, success flag, data and areas list. Each decision has two directions. No runtime edge count or coverage percentage was measured in October; the first runtime measurement was made on 22 November and is reported under [Structural coverage](#structural-coverage).
 
 ## Routes and faults
 
@@ -53,6 +53,34 @@ The ILP record covers the first five mechanisms; the editor record covers the sa
 The [held-body case](../../evidence/coursework/lo23/http-actual-http-final/test_cw_actual_read_timeout_refuses_before_fixture_body_is_released.json) returned 503 before release, after 10.0166864 seconds with 2000/5000 ms connect/read settings. This is transport evidence, not an end-to-end SLA or proof of retry.
 
 [Two valid empty sources](../../evidence/coursework/lo23/http-actual-http-final/test_cw_two_valid_empty_sources_still_return_a_complete_nonempty_route.json) produce a meaningful route. MVC no-planner interaction and [empty-dispatch zero received traffic](../../evidence/coursework/lo23/http-actual-http-final/test_cw_empty_dispatch_separates_received_requests_from_unavailable_sources.json) establish different boundaries, not strict System absence of client attempts.
+
+## Structural coverage
+
+Structural coverage was first measured on 22 November 2026, after the October campaign and the 1 November hosted runs. JaCoCo 0.8.13 is attached to the Maven test JVM by both `pom.xml` files and writes its report during `mvn verify`. The [baseline record](../../evidence/coursework/lo34-coverage-2026-11-22-baseline/README.md) gives the commands, environment and commit; the per-class figures are in its two CSV files.
+
+| Scope | Line coverage | Branch coverage |
+| --- | --- | --- |
+| drone-service, all classes | 687/1124 (61.1%) | 319/777 (41.1%) |
+| `PathPlanningService` | 275/339 (81.1%) | 145/238 (60.9%) |
+| `GeometryService` | 57/64 (89.1%) | 56/80 (70.0%) |
+| `AreaNormalizer` | 51/51 (100.0%) | 78/102 (76.5%) |
+| `EditorAreaAdapter` | 12/12 (100.0%) | 15/22 (68.2%) |
+| `RestrictedAreaProvider` | 18/18 (100.0%) | 14/14 (100.0%) |
+| `DroneController` | 8/58 (13.8%) | 2/52 (3.8%) |
+| `DroneQueryService` | 3/105 (2.9%) | 0/97 (0.0%) |
+| `DroneAvailabilityService` | 4/123 (3.3%) | 0/128 (0.0%) |
+| area-editor-service, all classes | 261/277 (94.2%) | 118/174 (67.8%) |
+| `ValidationService` | 53/57 (93.0%) | 76/126 (60.3%) |
+| `AreaService` | 53/53 (100.0%) | 26/30 (86.7%) |
+| `AreaController` | 34/35 (97.1%) | 12/14 (85.7%) |
+
+These figures count only code executed inside the Maven test JVM: 31 drone-service and 18 area-editor-service methods at the baseline. The Python HTTP suites start both services as separate processes without the agent, so the 18 HTTP methods contribute nothing to the table. A low figure here therefore means "not executed by the Java tests", not "never executed".
+
+The provider's 14 branches match the 14 static directions counted from the disassembly, and all 14 were executed. This replaces the static count with a runtime measurement for that class. Executing a branch does not show that its outcome was checked; the frame and envelope assertions in the [V2 technique tests](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkTechniqueTests.java) do that.
+
+`DroneQueryService`, `DroneAvailabilityService` and six of the seven `DroneController` endpoints implement the drone query, availability and GeoJSON features of the original ILP service. None of R1-R7 concerns them and the planner does not call them, so I left them out of scope for the Java tests rather than writing tests without a requirement. The two services alone account for 221 of the 437 uncovered drone-service lines, and `DroneController` and `GeoJsonService` add another 67, which is why the service-wide figure is low. The seventh endpoint, `calcDeliveryPath`, is in scope: the Java tests reach it only through the empty-dispatch MVC test, and its other paths are exercised by the HTTP suites, where coverage is not measured. The out-of-scope endpoints are touched only by the baseline HTTP suite and the container smoke check.
+
+For the in-scope classes, the unexecuted branches are the informative part. In `PathPlanningService` (60.9%) the unexecuted lines are the failed-return rejection (390-391), the greedy fallback's progress steps (540-543, 561-566), the maximum-cost and maximum-moves rejections (82, 267-269, 300), the multi-dispatch trip building (203-219) and the defensive re-check of a finished path (347-349, 361-370). The first three match gaps already listed in [LO4](LO4.md); the Java tests never combine several dispatches in one trip, which only the HTTP suites do. `ValidationService` at 60.3% and `GeometryService` at 70.0% show that the boundary and partition sets cover the selected coordinate classes but not every combination inside the compound polygon conditions. Branch coverage is used here to find untested logic; it cannot show missing logic, and I did not use it to select the October test inputs.
 
 ## Failure interpretation and yield
 

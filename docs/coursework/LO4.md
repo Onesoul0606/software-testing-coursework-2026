@@ -6,13 +6,34 @@ The tests give useful evidence for small, explicit domains. They leave gaps wher
 
 For CRUD, I would target all 18 transitions and seven rejected mutations, compared with the recorded 14 and five. The four missing actions can expose different retention or publication faults even though every state was visited. This is relatively small work with the existing independent model.
 
-For the provider, the target is all 14 selected conditional directions with a trustworthy runtime report. Only static disassembly exists. The tool, source and class must match; source-directed inputs are not a runtime numerator.
+For the provider, the target is all 14 selected conditional directions with a trustworthy runtime report. Only static disassembly exists. The tool, source and class must match; source-directed inputs are not a runtime numerator. That was the position on 1 November. The 22 November JaCoCo measurement executed 14 of the provider's 14 branches; see [Structural coverage target](#structural-coverage-target).
 
 For routes, the selected target is all 12 scenarios with complete nonempty or justified refusal observations. The retrospective [LO3 calculation](LO3.md#routes-and-faults) qualifies 7/12; the other five have partial, lower-level or missing evidence. Safe outward followed by failed return and exact System contact remain important omissions. Two separate witnesses are also needed for the unchanged 50,000 A* and greedy limits. Empty paths and 495 membership returns do not identify those exits.
 
 For faults, the target is all 14 source/mechanism cells. Applying the [LO3 eligibility rule](LO3.md#routes-and-faults) gives 11/14 from 13 observations. Duplicate editor snapshot variants count once. Both refused-connection System witnesses and editor held-body timeout remain missing. Empty-dispatch attempt absence also needs stronger evidence than server silence.
 
 The 8/8 classes, 12/12 boundary slots and 29/29 source frames should be retained in later regression. Their small domains explain the target; passing them does not close wider input or geometry requirements.
+
+## Structural coverage target
+
+This target was set on 22 November 2026, after the [baseline measurement](../../evidence/coursework/lo34-coverage-2026-11-22-baseline/README.md) made the same day. It did not exist during the October campaign or the 1 November runs, so those runs were not planned against it and cannot be said to have met or missed it at the time.
+
+The target applies to the classes that implement R1-R5: `PathPlanningService`, `GeometryService`, `RestrictedAreaProvider`, `AreaNormalizer` and `EditorAreaAdapter` in the drone service, and `ValidationService`, `AreaService` and `AreaController` in the editor. For each class the Java tests should execute at least 80% of its branches, and every branch left unexecuted should be listed with a reason: an unreachable defensive check, a path exercised only by the HTTP suites, or a named gap. For `RestrictedAreaProvider` the target is 100%, because it is the fail-closed gate for R5 and has only 14 branches.
+
+I use branch coverage to find untested logic, not as a completion criterion. A goal below 100% with a justification for what is left is the approach the structural-testing lecture recommends for code that contains infeasible or defensive branches. The figure of 80% is a conventional round number and is not derived from a standard. I chose it because the editor's service and controller classes already exceeded it at the baseline, which shows it is attainable for code of this kind, and because it is far enough above the planner's 60.9% that the planner's unexecuted branches have to be examined one by one. There is no service-wide target: the drone-service denominator is dominated by the out-of-scope query and availability classes described in [LO3](LO3.md#structural-coverage).
+
+| Class | Baseline branch coverage | Target | Met at baseline |
+| --- | --- | --- | --- |
+| `RestrictedAreaProvider` | 14/14 (100.0%) | 100% | Yes |
+| `AreaService` | 26/30 (86.7%) | 80% | Yes |
+| `AreaController` | 12/14 (85.7%) | 80% | Yes |
+| `AreaNormalizer` | 78/102 (76.5%) | 80% | No |
+| `GeometryService` | 56/80 (70.0%) | 80% | No |
+| `EditorAreaAdapter` | 15/22 (68.2%) | 80% | No |
+| `PathPlanningService` | 145/238 (60.9%) | 80% | No |
+| `ValidationService` | 76/126 (60.3%) | 80% | No |
+
+Five of the eight classes miss the target. In `PathPlanningService` the maximum-cost rejection and the multi-dispatch trip building need only different fixture data, while the failed-return and greedy-fallback branches need the triggers discussed below, which are uncertain. In `ValidationService`, `GeometryService`, `AreaNormalizer` and `EditorAreaAdapter` the missed branches sit inside compound conditions on null, missing and out-of-range operands; one input per operand that independently decides the outcome would cover them. The per-branch list of reasons has not been written yet, so the second half of the target is unmet for every class.
 
 ## How the testing could improve
 
