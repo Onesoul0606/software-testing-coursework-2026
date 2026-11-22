@@ -53,4 +53,3 @@ Three sub-criteria rest on documents only and have no separate result files: 1.4
 
 - [README.md](../../README.md): versions, build and test commands, test provenance.
 - [TRACEABILITY.md](TRACEABILITY.md): requirement to test to result to target to CI stage.
-- [Software_Testing.pdf](Software_Testing.pdf): the portfolio, built from [portfolio_text.json](portfolio/portfolio_text.json).
