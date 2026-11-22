@@ -51,7 +51,18 @@ For transport, keep earlier endpoints healthy and observe the actual client atte
 
 ## Performance and human evidence
 
-Performance still has no justified L95 or final measurement. Define an acceptable-wait basis, fixed workload/environment, warm-up and outcome rules before evaluation. Use a separate pilot, monotonic submission-to-body timing and a checked p95 calculation. Keep failed/censored outcomes visible; fast failures cannot count as successful latency.
+Until 22 November, performance had no justified L95 and no measurement, and the rest of this paragraph was written as a proposal. Define an acceptable-wait basis, fixed workload/environment, warm-up and outcome rules before evaluation. Use a separate pilot, monotonic submission-to-body timing and a checked p95 calculation. Keep failed/censored outcomes visible; fast failures cannot count as successful latency.
+
+On 22 November 2026 I set the R6 limit and then measured against it. The limit of 1000 ms for the 95th percentile, the two workloads and the validity rule are stated in [LO1](LO1.md#requirements) and were committed before any timing was collected. The [measurement record](../../evidence/coursework/lo4-performance-2026-11-22/README.md) holds the script's raw data and summary.
+
+| Workload | Measured requests | Invalid responses | Median | p95 | 95% bootstrap interval for p95 | Limit | Met |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| W1 direct route | 600 | 0 | 30.9 ms | 46.9 ms | 46.4 to 48.4 ms | 1000 ms | Yes |
+| W2 detour round a thin zone | 600 | 0 | 30.6 ms | 46.4 ms | 43.5 to 47.0 ms | 1000 ms | Yes |
+
+Each workload was measured in three runs with freshly started services, with 20 warm-up requests discarded and 200 measured per run. The percentile uses the nearest-rank method, and the interval is a percentile bootstrap with 10,000 resamples. The upper end of each interval is far below the limit, so sampling variation does not affect the conclusion for these workloads on this machine.
+
+The result is narrow. One client sent requests one after another on the same machine as the services, the ILP service was a local fixture, and both routes are a few moves long. It does not cover concurrent requests, network latency to the real ILP service, long routes or many restricted areas, and requests within a run are not independent samples. Because the observed p95 is about twenty times below the limit, the measurement cannot distinguish a comfortable margin from a limit that is too loose for inputs of this size. A stricter test of R6 needs a workload derived from realistic dispatch sizes, which I do not have. The inefficiencies recorded as review findings F1 and F2 had no visible effect at this scale.
 
 Error interpretation needs suitable roles and nonleading tasks. Ask what happened and what action follows, with agreed judging rules and voluntary participation. Status/string tests and an expert walkthrough cannot establish user satisfaction.
 
