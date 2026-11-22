@@ -11,6 +11,9 @@ Repository: [software-testing-coursework-2026](https://github.com/Onesoul0606/so
 - [LO3 Results and evaluation](docs/coursework/LO3.md)
 - [LO4 Limitations and further testing](docs/coursework/LO4.md)
 - [LO5 Code review and automation](docs/coursework/LO5.md)
+- [Traceability matrix](docs/coursework/TRACEABILITY.md): requirement to tests, results, targets and CI stage
+- [Review findings log](docs/coursework/REVIEW_FINDINGS.md)
+- [Evidence index](docs/coursework/EVIDENCE.md): portfolio sub-criterion to supporting files
 
 The portfolio has one source and one output. The text is in [portfolio_text.json](docs/coursework/portfolio/portfolio_text.json); [build_portfolio.py](docs/coursework/portfolio/build_portfolio.py) renders it to [Software_Testing.pdf](docs/coursework/Software_Testing.pdf), which is the only portfolio PDF in this repository. To rebuild it, install ReportLab (`python -m pip install reportlab`) and run `python docs/coursework/portfolio/build_portfolio.py` from the repository root; the script needs the Calibri font files and stops if the result exceeds three pages. The self-evaluation is a separate submission document.
 
@@ -21,6 +24,8 @@ The catalogue has 79 methods:
 - Two context-load tests came from the original ILP projects.
 - Forty-eight were added during SUT preparation and integration: 38 Java, three Node and seven HTTP methods.
 - Twenty-nine were added in LO2/LO3: nine Java, nine independent-reference calibration and eleven coursework HTTP methods.
+
+On 22 November 2026 six Java methods were added: one CRUD trace, three for the R7 failure classes and two from a review finding. The catalogue then has 85 methods, 55 of them Java. The hosted runs named in this README took place on 1 November and cover the 79-method catalogue; the 22 November additions have only been run locally. [LO3](docs/coursework/LO3.md#additions-on-22-november-2026) reports them separately.
 
 The preparation tests support the coursework but are not original ILP tests or later LO additions. Calibration tests check the reference, not the application. The fixed LO3 yield uses 47 behavioural Java specifications, not the complete catalogue.
 
@@ -40,7 +45,15 @@ Use Java 21, Node 22.20+ in the 22.x line, npm, Python 3.11+ and Git. Git is use
     python -B -m unittest discover -s tests/integration -p 'test_system.py' -v
     python -B tests/ci/run_suite.py --suite coursework-http --timeout 300 --output .build/new-http-run
 
-Build both JARs and install frontend dependencies before HTTP tests. Use fresh output names. On POSIX, use `sh drone-service/mvnw`, `sh area-editor-service/mvnw`, npm and python3. The HTTP tests own their local processes and replace external ILP with a fixture.
+`clean verify` also writes a JaCoCo coverage report to `target/site/jacoco/index.html` in each service. It counts only the Java tests; the HTTP suites start the services as separate processes.
+
+The R6 response-time measurement is run by hand and is not part of CI:
+
+    python -B tests/performance/measure_response_time.py --output .build/new-perf-run
+
+It starts the same services as the coursework HTTP suite, takes about two minutes with its defaults and exits with 1 if a workload misses its limit.
+
+Build both JARs and install frontend dependencies before the HTTP tests and the response-time measurement. Use fresh output names. On POSIX, use `sh drone-service/mvnw`, `sh area-editor-service/mvnw`, npm and python3. The HTTP tests own their local processes and replace external ILP with a fixture.
 
 The planner/editor ports are 8080/8081. ILP_ENDPOINT selects the original source; AREA_EDITOR_URL selects the editor. [Compose](docker-compose.yml) and its [fixture overlay](tests/integration/docker-compose.fixture.yml) support the separate [deployment smoke check](tests/integration/verify_container_deployment.py).
 
@@ -49,6 +62,8 @@ The planner/editor ports are 8080/8081. ILP_ENDPOINT selects the original source
 The LO notes link to selected [coursework records](evidence/coursework/). LO2 records instrumentation and HTTP observations; LO3 records input, state and Java results; LO5 records inspection and automation checks. The October records are historical. Old paths identify where they ran.
 
 The [1 November hosted run](https://github.com/Onesoul0606/software-testing-coursework-2026/actions/runs/41258347505) tested clean commit [9abc9a4](https://github.com/Onesoul0606/software-testing-coursework-2026/commit/9abc9a410139b04e6ca3cb27753f06729c50cf32). Selected original checkout, build, gate and cleanup records are retained under [github-actions/41258347505-1](evidence/coursework/lo54/github-actions/41258347505-1/). [LO5](docs/coursework/LO5.md#hosted-execution) explains their scope.
+
+Records made on 22 November 2026 are in separate folders whose names end in that date: two [coverage snapshots](evidence/coursework/lo34-coverage-2026-11-22-baseline/), [observations of the added tests](evidence/coursework/lo3-additions-2026-11-22/), the [before and after output for review finding F5](evidence/coursework/lo51-review-2026-11-22/) and the [R6 response-time data](evidence/coursework/lo4-performance-2026-11-22/). Each has a README with the command, environment, commit and date. No earlier record was changed.
 
 The earlier local replay failed at Docker. Its synthetic failure cases test the automation. The saved control implementation under evidence is an archived experiment script with missing historical inputs, not a current CI entry point.
 

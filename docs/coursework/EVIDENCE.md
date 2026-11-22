@@ -1,0 +1,56 @@
+# Evidence index
+
+This index maps each portfolio sub-criterion to the files in this repository that support it. Paths are relative to the repository root. Records in folders whose names end in `2026-11-22` were produced on 22 November 2026 and each has a README giving the command, environment, commit and date. The other records under `evidence/coursework/` are the October and 1 November records and have not been changed since commit 0dd2288.
+
+Three sub-criteria rest on documents only and have no separate result files: 1.4, 2.2 and 4.4 are analysis written in the LO notes. The original test plan file is not in this repository; [LO2](LO2.md#repository-history) explains why.
+
+## LO1 Requirements
+
+| Sub-criterion | Supporting files |
+| --- | --- |
+| 1.1 Range of requirements | [LO1.md](LO1.md#requirements) (R1-R7, including the R6 limit and the R7 failure classes) |
+| 1.2 Levels | [LO1.md](LO1.md#test-levels); [TRACEABILITY.md](TRACEABILITY.md) (level column) |
+| 1.3 Test approach | [LO1.md](LO1.md#choices-and-their-limits); [TRACEABILITY.md](TRACEABILITY.md) (approach and test-method columns) |
+| 1.4 Appropriateness | [LO1.md](LO1.md#choices-and-their-limits) |
+
+## LO2 Plan and instrumentation
+
+| Sub-criterion | Supporting files |
+| --- | --- |
+| 2.1 Test plan | [LO2.md](LO2.md#plan); [planned and actual](LO2.md#planned-and-actual); [repository history](LO2.md#repository-history) |
+| 2.2 Evaluation of the plan | [LO2.md](LO2.md#plan) (weaknesses); [risks and mitigations](LO2.md#risks-and-mitigations) |
+| 2.3 Instrumentation | [CourseworkInstrumentationTests.java](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkInstrumentationTests.java); [lo23/java-final/](../../evidence/coursework/lo23/java-final/) (four observation records); [ilp_fixture.py](../../tests/integration/ilp_fixture.py); [lo23/http-actual-http-final/](../../evidence/coursework/lo23/http-actual-http-final/) (eleven HTTP observation records) |
+| 2.4 Evaluation of the instrumentation | [LO2.md](LO2.md#supporting-tools-and-evaluation); the same records as 2.3 |
+
+## LO3 Techniques, criteria and results
+
+| Sub-criterion | Supporting files |
+| --- | --- |
+| 3.1 Range of techniques | [V2 technique tests](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkTechniqueTests.java); [V3 technique tests](../../area-editor-service/src/test/java/ilp/ilp_submission_3/CourseworkTechniqueTests.java); [test_coursework_routes.py](../../tests/integration/test_coursework_routes.py); [route_reference.py](../../tests/integration/route_reference.py) and [its calibration tests](../../tests/integration/test_route_reference.py); [ErrorCatalogueTests (V3)](../../area-editor-service/src/test/java/ilp/ilp_submission_3/ErrorCatalogueTests.java) and [(V2)](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/ErrorCatalogueTests.java); [measure_response_time.py](../../tests/performance/measure_response_time.py) |
+| 3.2 Adequacy criteria | [LO3.md](LO3.md#criteria-and-results); [lo31/v3-observations/](../../evidence/coursework/lo31/v3-observations/) (boundary slots, CRUD trace); [lo31/v2-observations/](../../evidence/coursework/lo31/v2-observations/) (source frames); [lo32/provider-javap.txt](../../evidence/coursework/lo32/provider-javap.txt); [coverage baseline](../../evidence/coursework/lo34-coverage-2026-11-22-baseline/) |
+| 3.3 Results | [lo31/final-surefire/](../../evidence/coursework/lo31/final-surefire/) (nine October JUnit reports); [lo23/http-actual-http-final/](../../evidence/coursework/lo23/http-actual-http-final/); [lo54/cases/positive/](../../evidence/coursework/lo54/cases/positive/) (30 October local gate records); [lo3-additions-2026-11-22/](../../evidence/coursework/lo3-additions-2026-11-22/) |
+| 3.4 Evaluation of results | [LO3.md](LO3.md#failure-interpretation-and-yield); [LO3.md](LO3.md#structural-coverage); [coverage after the additions](../../evidence/coursework/lo34-coverage-2026-11-22-after-additions/); [LO3.md](LO3.md#additions-on-22-november-2026) |
+
+## LO4 Limitations and targets
+
+| Sub-criterion | Supporting files |
+| --- | --- |
+| 4.1 Gaps | [LO4.md](LO4.md#gaps-and-target-comparison); [review findings carried into the gaps](LO4.md#review-findings-carried-into-the-gaps) |
+| 4.2 Targets | [LO4.md](LO4.md#gaps-and-target-comparison); [structural coverage target](LO4.md#structural-coverage-target); R6 limit in [LO1.md](LO1.md#requirements) |
+| 4.3 Comparison with targets | [LO4.md](LO4.md#structural-coverage-target) (table); [lo4-performance-2026-11-22/](../../evidence/coursework/lo4-performance-2026-11-22/) (raw latencies and summary); both coverage snapshots; [TRACEABILITY.md](TRACEABILITY.md) (result and target columns) |
+| 4.4 What is needed | [LO4.md](LO4.md#how-the-testing-could-improve) |
+
+## LO5 Review and automation
+
+| Sub-criterion | Supporting files |
+| --- | --- |
+| 5.1 Review | [lo51/checklist-before-inspection.json](../../evidence/coursework/lo51/checklist-before-inspection.json); [REVIEW_FINDINGS.md](REVIEW_FINDINGS.md); [lo51-review-2026-11-22/](../../evidence/coursework/lo51-review-2026-11-22/); [ReviewFindingTests.java](../../drone-service/src/test/java/ilp/ilp_submission_2/service/ReviewFindingTests.java) |
+| 5.2 CI pipeline | [ci.yml](../../.github/workflows/ci.yml); [lo52/ci-before.yml](../../evidence/coursework/lo52/ci-before.yml) (the inherited pipeline) |
+| 5.3 Automation | [run_suite.py](../../tests/ci/run_suite.py); [lo53/failure-propagation.json](../../evidence/coursework/lo53/failure-propagation.json); [lo53/check_failures.py](../../evidence/coursework/lo53/check_failures.py); [lo53/probes/collector-error/stderr.log.txt](../../evidence/coursework/lo53/probes/collector-error/stderr.log.txt) |
+| 5.4 Pipeline demonstration | [lo54/github-actions/41258347505-1/](../../evidence/coursework/lo54/github-actions/41258347505-1/) (records copied from the first hosted run); [lo54/cases/positive/](../../evidence/coursework/lo54/cases/positive/); [lo54/cases/oracle-assertion/](../../evidence/coursework/lo54/cases/oracle-assertion/); [lo54/cases/container-cleanup/](../../evidence/coursework/lo54/cases/container-cleanup/) |
+
+## Cross-cutting documents
+
+- [README.md](../../README.md): versions, build and test commands, test provenance.
+- [TRACEABILITY.md](TRACEABILITY.md): requirement to test to result to target to CI stage.
+- [Software_Testing.pdf](Software_Testing.pdf): the portfolio, built from [portfolio_text.json](portfolio/portfolio_text.json).
