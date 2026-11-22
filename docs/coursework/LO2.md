@@ -14,6 +14,37 @@ A state case needed an independent expected record and later retrieval. A positi
 
 The main weaknesses were a narrow rectangle reference, unclear private search outcomes, possible loss of a far-away source area despite a clear route, and the difference between attempted, received and parsed requests. One drone could also hide other response fragments. Later multi-entry cases and targeted journals address parts of these issues; [LO4](LO4.md) records the remaining gaps.
 
+## Planned and actual
+
+The table compares the seven planned activities with what was done. It was compiled on 22 November 2026 from the results in [LO3](LO3.md) and [LO4](LO4.md); the activity labels P1-P7 follow the order of the plan above.
+
+| Planned activity | Level | Actual result | Status |
+| --- | --- | --- | --- |
+| P1 Validate the reference and fixture | Supporting | Nine calibration methods pass; they run as the first CI gate | Completed |
+| P2 Check supporting predicates | Unit | `ValidationTests` and `GeometryRegressionTests`; 8/8 coordinate classes and 12/12 boundary slots | Completed for coordinates. Polygon conditions are only partly exercised (60.3% of `ValidationService` branches) |
+| P3 Test planner and geometry collaboration | Integration | `PathPlanningRegressionTests` and the enclosed-start observation | Partial. No test reaches a failed return or either 50,000-step limit |
+| P4 Test acquisition and merging | Integration | `RestrictedAreaProviderTests`, 29/29 source frames, six envelope inputs; 14/14 provider branches | Completed |
+| P5 Inspect complete HTTP routes and edit visibility | System | 7/12 route scenarios with complete evidence | Partial. Bounded, blocked-start, blocked-target, exact-contact and failed-return scenarios are incomplete |
+| P6 Inject targeted failures with empty controls | System | 11/14 fault cells | Partial. Both refused-connection cells and the editor timeout are missing |
+| P7 Check state and error propagation | Integration | 14/18 CRUD transitions in October; 18/18 after the second trace on 22 November; R7 failure classes 12/12 on 22 November | Completed late |
+
+Three things were done that the plan did not contain. Structural coverage was not planned as a criterion and was first measured on 22 November. A response-time measurement for R6 was not planned because R6 had no limit until 22 November. The code inspection of 30 October was planned as an LO5 activity, not as part of this test plan, and one of its findings led to a new test and a fix. Human interpretation of error messages was never planned and was not done.
+
+## Risks and mitigations
+
+This register was written on 22 November 2026. It collects the risks that the plan and the notes above already describe, together with events that happened during the work, and states what was done about each. It is a retrospective record, not a register kept from the start.
+
+| Risk | Mitigation used | What remains |
+| --- | --- | --- |
+| The independent reference gives a wrong verdict, so unsafe routes pass | Calibration tests precede every route judgement, locally and as the first CI gate | The reference handles rectangles only; other shapes cannot be judged |
+| The fixture does not represent the live ILP service, so tests pass on unrealistic data | The fixture uses the existing ILP schemas and records every request it serves | No test runs against the live service, so real data shapes and latency are unknown |
+| Instrumentation changes the behaviour it observes | Spies call the real methods, and the instrumented result is compared with an uninstrumented control | Overhead was not measured, and the separately launched System JVMs carry no spies |
+| A fault test fails for the wrong reason, for example because an earlier dependency failed | Each fault case keeps earlier endpoints healthy and checks the journal for the intended endpoint | A server journal shows what was received, not every client attempt |
+| Hard-to-trigger cases (failed return, search limits) consume the available time | Cheaper model and boundary checks were scheduled first; limits were not lowered to force a witness | Those cases remain unobserved |
+| The local toolchain differs from CI | Hosted runs on Ubuntu record tool versions and JAR hashes | The local Docker daemon failed on 30 October, so the container stage has only hosted evidence; hosted failure injection is unverified |
+| Tests and code share one author, so the same misunderstanding can appear in both | Expected values come from an independent state model and a separate geometric reference; inspection used a checklist fixed beforehand | One reviewer who knows the code; no independent tester |
+| Work was not committed while it was done, so its order cannot be verified | From 22 November, changes are committed in small steps | The order of the October work cannot be recovered; see [Repository history](#repository-history) |
+
 ## Actual instrumentation
 
 Five methods in [CourseworkInstrumentationTests](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkInstrumentationTests.java) implement four observations. They are test-scoped; the independently launched System JVMs do not contain these spies.
