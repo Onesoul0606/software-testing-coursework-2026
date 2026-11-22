@@ -253,4 +253,29 @@ class CourseworkTechniqueTests {
         model.assertWholeState(initial);
         for (Command command : commands) model.execute(command);
     }
+
+    /** Added 22 November 2026: the four transitions the first trace left out (M10, M12, M13, M15). */
+    @Test void independentCrudModelCoversRemainingNoFlyAndBoundedTransitions() throws Exception {
+        var model = new CrudModel();
+        var commands = List.of(
+                new Command("create-N", Action.CREATE, "N", area("November", false), true),
+                new Command("create-B", Action.CREATE, "B", area("Bravo", true), true),
+                new Command("M13-reject-incompatible-type-N", Action.UPDATE, "N",
+                        object("{\"name\":\"must not leak\",\"type\":\"restricted\"}"), false),
+                new Command("M15-reject-degenerate-geometry-N", Action.UPDATE, "N",
+                        object("{\"name\":\"must not leak\",\"vertices\":[{\"lng\":0.0,\"lat\":0.0},{\"lng\":1.0,\"lat\":1.0},{\"lng\":2.0,\"lat\":2.0}]}"), false),
+                new Command("retrieve-unchanged-N", Action.GET, "N", null, true),
+                new Command("M10-rename-B-retain-null-and-omitted", Action.UPDATE, "B",
+                        object("{\"name\":\"Bravo renamed\",\"type\":null,\"limits\":null}"), true),
+                new Command("M12-convert-B-to-no-fly", Action.UPDATE, "B",
+                        object("{\"type\":\"no-fly\",\"limits\":{\"lower\":0,\"upper\":-1}}"), true),
+                new Command("retrieve-converted-B", Action.GET, "B", null, true),
+                new Command("delete-N", Action.DELETE, "N", null, true),
+                new Command("delete-B", Action.DELETE, "B", null, true));
+        Map<String, Object> initial = new LinkedHashMap<>();
+        initial.put("label", "initial-empty-control");
+        observations.add(initial);
+        model.assertWholeState(initial);
+        for (Command command : commands) model.execute(command);
+    }
 }
