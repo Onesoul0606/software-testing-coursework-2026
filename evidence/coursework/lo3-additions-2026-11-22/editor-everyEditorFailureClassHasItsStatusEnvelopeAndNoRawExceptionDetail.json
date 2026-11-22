@@ -1,0 +1,46 @@
+[ {
+  "failure_class" : "E1 create with unknown type",
+  "expected_status" : 400,
+  "actual_status" : 400,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"Unknown area type: unknown\"\r\n}"
+}, {
+  "failure_class" : "E2 create with degenerate geometry",
+  "expected_status" : 400,
+  "actual_status" : 400,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"Invalid vertices coordinates\"\r\n}"
+}, {
+  "failure_class" : "E3 malformed JSON body",
+  "expected_status" : 400,
+  "actual_status" : 400,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"Invalid request body or parameter\"\r\n}"
+}, {
+  "failure_class" : "E4 non-numeric path identifier",
+  "expected_status" : 400,
+  "actual_status" : 400,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"Invalid request body or parameter\"\r\n}"
+}, {
+  "failure_class" : "E5 retrieve absent area",
+  "expected_status" : 404,
+  "actual_status" : 404,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"Area not found\"\r\n}"
+}, {
+  "failure_class" : "E6 update absent area",
+  "expected_status" : 404,
+  "actual_status" : 404,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"Area not found\"\r\n}"
+}, {
+  "failure_class" : "E7 delete absent area",
+  "expected_status" : 404,
+  "actual_status" : 404,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"Area not found\"\r\n}"
+}, {
+  "failure_class" : "E8 update with limits that contradict the type",
+  "expected_status" : 400,
+  "actual_status" : 400,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"No-fly limits must be lower=0, upper=-1\"\r\n}"
+}, {
+  "failure_class" : "E9 unexpected server failure",
+  "expected_status" : 500,
+  "actual_status" : 500,
+  "body" : "{\r\n  \"success\" : false,\r\n  \"data\" : null,\r\n  \"error\" : \"An unexpected error occurred\"\r\n}"
+} ]

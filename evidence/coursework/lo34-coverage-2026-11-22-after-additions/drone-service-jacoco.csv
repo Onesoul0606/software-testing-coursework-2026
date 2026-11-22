@@ -1,0 +1,46 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+ilp_submission_2,ilp.ilp_submission_2.client,IlpRestClient,0,93,0,0,0,16,0,5,0,5
+ilp_submission_2,ilp.ilp_submission_2.client,IlpRestClient.new ParameterizedTypeReference() {...},0,3,0,0,0,1,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.client,IlpRestClient.new ParameterizedTypeReference() {...},0,3,0,0,0,1,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.client,IlpRestClient.new ParameterizedTypeReference() {...},0,3,0,0,0,1,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.client,IlpRestClient.new ParameterizedTypeReference() {...},0,3,0,0,0,1,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.integration,EditorAreaAdapter,5,75,7,15,0,12,7,5,0,1
+ilp_submission_2,ilp.ilp_submission_2.integration,AreaSourceException,0,9,0,0,0,2,0,2,0,2
+ilp_submission_2,ilp.ilp_submission_2.integration,EditorAreasResponse.Area,0,18,0,0,0,1,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.integration,AreaNormalizer,23,550,24,78,0,51,22,37,0,8
+ilp_submission_2,ilp.ilp_submission_2.integration,RestrictedAreaProvider,0,110,0,14,0,18,0,10,0,3
+ilp_submission_2,ilp.ilp_submission_2.integration,EditorAreasResponse.Data,0,6,0,0,0,1,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.integration,EditorAreasResponse,0,12,0,0,0,1,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.dto,DistanceRequest,3,14,0,0,1,6,1,4,1,4
+ilp_submission_2,ilp.ilp_submission_2.dto,DeliveryPathResponse.DronePath,11,15,0,0,5,6,3,3,3,3
+ilp_submission_2,ilp.ilp_submission_2.dto,QueryAttribute,36,0,0,0,15,0,8,0,8,0
+ilp_submission_2,ilp.ilp_submission_2.dto,DeliveryPathResponse.Delivery,11,15,0,0,5,6,3,3,3,3
+ilp_submission_2,ilp.ilp_submission_2.dto,IsInRegionRequest,0,17,0,0,0,7,0,5,0,5
+ilp_submission_2,ilp.ilp_submission_2.dto,DeliveryPathResponse,15,21,0,0,7,8,4,4,4,4
+ilp_submission_2,ilp.ilp_submission_2.dto,MedDispatchRec.Requirements,29,59,9,3,5,19,9,10,3,10
+ilp_submission_2,ilp.ilp_submission_2.dto,MedDispatchRec,15,38,0,0,6,16,1,11,1,11
+ilp_submission_2,ilp.ilp_submission_2.dto,IsCloseToRequest,0,17,0,0,0,7,0,5,0,5
+ilp_submission_2,ilp.ilp_submission_2.dto,NextPositionRequest,0,17,0,0,0,7,0,5,0,5
+ilp_submission_2,ilp.ilp_submission_2.service,DroneQueryService,450,6,97,0,102,3,62,1,9,1
+ilp_submission_2,ilp.ilp_submission_2.service,PathPlanningService,285,1526,98,154,64,279,83,71,3,25
+ilp_submission_2,ilp.ilp_submission_2.service,GeoJsonService,81,3,12,0,17,1,7,1,1,1
+ilp_submission_2,ilp.ilp_submission_2.service,GeometryService,45,505,24,56,7,57,23,28,0,11
+ilp_submission_2,ilp.ilp_submission_2.service,PathPlanningService.PathNode,0,15,0,0,0,6,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2.service,DroneAvailabilityService,480,9,128,0,119,4,71,1,7,1
+ilp_submission_2,ilp.ilp_submission_2.service,PathPlanningService.DroneAssignment,0,12,0,0,0,5,0,1,0,1
+ilp_submission_2,ilp.ilp_submission_2,IlpSubmission2Application,5,3,0,0,2,1,1,1,1,1
+ilp_submission_2,ilp.ilp_submission_2.controller,ApiController,22,6,0,0,5,3,5,1,5,1
+ilp_submission_2,ilp.ilp_submission_2.controller,DroneController,190,60,43,9,42,16,30,4,6,2
+ilp_submission_2,ilp.ilp_submission_2.controller,GlobalExceptionHandler,0,16,0,0,0,4,0,4,0,4
+ilp_submission_2,ilp.ilp_submission_2.config,AppConfig,3,27,1,1,1,8,1,3,0,3
+ilp_submission_2,ilp.ilp_submission_2.model,RestrictedArea.AltitudeLimits,0,26,0,0,0,11,0,6,0,6
+ilp_submission_2,ilp.ilp_submission_2.model,Drone.DroneCapability,6,46,0,0,2,20,2,13,2,13
+ilp_submission_2,ilp.ilp_submission_2.model,RestrictedArea,0,72,4,6,0,21,4,12,0,11
+ilp_submission_2,ilp.ilp_submission_2.model,ServicePoint.Location,0,17,0,0,0,7,0,5,0,5
+ilp_submission_2,ilp.ilp_submission_2.model,ServicePoint,3,21,0,0,1,9,1,6,1,6
+ilp_submission_2,ilp.ilp_submission_2.model,DroneForServicePoint,0,26,0,0,0,11,0,6,0,6
+ilp_submission_2,ilp.ilp_submission_2.model,DroneForServicePoint.DroneAvailability,0,26,0,0,0,11,0,6,0,6
+ilp_submission_2,ilp.ilp_submission_2.model,Drone,3,33,0,0,1,14,1,7,1,7
+ilp_submission_2,ilp.ilp_submission_2.model,Region,16,10,0,0,7,4,3,3,3,3
+ilp_submission_2,ilp.ilp_submission_2.model,LngLat,43,26,8,0,5,11,6,6,2,6
+ilp_submission_2,ilp.ilp_submission_2.model,DroneForServicePoint.Availability,12,24,0,0,5,10,1,7,1,7

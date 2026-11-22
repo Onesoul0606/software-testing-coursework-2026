@@ -1,0 +1,16 @@
+[ {
+  "failure_class" : "E10 malformed dispatch body",
+  "expected_status" : 400,
+  "actual_status" : 400,
+  "body" : ""
+}, {
+  "failure_class" : "E11 required restriction source unavailable",
+  "expected_status" : 503,
+  "actual_status" : 503,
+  "body" : "{\"error\":\"Required upstream data unavailable or invalid\"}"
+}, {
+  "failure_class" : "E12 dispatch without delivery coordinates",
+  "expected_status" : 400,
+  "actual_status" : 400,
+  "body" : ""
+} ]

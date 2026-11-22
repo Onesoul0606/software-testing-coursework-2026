@@ -4,7 +4,7 @@ The tests give useful evidence for small, explicit domains. They leave gaps wher
 
 ## Gaps and target comparison
 
-For CRUD, I would target all 18 transitions and seven rejected mutations, compared with the recorded 14 and five. The four missing actions can expose different retention or publication faults even though every state was visited. This is relatively small work with the existing independent model.
+For CRUD, I would target all 18 transitions and seven rejected mutations, compared with the recorded 14 and five. The four missing actions can expose different retention or publication faults even though every state was visited. This is relatively small work with the existing independent model. It was done on 22 November: a second trace covers M10, M12, M13 and M15, so the two traces together cover 18/18 transitions and 7/7 rejected mutations (see [LO3](LO3.md#additions-on-22-november-2026)). The October trace alone remains 14/18 and 5/7.
 
 For the provider, the target is all 14 selected conditional directions with a trustworthy runtime report. Only static disassembly exists. The tool, source and class must match; source-directed inputs are not a runtime numerator. That was the position on 1 November. The 22 November JaCoCo measurement executed 14 of the provider's 14 branches; see [Structural coverage target](#structural-coverage-target).
 
@@ -13,6 +13,10 @@ For routes, the selected target is all 12 scenarios with complete nonempty or ju
 For faults, the target is all 14 source/mechanism cells. Applying the [LO3 eligibility rule](LO3.md#routes-and-faults) gives 11/14 from 13 observations. Duplicate editor snapshot variants count once. Both refused-connection System witnesses and editor held-body timeout remain missing. Empty-dispatch attempt absence also needs stronger evidence than server silence.
 
 The 8/8 classes, 12/12 boundary slots and 29/29 source frames should be retained in later regression. Their small domains explain the target; passing them does not close wider input or geometry requirements.
+
+## Review findings carried into the gaps
+
+The [review findings log](REVIEW_FINDINGS.md) adds three gaps that the test results alone did not show. No test combines a returned path with a cost rejection, so the inconsistency between returned paths and totals (F6) is unobserved, and line 82 of the planner was never executed by the Java tests. No workload uses polygons with many vertices, so the quadratic text built for ring identity (F2) has no measurement. The second greedy scan (F3) is unreachable and will stay unexecuted whatever tests are added, which matters for the coverage target below. The longitude finding (F5) is no longer a gap: it was confirmed and fixed on 22 November.
 
 ## Structural coverage target
 

@@ -1,0 +1,21 @@
+# drone-service: mvnw clean verify at commit 7f94c1c, 22 November 2026
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.890 s -- in ilp.ilp_submission_2.IlpSubmission2ApplicationTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.065 s -- in ilp.ilp_submission_2.integration.CourseworkInstrumentationTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.266 s -- in ilp.ilp_submission_2.integration.CourseworkTechniqueTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.058 s -- in ilp.ilp_submission_2.integration.ErrorCatalogueTests
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in ilp.ilp_submission_2.integration.RestrictedAreaProviderTests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in ilp.ilp_submission_2.service.GeometryRegressionTests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.026 s -- in ilp.ilp_submission_2.service.PathPlanningRegressionTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in ilp.ilp_submission_2.service.ReviewFindingTests
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+# area-editor-service: mvnw clean verify at commit 7f94c1c, 22 November 2026
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.440 s -- in ilp.ilp_submission_3.AreaApiTests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.120 s -- in ilp.ilp_submission_3.CourseworkTechniqueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in ilp.ilp_submission_3.ErrorCatalogueTests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in ilp.ilp_submission_3.ErrorResponseBaselineTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.149 s -- in ilp.ilp_submission_3.IlpSubmission3ApplicationTests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in ilp.ilp_submission_3.ValidationTests
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

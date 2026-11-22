@@ -13,6 +13,8 @@ I checked contracts, loop/exit boundaries, complete route connections, failure p
 - A generated eastward candidate from longitude 179.99999 can exceed 180 and reach throwing validation before a legal westward alternative. At the inspection this was an unexecuted domain/availability risk, not a confirmed flight-safety violation.
 - A path is added before actual cost rejection, which can leave returned paths while totals omit them. Post-detour maxMoves is not rechecked. These were already known limitations.
 
+Each finding is recorded with its location, checklist criterion, severity, evidence and disposition in the [review findings log](REVIEW_FINDINGS.md), written on 22 November 2026. On that day the longitude finding was confirmed by a test and fixed test-first; the description above gives its status at the inspection. The other five findings are deferred there with reasons.
+
 I also checked alternative explanations. Final-connection and return-clearing guards exist; invalid source failures propagate; A* improvements create new nodes rather than rewriting queued scores. Missing tests do not prove these mechanisms are absent.
 
 Inspection identifies code mechanisms that passing examples may miss. It does not measure incident rates or performance benefit. None of these findings was added retrospectively to the Java campaign's 0/47 yield.

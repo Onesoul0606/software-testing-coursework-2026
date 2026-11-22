@@ -91,3 +91,24 @@ The fixed yield campaign consists of the two final Java component verification r
 D counts distinct confirmed product-defect discoveries attributable to that campaign. I found none: D=0, E=47, so yield is 0/47. Deliberate 500/503 responses and connection refusals matched negative-test expectations. JVM warnings and build failures before discovery were not product discoveries. Existing cost/move/scheduling limitations were already known.
 
 That means no confirmed discoveries in that campaign, not defect-free software or reliability. Later runs and diagnostics are not added retrospectively. The main remaining limits are the narrow reference, missing return/cap and transport cases, unmeasured runtime structure, undefined L95 and absent human interpretation.
+
+## Additions on 22 November 2026
+
+On 22 November I added six Java methods and one fix. They are reported here separately. None of the October counts or the 1 November catalogue figures above is changed by them, and no hosted run covers these commits yet; all results in this section are local.
+
+| Method | Purpose | Result |
+| --- | --- | --- |
+| [`independentCrudModelCoversRemainingNoFlyAndBoundedTransitions`](../../area-editor-service/src/test/java/ilp/ilp_submission_3/CourseworkTechniqueTests.java) | R2: transitions M10, M12, M13 and M15 in the same independent model | Pass |
+| [`everyEditorFailureClassHasItsStatusEnvelopeAndNoRawExceptionDetail`](../../area-editor-service/src/test/java/ilp/ilp_submission_3/ErrorCatalogueTests.java) | R7: failure classes E1-E9 | Pass, 9/9 |
+| [`leakPatternRecognisesRawExceptionDetail`](../../area-editor-service/src/test/java/ilp/ilp_submission_3/ErrorCatalogueTests.java) | Calibrates the R7 checker; not a test of the application | Pass |
+| [`everyPlannerFailureClassHasItsStatusFormatAndNoRawExceptionDetail`](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/ErrorCatalogueTests.java) | R7: failure classes E10-E12 | Pass, 3/3 |
+| [`validRouteBesideTheAntimeridianIsPlannedWithoutLeavingTheCoordinateRange`](../../drone-service/src/test/java/ilp/ilp_submission_2/service/ReviewFindingTests.java) | R3 and review finding F5 | Failed before the fix, passes after it |
+| [`sameRouteAwayFromTheAntimeridianIsPlanned`](../../drone-service/src/test/java/ilp/ilp_submission_2/service/ReviewFindingTests.java) | Control for F5 | Pass |
+
+The [retained observations](../../evidence/coursework/lo3-additions-2026-11-22/README.md) hold the second CRUD trace, the twelve failure-class responses and the result lines of the full Java runs.
+
+With the second trace, the CRUD model covers 18/18 transitions and 7/7 rejected mutations across two traces, compared with 14/18 and 5/7 in October. The R7 criterion defined in [LO1](LO1.md#requirements) is met by 12/12 failure classes. This shows the status, format and absence of raw exception detail for those twelve classes only; it says nothing about whether a person finds the messages useful.
+
+The Java suites now contain 34 drone-service and 21 area-editor-service methods, 55 in place of 49. With the unchanged three Node, nine calibration, seven baseline HTTP and eleven coursework HTTP methods, the catalogue has 85 identities in place of 79. All 85 passed locally on 22 November.
+
+The antimeridian test exposed a product defect: a valid dispatch from a depot within one move of longitude 180 was refused with an exception when any no-fly zone existed. The [review findings log](REVIEW_FINDINGS.md) records it as F5, and the [before and after output](../../evidence/coursework/lo51-review-2026-11-22/README.md) is retained. For this addition set I count five behavioural methods and one confirmed defect, a yield of 1/5. The calibration method is excluded because it does not test the application. I do not combine this with the October 0/47: the denominators differ, and this defect was predicted by the 30 October inspection and then confirmed by a test written for it, so it credits the review more than any test-selection technique.

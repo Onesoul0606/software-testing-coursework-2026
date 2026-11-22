@@ -1,0 +1,2152 @@
+{
+  "cleanup_remaining_areas" : 0,
+  "observations" : [ {
+    "label" : "initial-empty-control",
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ ],
+          "total" : 0
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : { }
+  }, {
+    "command" : {
+      "label" : "create-N",
+      "action" : "CREATE",
+      "alias" : "N",
+      "payload" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : true
+    },
+    "model_before" : { },
+    "expected_status" : 201,
+    "actual_response" : {
+      "status" : 201,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 1,
+          "name" : "November",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-11-22T02:02:17.390331",
+          "updatedAt" : "2026-11-22T02:02:17.390331"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "create-B",
+      "action" : "CREATE",
+      "alias" : "B",
+      "payload" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      }
+    },
+    "expected_status" : 201,
+    "actual_response" : {
+      "status" : 201,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 2,
+          "name" : "Bravo",
+          "type" : "restricted",
+          "limits" : {
+            "lower" : 10,
+            "upper" : 20
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-11-22T02:02:17.4068355",
+          "updatedAt" : "2026-11-22T02:02:17.4068355"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          }, {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      },
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "M13-reject-incompatible-type-N",
+      "action" : "UPDATE",
+      "alias" : "N",
+      "payload" : {
+        "name" : "must not leak",
+        "type" : "restricted"
+      },
+      "valid" : false
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 400,
+    "actual_response" : {
+      "status" : 400,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "Restricted limits require 0 <= lower < upper"
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          }, {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      },
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "M15-reject-degenerate-geometry-N",
+      "action" : "UPDATE",
+      "alias" : "N",
+      "payload" : {
+        "name" : "must not leak",
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 1.0,
+          "lat" : 1.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 2.0
+        } ]
+      },
+      "valid" : false
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 400,
+    "actual_response" : {
+      "status" : 400,
+      "body" : {
+        "success" : false,
+        "data" : null,
+        "error" : "Invalid vertices coordinates"
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          }, {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      },
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "retrieve-unchanged-N",
+      "action" : "GET",
+      "alias" : "N",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 1,
+          "name" : "November",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-11-22T02:02:17.390331",
+          "updatedAt" : "2026-11-22T02:02:17.390331"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          }, {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      },
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4068355"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "M10-rename-B-retain-null-and-omitted",
+      "action" : "UPDATE",
+      "alias" : "B",
+      "payload" : {
+        "name" : "Bravo renamed",
+        "type" : null,
+        "limits" : null
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 2,
+          "name" : "Bravo renamed",
+          "type" : "restricted",
+          "limits" : {
+            "lower" : 10,
+            "upper" : 20
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-11-22T02:02:17.4068355",
+          "updatedAt" : "2026-11-22T02:02:17.4354285"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          }, {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4354285"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      },
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "restricted",
+            "limits" : {
+              "lower" : 10,
+              "upper" : 20
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4354285"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "M12-convert-B-to-no-fly",
+      "action" : "UPDATE",
+      "alias" : "B",
+      "payload" : {
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        }
+      },
+      "valid" : true
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "restricted",
+        "limits" : {
+          "lower" : 10,
+          "upper" : 20
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 2,
+          "name" : "Bravo renamed",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-11-22T02:02:17.4068355",
+          "updatedAt" : "2026-11-22T02:02:17.4394286"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          }, {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4394286"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      },
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4394286"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "retrieve-converted-B",
+      "action" : "GET",
+      "alias" : "B",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "id" : 2,
+          "name" : "Bravo renamed",
+          "type" : "no-fly",
+          "limits" : {
+            "lower" : 0,
+            "upper" : -1
+          },
+          "vertices" : [ {
+            "lng" : 0.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 2.0,
+            "lat" : 0.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 2.0
+          }, {
+            "lng" : 0.0,
+            "lat" : 0.0
+          } ],
+          "createdAt" : "2026-11-22T02:02:17.4068355",
+          "updatedAt" : "2026-11-22T02:02:17.4394286"
+        },
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          }, {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4394286"
+          } ],
+          "total" : 2
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "1" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 1,
+            "name" : "November",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.390331",
+            "updatedAt" : "2026-11-22T02:02:17.390331"
+          },
+          "error" : null
+        }
+      },
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4394286"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "delete-N",
+      "action" : "DELETE",
+      "alias" : "N",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "1" : {
+        "name" : "November",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 1,
+        "createdAt" : "2026-11-22T02:02:17.390331"
+      },
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : null,
+        "error" : null
+      }
+    },
+    "model_after" : {
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4394286"
+          } ],
+          "total" : 1
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : {
+      "2" : {
+        "status" : 200,
+        "body" : {
+          "success" : true,
+          "data" : {
+            "id" : 2,
+            "name" : "Bravo renamed",
+            "type" : "no-fly",
+            "limits" : {
+              "lower" : 0,
+              "upper" : -1
+            },
+            "vertices" : [ {
+              "lng" : 0.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 2.0,
+              "lat" : 0.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 2.0
+            }, {
+              "lng" : 0.0,
+              "lat" : 0.0
+            } ],
+            "createdAt" : "2026-11-22T02:02:17.4068355",
+            "updatedAt" : "2026-11-22T02:02:17.4394286"
+          },
+          "error" : null
+        }
+      }
+    }
+  }, {
+    "command" : {
+      "label" : "delete-B",
+      "action" : "DELETE",
+      "alias" : "B",
+      "payload" : null,
+      "valid" : true
+    },
+    "model_before" : {
+      "2" : {
+        "name" : "Bravo renamed",
+        "type" : "no-fly",
+        "limits" : {
+          "lower" : 0,
+          "upper" : -1
+        },
+        "vertices" : [ {
+          "lng" : 0.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 2.0,
+          "lat" : 0.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 2.0
+        }, {
+          "lng" : 0.0,
+          "lat" : 0.0
+        } ],
+        "id" : 2,
+        "createdAt" : "2026-11-22T02:02:17.4068355"
+      }
+    },
+    "expected_status" : 200,
+    "actual_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : null,
+        "error" : null
+      }
+    },
+    "model_after" : { },
+    "list_response" : {
+      "status" : 200,
+      "body" : {
+        "success" : true,
+        "data" : {
+          "areas" : [ ],
+          "total" : 0
+        },
+        "error" : null
+      }
+    },
+    "retrieved" : { }
+  } ]
+}

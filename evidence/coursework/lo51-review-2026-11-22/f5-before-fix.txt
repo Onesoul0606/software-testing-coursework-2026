@@ -1,0 +1,11 @@
+# mvnw -Dtest=ReviewFindingTests test at commit 53092d1 (test added, fix not yet applied), 22 November 2026
+[ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.970 s <<< FAILURE! -- in ilp.ilp_submission_2.service.ReviewFindingTests
+java.lang.IllegalArgumentException: Invalid input
+	at ilp.ilp_submission_2.service.GeometryService.isInRegion(GeometryService.java:60)
+	at ilp.ilp_submission_2.service.PathPlanningService.isInNoFlyZone(PathPlanningService.java:490)
+	at ilp.ilp_submission_2.service.PathPlanningService.isClearSegment(PathPlanningService.java:500)
+	at ilp.ilp_submission_2.service.PathPlanningService.findPath(PathPlanningService.java:449)
+	at ilp.ilp_submission_2.service.PathPlanningService.calculateDronePath(PathPlanningService.java:329)
+	at ilp.ilp_submission_2.service.PathPlanningService.planDeliveryPath(PathPlanningService.java:62)
+[ERROR]   ReviewFindingTests.validRouteBesideTheAntimeridianIsPlannedWithoutLeavingTheCoordinateRange:59 ? IllegalArgument Invalid input
+[ERROR] Tests run: 2, Failures: 0, Errors: 1, Skipped: 0
