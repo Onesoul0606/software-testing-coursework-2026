@@ -12,7 +12,7 @@ Repository: [software-testing-coursework-2026](https://github.com/Onesoul0606/so
 - [LO4 Limitations and further testing](docs/coursework/LO4.md)
 - [LO5 Code review and automation](docs/coursework/LO5.md)
 
-The portfolio and self-evaluation are separate submission documents.
+The portfolio has one source and one output. The text is in [portfolio_text.json](docs/coursework/portfolio/portfolio_text.json); [build_portfolio.py](docs/coursework/portfolio/build_portfolio.py) renders it to [Software_Testing.pdf](docs/coursework/Software_Testing.pdf), which is the only portfolio PDF in this repository. To rebuild it, install ReportLab (`python -m pip install reportlab`) and run `python docs/coursework/portfolio/build_portfolio.py` from the repository root; the script needs the Calibri font files and stops if the result exceeds three pages. The self-evaluation is a separate submission document.
 
 ## Test provenance
 
