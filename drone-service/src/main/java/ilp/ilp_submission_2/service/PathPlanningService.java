@@ -440,6 +440,9 @@ public class PathPlanningService {
 
             for (double angle : VALID_ANGLES) {
                 LngLat nextPos = calculateNextPosition(current.position, angle);
+                if (!isWithinCoordinateRange(nextPos)) {
+                    continue;
+                }
                 String nextKey = posKey(nextPos);
 
                 if (closedSet.contains(nextKey)) {
@@ -471,6 +474,14 @@ public class PathPlanningService {
         double newLng = current.getLng() + MOVE_DISTANCE * Math.cos(angleRadians);
         double newLat = current.getLat() + MOVE_DISTANCE * Math.sin(angleRadians);
         return new LngLat(newLng, newLat);
+    }
+
+    // A move generated beside the +/-180 or +/-90 limit can leave the valid coordinate range.
+    // Such a candidate is not a legal position, so it is skipped before any region check
+    // (review finding F5: region validation would otherwise reject the whole request).
+    private boolean isWithinCoordinateRange(LngLat position) {
+        return position.getLng() >= -180.0 && position.getLng() <= 180.0
+                && position.getLat() >= -90.0 && position.getLat() <= 90.0;
     }
 
     private boolean isInNoFlyZone(LngLat position, List<RestrictedArea> restrictedAreas) {
@@ -536,7 +547,7 @@ public class PathPlanningService {
             for (double angle : VALID_ANGLES) {
                 LngLat candidate = calculateNextPosition(current, angle);
 
-                if (isClearSegment(current, candidate, restrictedAreas)) {
+                if (isWithinCoordinateRange(candidate) && isClearSegment(current, candidate, restrictedAreas)) {
                     double dist = geometryService.distanceEuclidean(candidate, end);
                     if (dist < bestDistance) {
                         bestDistance = dist;
@@ -548,7 +559,7 @@ public class PathPlanningService {
             if (bestNext == null) {
                 for (double angle : VALID_ANGLES) {
                     LngLat candidate = calculateNextPosition(current, angle);
-                    if (isClearSegment(current, candidate, restrictedAreas)) {
+                    if (isWithinCoordinateRange(candidate) && isClearSegment(current, candidate, restrictedAreas)) {
                         bestNext = candidate;
                         break;
                     }
