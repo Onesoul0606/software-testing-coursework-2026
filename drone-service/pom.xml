@@ -80,4 +80,49 @@
             </plugin>
         </plugins>
     </build>
+
+    <profiles>
+        <!-- Mutation testing with PIT. It is run by hand and is not bound to any lifecycle phase,
+             so "verify" and CI are unaffected:
+             mvnw -f drone-service/pom.xml -Pmutation test-compile org.pitest:pitest-maven:mutationCoverage
+             The report is written to target/pit-reports. -->
+        <profile>
+            <id>mutation</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.pitest</groupId>
+                        <artifactId>pitest-maven</artifactId>
+                        <version>1.30.2</version>
+                        <dependencies>
+                            <dependency>
+                                <groupId>org.pitest</groupId>
+                                <artifactId>pitest-junit5-plugin</artifactId>
+                                <version>1.2.3</version>
+                            </dependency>
+                        </dependencies>
+                        <configuration>
+                            <targetClasses>
+                                <param>ilp.ilp_submission_2.service.PathPlanningService*</param>
+                                <param>ilp.ilp_submission_2.service.GeometryService</param>
+                                <param>ilp.ilp_submission_2.integration.RestrictedAreaProvider</param>
+                                <param>ilp.ilp_submission_2.integration.AreaNormalizer</param>
+                                <param>ilp.ilp_submission_2.integration.EditorAreaAdapter</param>
+                            </targetClasses>
+                            <targetTests>
+                                <param>ilp.ilp_submission_2.*</param>
+                            </targetTests>
+                            <outputFormats>
+                                <param>XML</param>
+                                <param>CSV</param>
+                                <param>HTML</param>
+                            </outputFormats>
+                            <timestampedReports>false</timestampedReports>
+                            <parseSurefireConfig>false</parseSurefireConfig>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 </project>
