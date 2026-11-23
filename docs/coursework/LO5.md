@@ -4,16 +4,18 @@
 
 I inspected route construction and restriction acquisition on 30 October 2026 using the checklist in `evidence/lo5/review-checklist/checklist-before-inspection.json`. I worked from contracts, then control/data flow and resources, and finally checked alternative explanations. This was a single-reviewer inspection. The saved checklist timestamp states its date; it does not independently establish when the checklist was first written.
 
-I checked contracts, loop/exit boundaries, complete route connections, failure propagation, copying and identity, coordinate assumptions, resource use and diagnosis. The main findings were:
+I checked contracts, loop/exit boundaries, complete route connections, failure propagation, copying and identity, coordinate assumptions, resource use and diagnosis. The inspection produced six findings:
 
-- Path reconstruction in `PathPlanningService` prepends to an ArrayList, shifting m(m-1)/2 references for m positions. Order is correct, but work is quadratic.
-- Canonical ring identity in `AreaNormalizer` retains 2n full candidate strings before choosing the minimum. Work and retained text grow quadratically; heap or latency impact was not measured.
-- Greedy fallback repeats the same sixteen-direction scan after no clear finite candidate was found. With stable restrictions and deterministic geometry, it cannot rescue that case.
-- Several normalisation errors lack stable private source/entry/rule fields. Causes and stack locations can survive, so diagnostic information is not entirely lost.
-- A generated eastward candidate from longitude 179.99999 can exceed 180 and reach throwing validation before a legal westward alternative. At the inspection this was an unexecuted domain/availability risk, not a confirmed flight-safety violation.
-- A path is added before actual cost rejection, which can leave returned paths while totals omit them. Post-detour maxMoves is not rechecked. These were already known limitations.
+| Finding | Location | Severity | What happened |
+| --- | --- | --- | --- |
+| F1 Path reconstruction prepends to an `ArrayList`, so the work is quadratic | `PathPlanningService.java:527` | Cosmetic | Deferred; no timing effect was observed |
+| F2 Canonical ring identity keeps 2n full strings before choosing the minimum | `AreaNormalizer.java:49-57` | Cosmetic | Deferred; it needs a workload with large polygons to matter |
+| F3 The greedy fallback repeats the same sixteen-direction scan | `PathPlanningService.java:559-570` | Cosmetic | Deferred; the second scan is unreachable code |
+| F4 Normalisation errors lack stable source, entry and rule fields | `AreaNormalizer.java:12-40`, `EditorAreaAdapter.java:8-18` | Cosmetic | Deferred; it affects private diagnosis only |
+| F5 A search move within one step of longitude +/-180 or latitude +/-90 left the valid range and reached region validation, so a valid dispatch was refused | `PathPlanningService.java:442-445`, `:550`, `:562` | Severe, within a narrow input region | Fixed on 22 November 2026, test first: commit 6950c16 adds the failing `ReviewFindingTests`, commit 8406866 skips out-of-range candidates |
+| F6 A path is added to the response before the cost check, so a path rejected on cost stays in the response while the totals omit it | `PathPlanningService.java:65`, `:81-83`, `:299` | Moderate | Deferred; a known limitation of the original service that needs a requirement decision |
 
-Each finding is recorded with its location, checklist criterion, severity, evidence and disposition in `REVIEW_FINDINGS.md`, written on 22 November 2026. On that day the longitude finding was confirmed by a test and fixed test-first; the description above gives its status at the inspection. The other five findings are deferred there with reasons.
+Line references are to commit 8406866. Severity uses four levels: critical, severe, moderate and cosmetic. The table was written on 22 November 2026; at the inspection F5 was an unexecuted risk, and the output before and after its fix is in `evidence/lo5/review-f5-fix/`. One of the six findings was confirmed as a defect and fixed. None concerns a route entering a no-fly zone. The inspection did not measure how often any of these occur, and a single reviewer who already knew the code is more likely to miss problems than an independent one.
 
 I also checked alternative explanations. Final-connection and return-clearing guards exist; invalid source failures propagate; A* improvements create new nodes rather than rewriting queued scores. Missing tests do not prove these mechanisms are absent.
 
