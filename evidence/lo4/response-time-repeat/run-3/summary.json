@@ -1,0 +1,158 @@
+{
+  "requirement": "R6",
+  "started_utc": "2026-11-23T15:21:50.313690+00:00",
+  "finished_utc": "2026-11-23T15:22:53.667121+00:00",
+  "parameters": {
+    "runs": 3,
+    "warmup_per_workload_and_run": 20,
+    "measured_per_workload_and_run": 200,
+    "limit_ms": 1000.0,
+    "client_timeout_seconds": 30.0,
+    "percentile_method": "nearest rank",
+    "bootstrap": {
+      "resamples": 10000,
+      "seed": 20261122,
+      "interval": "percentile bootstrap, 95%"
+    }
+  },
+  "environment": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "logical_cpus": 16,
+    "python": "3.11.9",
+    "java": "C:\\Program Files\\Java\\jdk-21\\bin\\java.exe",
+    "git_head": "901f994dfc2aa7462e0bd7608dc6a76542f870d2",
+    "git_status_clean": true,
+    "jar_sha256": {
+      "area-editor-service": "481ab98599546da1617da6208935cdb9ebbbaca633c0b3df497e17ee689ebf1e",
+      "drone-service": "034b0ca644c4bba27fe2597cab8049b611fdd4f363188c16d40637c6a4d7b834"
+    }
+  },
+  "boundary": "client on the same machine -> planner port; planner -> local ILP fixture and recording proxy -> editor; sequential requests; no concurrency",
+  "results": {
+    "W1": {
+      "n": 600,
+      "violations": 0,
+      "min_ms": 8.848,
+      "median_ms": 31.303,
+      "mean_ms": 33.38,
+      "p95_ms": 61.136,
+      "p95_bootstrap_95ci_ms": [
+        59.769,
+        61.491
+      ],
+      "max_ms": 63.642,
+      "limit_ms": 1000.0,
+      "meets_limit": true,
+      "per_run": {
+        "1": {
+          "n": 200,
+          "violations": 0,
+          "min_ms": 9.856,
+          "median_ms": 31.306,
+          "mean_ms": 32.549,
+          "p95_ms": 61.136,
+          "p95_bootstrap_95ci_ms": [
+            55.038,
+            62.031
+          ],
+          "max_ms": 63.175,
+          "limit_ms": 1000.0,
+          "meets_limit": true
+        },
+        "2": {
+          "n": 200,
+          "violations": 0,
+          "min_ms": 9.732,
+          "median_ms": 31.81,
+          "mean_ms": 34.769,
+          "p95_ms": 61.671,
+          "p95_bootstrap_95ci_ms": [
+            59.298,
+            61.963
+          ],
+          "max_ms": 63.642,
+          "limit_ms": 1000.0,
+          "meets_limit": true
+        },
+        "3": {
+          "n": 200,
+          "violations": 0,
+          "min_ms": 8.848,
+          "median_ms": 31.062,
+          "mean_ms": 32.822,
+          "p95_ms": 59.591,
+          "p95_bootstrap_95ci_ms": [
+            56.014,
+            61.177
+          ],
+          "max_ms": 62.133,
+          "limit_ms": 1000.0,
+          "meets_limit": true
+        }
+      }
+    },
+    "W2": {
+      "n": 600,
+      "violations": 0,
+      "min_ms": 8.627,
+      "median_ms": 31.105,
+      "mean_ms": 32.763,
+      "p95_ms": 60.257,
+      "p95_bootstrap_95ci_ms": [
+        57.367,
+        61.386
+      ],
+      "max_ms": 64.478,
+      "limit_ms": 1000.0,
+      "meets_limit": true,
+      "per_run": {
+        "1": {
+          "n": 200,
+          "violations": 0,
+          "min_ms": 8.627,
+          "median_ms": 31.163,
+          "mean_ms": 32.836,
+          "p95_ms": 61.212,
+          "p95_bootstrap_95ci_ms": [
+            57.245,
+            62.537
+          ],
+          "max_ms": 63.269,
+          "limit_ms": 1000.0,
+          "meets_limit": true
+        },
+        "2": {
+          "n": 200,
+          "violations": 0,
+          "min_ms": 8.819,
+          "median_ms": 31.121,
+          "mean_ms": 32.348,
+          "p95_ms": 57.799,
+          "p95_bootstrap_95ci_ms": [
+            56.113,
+            61.606
+          ],
+          "max_ms": 64.291,
+          "limit_ms": 1000.0,
+          "meets_limit": true
+        },
+        "3": {
+          "n": 200,
+          "violations": 0,
+          "min_ms": 8.716,
+          "median_ms": 31.032,
+          "mean_ms": 33.105,
+          "p95_ms": 60.257,
+          "p95_bootstrap_95ci_ms": [
+            55.825,
+            61.435
+          ],
+          "max_ms": 64.478,
+          "limit_ms": 1000.0,
+          "meets_limit": true
+        }
+      }
+    }
+  }
+}
