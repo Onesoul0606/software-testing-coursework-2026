@@ -11,16 +11,16 @@ Three sub-criteria rest on documents only and have no separate result files: 1.4
 | 1.1 Range of requirements | [LO1.md](LO1.md#requirements) (R1-R7, including the R6 limit and the R7 failure classes) |
 | 1.2 Levels | [LO1.md](LO1.md#test-levels); [TRACEABILITY.md](TRACEABILITY.md) (level column) |
 | 1.3 Test approach | [LO1.md](LO1.md#choices-and-their-limits); [TRACEABILITY.md](TRACEABILITY.md) (approach and test-method columns) |
-| 1.4 Appropriateness | [LO1.md](LO1.md#choices-and-their-limits) |
+| 1.4 Appropriateness | [LO1.md](LO1.md#choices-and-their-limits); [mutation testing](LO3.md#mutation-testing) (the weakness it showed in the polygon partitions) |
 
 ## LO2 Plan and instrumentation
 
 | Sub-criterion | Supporting files |
 | --- | --- |
 | 2.1 Test plan | [LO2.md](LO2.md#plan); [planned and actual](LO2.md#planned-and-actual); [repository history](LO2.md#repository-history) |
-| 2.2 Evaluation of the plan | [LO2.md](LO2.md#plan) (weaknesses); [risks and mitigations](LO2.md#risks-and-mitigations) |
+| 2.2 Evaluation of the plan | [LO2.md](LO2.md#plan) (weaknesses); [planned and actual](LO2.md#planned-and-actual); [risks and mitigations](LO2.md#risks-and-mitigations); [repository history](LO2.md#repository-history) |
 | 2.3 Instrumentation | [CourseworkInstrumentationTests.java](../../drone-service/src/test/java/ilp/ilp_submission_2/integration/CourseworkInstrumentationTests.java); [lo23/java-final/](../../evidence/coursework/lo23/java-final/) (four observation records); [ilp_fixture.py](../../tests/integration/ilp_fixture.py); [lo23/http-actual-http-final/](../../evidence/coursework/lo23/http-actual-http-final/) (eleven HTTP observation records) |
-| 2.4 Evaluation of the instrumentation | [LO2.md](LO2.md#supporting-tools-and-evaluation); the same records as 2.3 |
+| 2.4 Evaluation of the instrumentation | [LO2.md](LO2.md#supporting-tools-and-evaluation); the same records as 2.3; [structural coverage](LO3.md#structural-coverage) (what the JaCoCo agent does and does not measure) |
 
 ## LO3 Techniques, criteria and results
 
@@ -38,7 +38,7 @@ Three sub-criteria rest on documents only and have no separate result files: 1.4
 | 4.1 Gaps | [LO4.md](LO4.md#gaps-and-target-comparison); [review findings carried into the gaps](LO4.md#review-findings-carried-into-the-gaps); [unexecuted branches and their reasons](LO4.md#unexecuted-branches-in-the-classes-below-the-target); [what mutation testing adds](LO4.md#what-mutation-testing-adds) |
 | 4.2 Targets | [LO4.md](LO4.md#gaps-and-target-comparison); [structural coverage target](LO4.md#structural-coverage-target); R6 limit in [LO1.md](LO1.md#requirements) |
 | 4.3 Comparison with targets | [LO4.md](LO4.md#structural-coverage-target) (table); [lo4-performance-2026-11-22/](../../evidence/coursework/lo4-performance-2026-11-22/) (raw latencies and summary); all three coverage snapshots; [position after the additions](LO4.md#position-after-the-22-november-additions); [TRACEABILITY.md](TRACEABILITY.md) (result and target columns) |
-| 4.4 What is needed | [LO4.md](LO4.md#how-the-testing-could-improve) |
+| 4.4 What is needed | [unexecuted branches and their actions](LO4.md#unexecuted-branches-in-the-classes-below-the-target); [LO4.md](LO4.md#how-the-testing-could-improve) |
 
 ## LO5 Review and automation
 
