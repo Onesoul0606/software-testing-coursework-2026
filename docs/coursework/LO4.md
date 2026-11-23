@@ -42,7 +42,7 @@ The third snapshot (`evidence/lo3/coverage/final/`) was taken after all tests ad
 The four classes below the target miss 149 branches. I looked at each line that JaCoCo reports with a missed branch and grouped them by reason:
 
 - 14 are in code that I judge unreachable or defensive, for example the re-check of a finished path and the second greedy scan (review finding F3). No test is planned for them.
-- 12 have no known triggering input: the 50,000-step limits and a greedy fallback that makes progress, which needs a very large obstacle field, and one case of reaching a known position again by a shorter path.
+- 12 have no known triggering input: the 50,000-step limits and a greedy fallback that makes progress, which needs a very large obstacle field, and one case of reaching a known position again by a shorter path. They stay open until such a workload is built.
 - 22 are schedule lookups that mix defensive null checks with untested cases. None is planned, because availability has no requirement.
 - 101 are reachable but not yet tested by a Java test. Examples are the building of a multi-delivery trip (23 branches, which only the HTTP suite exercises), the cost and move-limit rejections behind F6 (10 branches), the point-on-segment and touching-segment cases in `GeometryService` and `AreaNormalizer`, and the checks on each operand of a malformed area.
 
