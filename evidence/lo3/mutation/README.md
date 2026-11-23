@@ -61,3 +61,5 @@ Two of the thirteen are equivalent and two more cannot be distinguished by any p
 ## Limits
 
 The "after" scores are biased upwards as a measure of the suite, because six methods were written after reading survivors. The "before" scores are the fairer description of the suite as it stood. Mutants are small syntactic changes; the score estimates how well the Java tests detect that kind of fault, not every fault that matters.
+
+Moved on 23 Nov 2026 from `evidence/coursework/lo34-mutation-2026-11-22/`; content unchanged.

@@ -27,3 +27,5 @@ Only code executed inside the Maven test JVM is counted; the HTTP suites are not
 | `ValidationService` | 56/57 (98.2%) | 103/126 (81.7%) |
 | `AreaService` | 53/53 (100.0%) | 26/30 (86.7%) |
 | `AreaController` | 34/35 (97.1%) | 12/14 (85.7%) |
+
+Moved on 23 Nov 2026 from `evidence/coursework/lo34-coverage-2026-11-22-final/`; content unchanged.

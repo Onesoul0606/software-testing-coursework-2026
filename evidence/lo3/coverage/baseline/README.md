@@ -23,3 +23,5 @@ Only code executed inside the Maven test JVM is counted. The Python HTTP suites 
 | area-editor-service (all classes) | 261/277 (94.2%) | 118/174 (67.8%) |
 
 **Commit identifiers.** The commit messages of this branch were rewritten later on 22 November 2026 without changing any file, so the commits named here have new identifiers with identical content: 286817d is now fc6eb6d. No data file in this folder was changed.
+
+Moved on 23 Nov 2026 from `evidence/coursework/lo34-coverage-2026-11-22-baseline/`; content unchanged.

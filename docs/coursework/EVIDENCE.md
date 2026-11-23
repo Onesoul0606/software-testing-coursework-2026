@@ -1,6 +1,6 @@
 # Evidence index
 
-This index maps each portfolio sub-criterion to the files in this repository that support it. Paths are relative to the repository root. Eight folders hold records produced on 22 November 2026, and each of those has a README giving the command, environment, commit and date; the others hold the October and 1 November records. All folders were moved to this layout on 23 November 2026, and the content of the records has not changed since commit 0dd2288.
+This index maps each portfolio sub-criterion to the files in this repository that support it. Paths are relative to the repository root. [evidence/README.md](../../evidence/README.md) describes the layout: one folder per learning outcome, one sub-folder per kind of record, each with a README saying what it shows, how and when it was produced and at which commit. Eight folders hold records produced on 22 November 2026; the others hold the October and 1 November records. All folders were moved to this layout on 23 November 2026, and the content of the records has not changed since commit 0dd2288.
 
 Three sub-criteria rest on documents only and have no separate result files: 1.4, 2.2 and 4.4 are analysis written in the LO notes. The original test plan file is not in this repository; [LO2](LO2.md#repository-history) explains why.
 
@@ -44,10 +44,10 @@ Three sub-criteria rest on documents only and have no separate result files: 1.4
 
 | Sub-criterion | Supporting files |
 | --- | --- |
-| 5.1 Review | [lo5/review-checklist/checklist-before-inspection.json](../../evidence/lo5/review-checklist/checklist-before-inspection.json); [REVIEW_FINDINGS.md](REVIEW_FINDINGS.md); [lo5/review-f5-fix/](../../evidence/lo5/review-f5-fix/); [ReviewFindingTests.java](../../drone-service/src/test/java/ilp/ilp_submission_2/service/ReviewFindingTests.java) |
-| 5.2 CI pipeline | [ci.yml](../../.github/workflows/ci.yml); [lo5/ci-before/ci-before.yml](../../evidence/lo5/ci-before/ci-before.yml) (the inherited pipeline) |
-| 5.3 Automation | [run_suite.py](../../tests/ci/run_suite.py); [lo5/failure-propagation/failure-propagation.json](../../evidence/lo5/failure-propagation/failure-propagation.json); [lo5/failure-propagation/check_failures.py](../../evidence/lo5/failure-propagation/check_failures.py); [lo5/failure-propagation/probes/collector-error/stderr.log.txt](../../evidence/lo5/failure-propagation/probes/collector-error/stderr.log.txt) |
-| 5.4 Pipeline demonstration | [lo5/hosted-run-41258347505/](../../evidence/lo5/hosted-run-41258347505/) (records copied from the first hosted run); [lo5/pipeline-replays/positive/](../../evidence/lo5/pipeline-replays/positive/); [lo5/pipeline-replays/oracle-assertion/](../../evidence/lo5/pipeline-replays/oracle-assertion/); [lo5/pipeline-replays/container-cleanup/](../../evidence/lo5/pipeline-replays/container-cleanup/) |
+| 5.1 Review | [lo5/review-checklist/](../../evidence/lo5/review-checklist/) ([checklist-before-inspection.json](../../evidence/lo5/review-checklist/checklist-before-inspection.json)); [REVIEW_FINDINGS.md](REVIEW_FINDINGS.md); [lo5/review-f5-fix/](../../evidence/lo5/review-f5-fix/); [ReviewFindingTests.java](../../drone-service/src/test/java/ilp/ilp_submission_2/service/ReviewFindingTests.java) |
+| 5.2 CI pipeline | [ci.yml](../../.github/workflows/ci.yml); [lo5/ci-before/](../../evidence/lo5/ci-before/) ([ci-before.yml](../../evidence/lo5/ci-before/ci-before.yml), the inherited pipeline) |
+| 5.3 Automation | [run_suite.py](../../tests/ci/run_suite.py); [lo5/failure-propagation/](../../evidence/lo5/failure-propagation/) ([failure-propagation.json](../../evidence/lo5/failure-propagation/failure-propagation.json), [check_failures.py](../../evidence/lo5/failure-propagation/check_failures.py), [probes/collector-error/stderr.log.txt](../../evidence/lo5/failure-propagation/probes/collector-error/stderr.log.txt)) |
+| 5.4 Pipeline demonstration | [lo5/hosted-run-41258347505/](../../evidence/lo5/hosted-run-41258347505/) (records copied from the first hosted run); [lo5/pipeline-replays/](../../evidence/lo5/pipeline-replays/) ([positive/](../../evidence/lo5/pipeline-replays/positive/), [oracle-assertion/](../../evidence/lo5/pipeline-replays/oracle-assertion/), [container-cleanup/](../../evidence/lo5/pipeline-replays/container-cleanup/)) |
 
 ## Cross-cutting documents
 

@@ -29,3 +29,5 @@ The percentile is the nearest-rank value. The interval is a percentile bootstrap
 Time is measured by one client on the same machine, from sending the request to reading the whole body. The planner's calls to the local ILP fixture and, through the recording proxy, to the editor are included; network latency to a real ILP service, concurrent users and service start-up are not. Requests within a run are not independent of each other, so the bootstrap interval describes this sample and machine rather than a population of deployments. The two workloads are small, and the result is about twenty times below the limit, so this measurement cannot tell a comfortable margin from a limit that is simply too loose for these inputs.
 
 **Commit identifiers.** The commit messages of this branch were rewritten later on 22 November 2026 without changing any file, so the commits named here have new identifiers with identical content: bbf641d is now c846ec7, 4e06602 is now 523868b. No data file was changed; `summary.json` keeps the earlier identifier in `git_head`.
+
+Moved on 23 Nov 2026 from `evidence/coursework/lo4-performance-2026-11-22/`; content unchanged.

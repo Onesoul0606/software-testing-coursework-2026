@@ -64,7 +64,7 @@ The planner/editor ports are 8080/8081. ILP_ENDPOINT selects the original source
 
 ## Recorded results
 
-The LO notes link to selected [coursework records](evidence/). LO2 records instrumentation and HTTP observations; LO3 records input, state and Java results; LO5 records inspection and automation checks. The October records are historical. Old paths identify where they ran.
+The LO notes link to selected [coursework records](evidence/); [evidence/README.md](evidence/README.md) describes the layout. LO2 records instrumentation and HTTP observations; LO3 records input, state and Java results; LO5 records inspection and automation checks. The October records are historical. Old paths identify where they ran.
 
 The [1 November hosted run](https://github.com/Onesoul0606/software-testing-coursework-2026/actions/runs/41258347505) tested clean commit [9abc9a4](https://github.com/Onesoul0606/software-testing-coursework-2026/commit/9abc9a410139b04e6ca3cb27753f06729c50cf32). Selected original checkout, build, gate and cleanup records are retained under [hosted-run-41258347505](evidence/lo5/hosted-run-41258347505/). [LO5](docs/coursework/LO5.md#hosted-execution) explains their scope.
 

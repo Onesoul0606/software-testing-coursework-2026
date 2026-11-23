@@ -25,3 +25,5 @@ As in the baseline, only code executed inside the Maven test JVM is counted; the
 The new tests moved the figures very little. The CRUD and failure-class tests exercise editor branches that the October tests had already executed, so the editor figures are unchanged.
 
 **Commit identifiers.** The commit messages of this branch were rewritten later on 22 November 2026 without changing any file, so the commits named here have new identifiers with identical content: 7f94c1c is now 8406866. No data file in this folder was changed.
+
+Moved on 23 Nov 2026 from `evidence/coursework/lo34-coverage-2026-11-22-after-additions/`; content unchanged.

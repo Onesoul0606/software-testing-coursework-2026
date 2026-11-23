@@ -27,3 +27,5 @@
 | `test_cw_editor_read_timeout_refuses_before_fixture_body_is_released.json` | Fault cell: editor, held-body timeout |
 
 A refused connection cannot be recorded by the server that refuses it. For those two cells the record shows that the listener was closed before the call, that a direct connection attempt to the same address failed, that the earlier endpoints had answered, and that the public response was the generic 503.
+
+Moved on 23 Nov 2026 from `evidence/coursework/lo3-scenarios-2026-11-22/`; content unchanged.

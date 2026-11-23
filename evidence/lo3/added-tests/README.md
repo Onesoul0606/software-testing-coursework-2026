@@ -16,3 +16,5 @@
 - **Command** for `java-test-results.txt`: `mvnw.cmd -f <service>/pom.xml --batch-mode clean verify -DfailIfNoTests=true` for each service; the file keeps only the `Tests run` and `BUILD` lines.
 
 **Commit identifiers.** The commit messages of this branch were rewritten later on 22 November 2026 without changing any file, so the commits named here have new identifiers with identical content: 7f94c1c is now 8406866. No data file was changed; `java-test-results.txt` keeps the earlier identifier in its header lines.
+
+Moved on 23 Nov 2026 from `evidence/coursework/lo3-additions-2026-11-22/`; content unchanged.
