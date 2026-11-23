@@ -4,44 +4,33 @@ The tests give useful evidence for small, explicit domains. They leave gaps wher
 
 ## Gaps and target comparison
 
-For CRUD, I would target all 18 transitions and seven rejected mutations, compared with the recorded 14 and five. The four missing actions can expose different retention or publication faults even though every state was visited. This is relatively small work with the existing independent model. It was done on 22 November: a second trace covers M10, M12, M13 and M15, so the two traces together cover 18/18 transitions and 7/7 rejected mutations (see [LO3](LO3.md#additions-on-22-november-2026)). The October trace alone remains 14/18 and 5/7.
+For CRUD, I would target all 18 transitions and seven rejected mutations, compared with the recorded 14 and five. The four missing actions can expose different retention or publication faults even though every state was visited. This is relatively small work with the existing independent model. It was done on 22 November: a second trace covers M10, M12, M13 and M15, so the two traces together cover 18/18 transitions and 7/7 rejected mutations. The October trace alone remains 14/18 and 5/7.
 
-For the provider, the target is all 14 selected conditional directions with a trustworthy runtime report. Only static disassembly exists. The tool, source and class must match; source-directed inputs are not a runtime numerator. That was the position on 1 November. The 22 November JaCoCo measurement executed 14 of the provider's 14 branches; see [Structural coverage target](#structural-coverage-target).
+For the provider, the target is all 14 selected conditional directions with a trustworthy runtime report. Only static disassembly exists. The tool, source and class must match; source-directed inputs are not a runtime numerator. That was the position on 1 November. The 22 November JaCoCo measurement executed 14 of the provider's 14 branches.
 
-For routes, the selected target is all 12 scenarios with complete nonempty or justified refusal observations. The retrospective [LO3 calculation](LO3.md#routes-and-faults) qualifies 7/12; the other five have partial, lower-level or missing evidence. Safe outward followed by failed return and exact System contact remained important omissions on 1 November; both were tested on 22 November, together with the bounded, blocked-start and blocked-target scenarios, so the combined count is 12/12 (see [LO3](LO3.md#route-scenarios-and-fault-cells)). Two separate witnesses are also needed for the unchanged 50,000 A* and greedy limits. Empty paths and 495 membership returns do not identify those exits.
+For routes, the selected target is all 12 scenarios with complete nonempty or justified refusal observations. The retrospective LO3 calculation qualifies 7/12; the other five have partial, lower-level or missing evidence. Safe outward followed by failed return and exact System contact remained important omissions on 1 November; both were tested on 22 November, together with the bounded, blocked-start and blocked-target scenarios, so the combined count is 12/12. Two separate witnesses are also needed for the unchanged 50,000 A* and greedy limits. Empty paths and 495 membership returns do not identify those exits.
 
-For faults, the target is all 14 source/mechanism cells. Applying the [LO3 eligibility rule](LO3.md#routes-and-faults) gives 11/14 from 13 observations. Duplicate editor snapshot variants count once. Both refused-connection System witnesses and the editor held-body timeout were missing on 1 November and were added on 22 November, which makes the combined count 14/14. Empty-dispatch attempt absence also needs stronger evidence than server silence.
+For faults, the target is all 14 source/mechanism cells. Applying the LO3 eligibility rule gives 11/14 from 13 observations. Duplicate editor snapshot variants count once. Both refused-connection System witnesses and the editor held-body timeout were missing on 1 November and were added on 22 November, which makes the combined count 14/14. Empty-dispatch attempt absence also needs stronger evidence than server silence.
 
 The 8/8 classes, 12/12 boundary slots and 29/29 source frames should be retained in later regression. Their small domains explain the target; passing them does not close wider input or geometry requirements.
 
 ## Review findings carried into the gaps
 
-The [review findings log](REVIEW_FINDINGS.md) adds three gaps that the test results alone did not show. No test combines a returned path with a cost rejection, so the inconsistency between returned paths and totals (F6) is unobserved, and line 82 of the planner was never executed by the Java tests. No workload uses polygons with many vertices, so the quadratic text built for ring identity (F2) has no measurement. The second greedy scan (F3) is unreachable and will stay unexecuted whatever tests are added, which matters for the coverage target below. The longitude finding (F5) is no longer a gap: it was confirmed and fixed on 22 November.
+The review findings log (`REVIEW_FINDINGS.md`) adds three gaps that the test results alone did not show. No test combines a returned path with a cost rejection, so the inconsistency between returned paths and totals (F6) is unobserved, and line 82 of the planner was never executed by the Java tests. No workload uses polygons with many vertices, so the quadratic text built for ring identity (F2) has no measurement. The second greedy scan (F3) is unreachable and will stay unexecuted whatever tests are added, which matters for the coverage target below. The longitude finding (F5) is no longer a gap: it was confirmed and fixed on 22 November.
 
 ## Structural coverage target
 
-This target was set on 22 November 2026, after the [baseline measurement](../../evidence/lo3/coverage/baseline/README.md) made the same day. It did not exist during the October campaign or the 1 November runs, so those runs were not planned against it and cannot be said to have met or missed it at the time.
+This target was set on 22 November 2026, after the baseline measurement (`evidence/lo3/coverage/baseline/`) made the same day. It did not exist during the October campaign or the 1 November runs, so those runs were not planned against it and cannot be said to have met or missed it at the time.
 
 The target applies to the classes that implement R1-R5: `PathPlanningService`, `GeometryService`, `RestrictedAreaProvider`, `AreaNormalizer` and `EditorAreaAdapter` in the drone service, and `ValidationService`, `AreaService` and `AreaController` in the editor. For each class the Java tests should execute at least 80% of its branches, and every branch left unexecuted should be listed with a reason: an unreachable defensive check, a path exercised only by the HTTP suites, or a named gap. For `RestrictedAreaProvider` the target is 100%, because it is the fail-closed gate for R5 and has only 14 branches.
 
-I use branch coverage to find untested logic, not as a completion criterion. A goal below 100% with a justification for what is left is the approach the structural-testing lecture recommends for code that contains infeasible or defensive branches. The figure of 80% is a conventional round number and is not derived from a standard. I chose it because the editor's service and controller classes already exceeded it at the baseline, which shows it is attainable for code of this kind, and because it is far enough above the planner's 60.9% that the planner's unexecuted branches have to be examined one by one. There is no service-wide target: the drone-service denominator is dominated by the out-of-scope query and availability classes described in [LO3](LO3.md#structural-coverage).
+I use branch coverage to find untested logic, not as a completion criterion. A goal below 100% with a justification for what is left is the approach the structural-testing lecture recommends for code that contains infeasible or defensive branches. The figure of 80% is a conventional round number and is not derived from a standard. I chose it because the editor's service and controller classes already exceeded it at the baseline, which shows it is attainable for code of this kind, and because it is far enough above the planner's 60.9% that the planner's unexecuted branches have to be examined one by one. There is no service-wide target: the drone-service denominator is dominated by the out-of-scope query and availability classes.
 
-| Class | Baseline branch coverage | Target | Met at baseline |
-| --- | --- | --- | --- |
-| `RestrictedAreaProvider` | 14/14 (100.0%) | 100% | Yes |
-| `AreaService` | 26/30 (86.7%) | 80% | Yes |
-| `AreaController` | 12/14 (85.7%) | 80% | Yes |
-| `AreaNormalizer` | 78/102 (76.5%) | 80% | No |
-| `GeometryService` | 56/80 (70.0%) | 80% | No |
-| `EditorAreaAdapter` | 15/22 (68.2%) | 80% | No |
-| `PathPlanningService` | 145/238 (60.9%) | 80% | No |
-| `ValidationService` | 76/126 (60.3%) | 80% | No |
+Five of the eight classes missed the target at the baseline; only `RestrictedAreaProvider`, `AreaService` and `AreaController` met it. The table in the next section gives the baseline figure for every class. The per-branch reasons had not been written at the baseline. They are in Unexecuted branches below.
 
-Five of the eight classes missed the target at the baseline. In `PathPlanningService` the maximum-cost rejection and the multi-dispatch trip building need only different fixture data, while the failed-return and greedy-fallback branches need the triggers discussed below, which were uncertain at the baseline; a failed-return trigger was found later that day. In `ValidationService`, `GeometryService`, `AreaNormalizer` and `EditorAreaAdapter` the missed branches sit inside compound conditions on null, missing and out-of-range operands; one input per operand that independently decides the outcome would cover them. The per-branch list of reasons had not been written at the baseline.
+## Position after the 22 November additions
 
-### Position after the 22 November additions
-
-The [third snapshot](../../evidence/lo3/coverage/final/) was taken after all tests added that day. `ValidationService` now meets the target; the tests that moved it were written because mutation testing showed that polygon validity was weakly checked, not to raise the figure. Four classes remain below 80%.
+The third snapshot (`evidence/lo3/coverage/final/`) was taken after all tests added that day. `ValidationService` now meets the target; the tests that moved it were written because mutation testing showed that polygon validity was weakly checked, not to raise the figure. Four classes remain below 80%.
 
 | Class | Baseline | After all additions | Target | Met |
 | --- | --- | --- | --- | --- |
@@ -56,7 +45,7 @@ The [third snapshot](../../evidence/lo3/coverage/final/) was taken after all tes
 
 The planner's branch total grew from 238 to 252 because the F5 fix added a coordinate-range check.
 
-### Unexecuted branches in the classes below the target
+## Unexecuted branches
 
 The table lists every line that JaCoCo reports with a missed branch in the four classes below 80%, grouped by cause. Line numbers are those of commit 450d9f8, and the number in brackets is the count of missed branches in the group. Each reason is one of three: the branch is unreachable or defensive, no input is known that triggers it, or it is reachable and simply not yet tested by a Java test. I did not add tests only to raise these figures.
 
@@ -86,7 +75,7 @@ Of the 149 missed branches in these four classes, 14 are in code that I judge un
 
 ## How the testing could improve
 
-Start with missing model actions and stronger bounded/start/target System observations, using full independent state and meaningful positive controls. These can progress while harder triggers are investigated. Both were done on 22 November (18/18 transitions and the bounded, blocked-start and blocked-target scenarios); what comes first now is stated at the end of the [unexecuted-branch list](#unexecuted-branches-in-the-classes-below-the-target).
+Start with missing model actions and stronger bounded/start/target System observations, using full independent state and meaningful positive controls. These can progress while harder triggers are investigated. Both were done on 22 November (18/18 transitions and the bounded, blocked-start and blocked-target scenarios); what comes first now is stated at the end of the Unexecuted branches section above.
 
 For failed return and caps, first establish valid data that reaches the intended stage and a test-scoped way to observe the exit. I wrote on 1 November that static routes may allow retracing, so that a natural failed-return trigger was uncertain. On 22 November a trigger was found: a delivery point inside a cup whose only opening lies between two legal move directions. The caps are still unobserved. Do not lower caps or change the planner just to obtain a witness.
 
@@ -96,24 +85,24 @@ For transport, keep earlier endpoints healthy and observe the actual client atte
 
 ## What mutation testing adds
 
-The coverage figures say which code the Java tests execute. The [mutation scores](LO3.md#mutation-testing) say how often the tests notice when that code is changed: 59.0% of 468 seeded faults in the drone service's in-scope classes and 64.5% of 183 in the editor's, measured on 22 November before any test was written in response. After the six methods written in response the figures are 59.4% of 468 and 77.1% of 175. In the first run about one executed mutant in three survives in the drone service (test strength 66.2%), so a substantial part of the code that is executed is not checked closely enough to detect a wrong operator or a shifted boundary.
+The coverage figures say which code the Java tests execute. The mutation scores say how often the tests notice when that code is changed: 59.0% of 468 seeded faults in the drone service's in-scope classes and 64.5% of 183 in the editor's in the first run, and 59.4% of 468 and 77.1% of 175 after the six methods written in response. In the first run about one executed mutant in three survives in the drone service (test strength 66.2%), so a substantial part of the code that is executed is not checked closely enough to detect a wrong operator or a shifted boundary.
 
-Treated as an estimate of residual faults, the scores carry little weight here. The method assumes that seeded faults are detected at the same rate as real ones. With one real defect found in the drone service and none in the editor, the arithmetic gives less than one remaining fault in the first and nothing at all for the second, and neither number means much. The scores are more useful as a map: `RestrictedAreaProvider` is at 8/8, while the geometric predicates that R3 depends on have the most survivors. I set no mutation target on 22 November. A figure chosen after seeing the result would only restate the result.
+As an estimate of residual faults the scores carry little weight here, for the reasons given in LO3.md (Mutation testing). With one real defect found in the drone service and none in the editor, the arithmetic gives less than one remaining fault in the first and nothing at all for the second. The scores are more useful as a map: `RestrictedAreaProvider` is at 8/8, while the geometric predicates that R3 depends on have the most survivors. I set no mutation target on 22 November, because a figure chosen after seeing the result would only restate the result.
 
 ## Performance and human evidence
 
-Until 22 November, performance had no justified L95 and no measurement, and the rest of this paragraph was written as a proposal. Define an acceptable-wait basis, fixed workload/environment, warm-up and outcome rules before evaluation. Use a separate pilot, monotonic submission-to-body timing and a checked p95 calculation. Keep failed/censored outcomes visible; fast failures cannot count as successful latency.
+Until 22 November, performance had no justified L95 and no measurement. I had only written down how a measurement should be set up: an acceptable-wait basis, a fixed workload and environment, warm-up and outcome rules decided before evaluation, a separate pilot, monotonic submission-to-body timing and a checked p95 calculation, with failed or censored outcomes kept visible because fast failures cannot count as successful latency.
 
-On 22 November 2026 I set the R6 limit and then measured against it. The limit of 1000 ms for the 95th percentile, the two workloads and the validity rule are stated in [LO1](LO1.md#requirements) and were committed before any timing was collected. The [measurement record](../../evidence/lo4/response-time/README.md) holds the script's raw data and summary.
+On 22 November 2026 I set the R6 limit and then measured against it. The limit of 1000 ms for the 95th percentile, the two workloads and the validity rule are stated in LO1.md and were committed (c846ec7) before any timing was collected (the measurement record is commit 7627d64). The measurement record (`evidence/lo4/response-time/`) holds the script's raw data and summary.
 
 | Workload | Measured requests | Invalid responses | Median | p95 | 95% bootstrap interval for p95 | Limit | Met |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | W1 direct route | 600 | 0 | 30.9 ms | 46.9 ms | 46.4 to 48.4 ms | 1000 ms | Yes |
 | W2 detour round a thin zone | 600 | 0 | 30.6 ms | 46.4 ms | 43.5 to 47.0 ms | 1000 ms | Yes |
 
-Each workload was measured in three runs with freshly started services, with 20 warm-up requests discarded and 200 measured per run. The percentile uses the nearest-rank method, and the interval is a percentile bootstrap with 10,000 resamples. The upper end of each interval is far below the limit, so sampling variation does not affect the conclusion for these workloads on this machine.
+Each workload was measured in three runs with freshly started services, with 20 warm-up requests discarded and 200 measured per run. The percentile uses the nearest-rank method, and the interval is a percentile bootstrap with 10,000 resamples and a fixed seed, so the script reproduces it from the retained CSV. Per-run p95 values lie between 45.9 and 48.4 ms, and the slowest measured requests took 60.7 ms (W1) and 61.8 ms (W2). The upper end of each interval is far below the limit, so sampling variation does not affect the conclusion for these workloads on this machine.
 
-The result is narrow. One client sent requests one after another on the same machine as the services, the ILP service was a local fixture, and both routes are a few moves long. It does not cover concurrent requests, network latency to the real ILP service, long routes or many restricted areas, and requests within a run are not independent samples. The two workloads do not discriminate against the limit. The observed p95 is about one twentieth of 1000 ms, so the result would look the same whether the planner has ample margin or the limit is simply too loose for inputs this small. A workload at realistic delivery scale is missing: longer routes, several dispatches in one request and many restricted areas. I have no data from which to derive one, and until it exists R6 is shown only for W1 and W2. The inefficiencies recorded as review findings F1 and F2 had no visible effect at this scale.
+The result is narrow. One client sent requests one after another on the same machine as the services, the ILP service was a local fixture, and both routes are a few moves long. The measured time includes the planner's calls to the fixture and, through the recording proxy, to the editor; it excludes service start-up. It does not cover concurrent requests, network latency to the real ILP service, long routes or many restricted areas, and requests within a run are not independent samples. The two workloads do not discriminate against the limit. The observed p95 is about one twentieth of 1000 ms, so the result would look the same whether the planner has ample margin or the limit is simply too loose for inputs this small. A workload at realistic delivery scale is missing: longer routes, several dispatches in one request and many restricted areas. I have no data from which to derive one, and until it exists R6 is shown only for W1 and W2. The inefficiencies recorded as review findings F1 and F2 had no visible effect at this scale.
 
 Error interpretation needs suitable roles and nonleading tasks. Ask what happened and what action follows, with agreed judging rules and voluntary participation. Status/string tests and an expert walkthrough cannot establish user satisfaction.
 

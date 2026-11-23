@@ -1,10 +1,10 @@
 # Traceability matrix
 
-This matrix follows each requirement in [LO1](LO1.md#requirements) through its test levels, approach, test methods, latest result, target and CI stage. It was compiled on 22 November 2026. Results dated October or 1 November are the historical figures reported in [LO3](LO3.md); results dated 22 November are local and are not yet covered by a hosted run.
+This matrix follows each requirement in LO1.md through its test levels, approach, test methods, latest result, target and CI stage. It was compiled on 22 November 2026. Results dated October or 1 November are the historical figures reported in LO3.md; results dated 22 November are local and are not yet covered by a hosted run.
 
-Mutation testing is not tied to one requirement: it measures the Java tests of the classes behind R1-R5 and is reported in [LO3](LO3.md#mutation-testing).
+Mutation testing is not tied to one requirement: it measures the Java tests of the classes behind R1-R5 and is reported in LO3.md (Mutation testing).
 
-CI stages are the step names in [ci.yml](../../.github/workflows/ci.yml). The workflow runs `mvn verify`, so Java methods added on 22 November run in the V2 and V3 stages without a workflow change. The response-time script and the mutation profile are not CI stages.
+CI stages are the step names in `.github/workflows/ci.yml`. The workflow runs `mvn verify`, so Java methods added on 22 November run in the V2 and V3 stages without a workflow change. The response-time script and the mutation profile are not CI stages.
 
 | Req. | Level | Approach | Test methods | Latest result | Target | CI stage |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,21 +18,19 @@ CI stages are the step names in [ci.yml](../../.github/workflows/ci.yml). The wo
 | R4 Preserved source meaning | System | Colliding identifiers and bounded limits over HTTP | `test_cw_original_thin_zone_is_retained_with_colliding_editor_id`; `test_c_original_ilp_zone_is_preserved_with_editor_areas_present`, `test_d_bounded_restriction_does_not_become_a_no_fly_zone` | Pass | Part of the 12 route scenarios | Coursework actual-process HTTP tests; Inherited real-service integration |
 | R5 Honest refusal | Integration | Targeted wire faults with healthy prerequisites | `CourseworkInstrumentationTests` (`targetedWireFailuresDistinguishHttpResponseFromSuccessfulParsing`, `realRefusedConnectionRecordsAttemptAndExceptionWithoutHttpResponse`, `mvcEmptyDispatchProvesNoPlannerInvocationAtControllerBoundary`); `PathPlanningRegressionTests.sourceOutagePreventsPlanning` | Pass | No separate target | V2 build and tests |
 | R5 Honest refusal | System | Fault cells: two origins by seven mechanisms | `test_cw_targeted_ilp_faults_reach_restrictions_after_healthy_prerequisites`, `test_cw_editor_fault_boundary_is_explicitly_substituted`, `test_cw_actual_read_timeout_refuses_before_fixture_body_is_released`, `test_cw_empty_dispatch_separates_received_requests_from_unavailable_sources`; `test_f_external_ilp_outage_returns503_while_geometry_and_editor_work`, `test_z_editor_outage_returns503_and_preserves_other_v2_queries`; added 22 November: `test_cw_refused_ilp_restriction_connection_after_healthy_prerequisites`, `test_cw_refused_editor_connection_after_healthy_ilp_sources`, `test_cw_editor_read_timeout_refuses_before_fixture_body_is_released` | 11/14 fault cells (retrospective count, 1 November); 14/14 (22 November) | 14/14 cells (target proposed after the first results) | Coursework actual-process HTTP tests; Inherited real-service integration |
-| R6 Response time | System | Repeated timed requests for two workloads; p95 with a bootstrap interval | [`measure_response_time.py`](../../tests/performance/measure_response_time.py) | W1 p95 46.9 ms, W2 p95 46.4 ms, n = 600 each, no invalid response (22 November) | p95 at most 1000 ms per workload (set 22 November, before measuring) | None; run by hand |
+| R6 Response time | System | Repeated timed requests for two workloads; p95 with a bootstrap interval | `tests/performance/measure_response_time.py` | W1 p95 46.9 ms, W2 p95 46.4 ms, n = 600 each, no invalid response (22 November) | p95 at most 1000 ms per workload (set 22 November, before measuring) | None; run by hand |
 | R7 Useful errors | Integration | Catalogue of twelve failure classes with a three-part check | `ErrorCatalogueTests` (V3: E1-E9, plus a calibration method; V2: E10-E12), added 22 November; `ErrorResponseBaselineTests` (2) | 12/12 failure classes (22 November) | 12/12 (set 22 November) | V3 build and tests; V2 build and tests |
 | R7 Useful errors | System | Public 503 body without private markers | `refusal` checks inside the coursework HTTP fault tests listed under R5 | Pass | No separate target; human understanding is not measured | Coursework actual-process HTTP tests |
 
 ## Tests that support the suite but trace to no requirement
 
-| Tests | Why they exist | Classification |
-| --- | --- | --- |
-| `IlpSubmission2ApplicationTests`, `IlpSubmission3ApplicationTests` (context load) | Inherited from the original projects; they show that each application starts | Supporting; not counted in any yield |
-| `frontend/tests/areasApi.test.js` (3 methods) | The browser API client keeps the V3 paths and envelope and exposes backend and network errors | Supporting R2 and R7 at the client boundary; mocked fetch, no browser |
-| `test_a_original_v2_endpoints_and_frontend_proxy`; `verify_container_deployment.py` | Inherited query, availability and GeoJSON endpoints and the nginx proxy still respond | Out of scope for R1-R7; kept as a regression check on the inherited service |
-| `AreaApiTests.originalLocalCorsOriginsRemainAllowed` | Local development origins still work | Supporting; no requirement |
-| `test_cw_distinct_drones_have_exclusive_temperature_eligibility`, `test_cw_multiple_deliveries_in_one_entry`, `test_cw_separate_entries_with_same_drone_id` | They create responses with several entries or deliveries so that R3 is checked on every returned fragment, not only the first | Listed under R3; drone eligibility and scheduling themselves have no requirement and are not claimed as tested |
-| `leakPatternRecognisesRawExceptionDetail`; the nine calibration methods | They test the checkers (the R7 pattern and the route reference), not the application | Supporting; excluded from product yield |
-| The fourteen automation controls described in [LO5](LO5.md#ci-construction-and-automation) | They test the CI gate | Automation; not in the test catalogue |
+- `IlpSubmission2ApplicationTests`, `IlpSubmission3ApplicationTests` (context load). Inherited from the original projects; they show that each application starts. Supporting; not counted in any yield.
+- `frontend/tests/areasApi.test.js` (3 methods). The browser API client keeps the V3 paths and envelope and exposes backend and network errors. Supporting R2 and R7 at the client boundary; mocked fetch, no browser.
+- `test_a_original_v2_endpoints_and_frontend_proxy`; `verify_container_deployment.py`. Inherited query, availability and GeoJSON endpoints and the nginx proxy still respond. Out of scope for R1-R7; kept as a regression check on the inherited service.
+- `AreaApiTests.originalLocalCorsOriginsRemainAllowed`. Local development origins still work. Supporting; no requirement.
+- `test_cw_distinct_drones_have_exclusive_temperature_eligibility`, `test_cw_multiple_deliveries_in_one_entry`, `test_cw_separate_entries_with_same_drone_id`. They create responses with several entries or deliveries so that R3 is checked on every returned fragment, not only the first. Listed under R3; drone eligibility and scheduling themselves have no requirement and are not claimed as tested.
+- `leakPatternRecognisesRawExceptionDetail`; the nine calibration methods. They test the checkers (the R7 pattern and the route reference), not the application. Supporting; excluded from product yield.
+- The fourteen automation controls described in LO5.md. They test the CI gate. Automation; not in the test catalogue.
 
 ## Requirements whose chain is incomplete
 
