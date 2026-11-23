@@ -5,7 +5,7 @@ coursework HTTP suite (local ILP fixture, recording proxy in front of the editor
 requests one after another to the planner's own port and times each one from sending the
 request to receiving the complete body.
 
-Workloads (defined in docs/coursework/LO1.md, R6):
+Workloads (defined in docs/Software_Testing_LO1.pdf, R6):
     W1  one dispatch, no restriction near the route
     W2  the same dispatch with a thin no-fly zone across the direct route
 
