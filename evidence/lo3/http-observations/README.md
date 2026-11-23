@@ -1,10 +1,5 @@
-# HTTP observations of the October coursework suite
+# HTTP observations (October)
 
-- **Shows:** for each of the eleven October methods of the coursework HTTP suite, the observations (requests sent and public responses received), the final journals of the ILP fixture and of the editor, the controlled payloads and the accepted-editor model. Each file is named after its test method.
-- **Cited by:** sub-criteria 2.3, 2.4 and 3.3 (index: [EVIDENCE.md](../../../docs/coursework/EVIDENCE.md); discussion: [LO3](../../../docs/coursework/LO3.md#routes-and-faults)).
-- **Produced by:** [test_coursework_routes.py](../../../tests/integration/test_coursework_routes.py), which writes one record per method into its output folder (`ST_EVIDENCE_DIR`) while both services run as separate processes.
-- **Date:** 27 October 2026 as far as the files show: the only timestamp is an area `createdAt` of 2026-10-27T15:18:41 inside the recorded editor responses. No run-level timestamp was recorded. The value 2026-10-12 in the files is the dispatch date used as test input, not a run date.
-- **Commit:** not recorded; no runtime or source identity was kept with these records ([LO2](../../../docs/coursework/LO2.md#actual-instrumentation)). They entered this repository with the first commit, 9abc9a4.
-- **Later records:** the eight methods added on 22 November 2026 are in [route-scenarios-and-fault-cells](../route-scenarios-and-fault-cells/).
+One JSON record for each of the eleven coursework HTTP tests that existed in October, named after its test method in `tests/integration/test_coursework_routes.py`. A record holds the requests sent and the public responses, the final journals of the ILP fixture and of the editor, the controlled payloads and the accepted-editor model. The test writes it into its output folder (`ST_EVIDENCE_DIR`) while both services run as separate processes.
 
-Moved on 23 Nov 2026 from `evidence/coursework/lo23/http-actual-http-final/`; content unchanged.
+No run timestamp and no runtime or source identity was recorded with these files. The only date in them is an area `createdAt` of 2026-10-27T15:18:41 inside the recorded editor responses. The value 2026-10-12 is the dispatch date used as test input. The files came in with the first commit, 9abc9a4. The records of the eight tests added on 22 November 2026 are in `../route-scenarios-and-fault-cells/`.
