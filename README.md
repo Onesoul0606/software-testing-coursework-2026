@@ -6,14 +6,14 @@ Repository: Onesoul0606/software-testing-coursework-2026 on GitHub. GitHub Actio
 
 ## Where things are
 
-- `docs/coursework/LO1.md` to `LO5.md`: one note per learning outcome. LO1 has the traceability table and LO5 the review findings.
+- `docs/Software_Testing_LO1.pdf` to `Software_Testing_LO5.pdf`: one document per learning outcome. LO1 has the traceability table and LO5 the review findings. `docs/Software_Testing_LO3_Test_Results.pdf` lists every test method with its result.
 - `evidence/`: recorded results. `evidence/README.md` lists the folders.
 - `drone-service/`, `area-editor-service/`, `frontend/`: the application with its Java and Node tests.
 - `tests/`: the Python HTTP suites, the route reference, the CI gate runner and the response-time script.
 
 The portfolio and the self-evaluation are separate submission documents.
 
-The suite has 101 test methods: 63 Java, three Node, nine calibration, seven baseline HTTP and nineteen coursework HTTP. LO3.md says where they came from. The hosted run of 1 November covers the 79 methods that existed then. The 22 methods added on 22 November 2026 have only been run locally.
+The suite has 101 test methods: 63 Java, three Node, nine calibration, seven baseline HTTP and nineteen coursework HTTP. The Software Testing LO3 document (3.1) says where they came from. The hosted run of 1 November covers the 79 methods that existed then. The 22 methods added on 22 November 2026 have only been run locally.
 
 ## Build and test
 
