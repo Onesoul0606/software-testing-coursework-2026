@@ -1,6 +1,6 @@
 # Structural coverage baseline, 22 November 2026
 
-This folder holds the first JaCoCo measurement of the Java tests. It is the initial measurement that the branch-coverage target in [LO4](../../../docs/coursework/LO4.md#structural-coverage-target) was set against.
+This folder holds the first JaCoCo measurement of the Java tests. It is the initial measurement that the branch-coverage target in [LO4](../../../../docs/coursework/LO4.md#structural-coverage-target) was set against.
 
 - **Date:** 22 November 2026 (local run, Europe/London).
 - **Commit:** fc6eb6d (JaCoCo added to both `pom.xml` files; no test or production code changed since 0dd2288).

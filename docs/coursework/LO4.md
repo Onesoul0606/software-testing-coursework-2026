@@ -20,7 +20,7 @@ The [review findings log](REVIEW_FINDINGS.md) adds three gaps that the test resu
 
 ## Structural coverage target
 
-This target was set on 22 November 2026, after the [baseline measurement](../../evidence/coursework/lo34-coverage-2026-11-22-baseline/README.md) made the same day. It did not exist during the October campaign or the 1 November runs, so those runs were not planned against it and cannot be said to have met or missed it at the time.
+This target was set on 22 November 2026, after the [baseline measurement](../../evidence/lo3/coverage/baseline/README.md) made the same day. It did not exist during the October campaign or the 1 November runs, so those runs were not planned against it and cannot be said to have met or missed it at the time.
 
 The target applies to the classes that implement R1-R5: `PathPlanningService`, `GeometryService`, `RestrictedAreaProvider`, `AreaNormalizer` and `EditorAreaAdapter` in the drone service, and `ValidationService`, `AreaService` and `AreaController` in the editor. For each class the Java tests should execute at least 80% of its branches, and every branch left unexecuted should be listed with a reason: an unreachable defensive check, a path exercised only by the HTTP suites, or a named gap. For `RestrictedAreaProvider` the target is 100%, because it is the fail-closed gate for R5 and has only 14 branches.
 
@@ -41,7 +41,7 @@ Five of the eight classes missed the target at the baseline. In `PathPlanningSer
 
 ### Position after the 22 November additions
 
-The [third snapshot](../../evidence/coursework/lo34-coverage-2026-11-22-final/) was taken after all tests added that day. `ValidationService` now meets the target; the tests that moved it were written because mutation testing showed that polygon validity was weakly checked, not to raise the figure. Four classes remain below 80%.
+The [third snapshot](../../evidence/lo3/coverage/final/) was taken after all tests added that day. `ValidationService` now meets the target; the tests that moved it were written because mutation testing showed that polygon validity was weakly checked, not to raise the figure. Four classes remain below 80%.
 
 | Class | Baseline | After all additions | Target | Met |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Treated as an estimate of residual faults, the scores carry little weight here. 
 
 Until 22 November, performance had no justified L95 and no measurement, and the rest of this paragraph was written as a proposal. Define an acceptable-wait basis, fixed workload/environment, warm-up and outcome rules before evaluation. Use a separate pilot, monotonic submission-to-body timing and a checked p95 calculation. Keep failed/censored outcomes visible; fast failures cannot count as successful latency.
 
-On 22 November 2026 I set the R6 limit and then measured against it. The limit of 1000 ms for the 95th percentile, the two workloads and the validity rule are stated in [LO1](LO1.md#requirements) and were committed before any timing was collected. The [measurement record](../../evidence/coursework/lo4-performance-2026-11-22/README.md) holds the script's raw data and summary.
+On 22 November 2026 I set the R6 limit and then measured against it. The limit of 1000 ms for the 95th percentile, the two workloads and the validity rule are stated in [LO1](LO1.md#requirements) and were committed before any timing was collected. The [measurement record](../../evidence/lo4/response-time/README.md) holds the script's raw data and summary.
 
 | Workload | Measured requests | Invalid responses | Median | p95 | 95% bootstrap interval for p95 | Limit | Met |
 | --- | --- | --- | --- | --- | --- | --- | --- |

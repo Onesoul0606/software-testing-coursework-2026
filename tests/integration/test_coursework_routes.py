@@ -117,7 +117,7 @@ def request(base, path, method='GET', body=None, timeout=20):
 class CourseworkRouteTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.output = Path(os.environ.get('ST_EVIDENCE_DIR', str(ROOT/'.build'/'lo23'/
+        cls.output = Path(os.environ.get('ST_EVIDENCE_DIR', str(ROOT/'.build'/'http-observations'/
                           datetime.now(timezone.utc).strftime('http-%Y%m%dT%H%M%SZ')))).resolve()
         if not cls.output.is_relative_to(ROOT/'.build'):
             raise ValueError('Evidence must remain inside the ignored workspace .build')

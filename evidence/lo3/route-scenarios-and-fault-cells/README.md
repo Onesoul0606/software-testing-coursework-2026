@@ -9,7 +9,7 @@
       .\drone-service\mvnw.cmd -f drone-service/pom.xml --batch-mode "-Dtest=FailedReturnTests" "-Dst.technique.evidence.dir=<dir>" test
 
 - **Files:**
-  - Eight `test_cw_*.json` files: the observation records that the eight new System methods wrote (requests, public responses, route reports, fixture journals). The records of the eleven older methods from the same run are not kept; their October records are under [lo23](../lo23/http-actual-http-final/).
+  - Eight `test_cw_*.json` files: the observation records that the eight new System methods wrote (requests, public responses, route reports, fixture journals). The records of the eleven older methods from the same run are not kept; their October records are under [http-observations](../http-observations/).
   - Two `planner-*.json` files: the failed-return construction and its control at Integration level, with the wall geometry and the response.
   - `test-results.txt`: the result lines of the full suite run (19 methods) and of `FailedReturnTests`.
 

@@ -1,6 +1,6 @@
 # Structural coverage after all 22 November additions
 
-Third JaCoCo measurement of the Java tests, taken after the scenario tests and the tests written from surviving mutants. The earlier snapshots of the same day are the [baseline](../lo34-coverage-2026-11-22-baseline/) and the [first set of additions](../lo34-coverage-2026-11-22-after-additions/).
+Third JaCoCo measurement of the Java tests, taken after the scenario tests and the tests written from surviving mutants. The earlier snapshots of the same day are the [baseline](../baseline/) and the [first set of additions](../after-additions/).
 
 - **Date:** 22 November 2026 (local run).
 - **Commit:** 450d9f8.

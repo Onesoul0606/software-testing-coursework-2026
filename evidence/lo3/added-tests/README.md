@@ -12,7 +12,7 @@
       .\area-editor-service\mvnw.cmd -f area-editor-service/pom.xml --batch-mode "-Dtest=CourseworkTechniqueTests,ErrorCatalogueTests" "-Dst.technique.evidence.dir=<dir>" test
       .\drone-service\mvnw.cmd -f drone-service/pom.xml --batch-mode "-Dtest=ErrorCatalogueTests" "-Dst.technique.evidence.dir=<dir>" test
 
-  The tests write these files themselves when the property is set. The same editor run also rewrites the two October observation files; those copies were not kept, and the originals under [lo31](../lo31/) are unchanged.
+  The tests write these files themselves when the property is set. The same editor run also rewrites the two October observation files; those copies were not kept, and the originals under [technique-observations](../technique-observations/area-editor-service/) are unchanged.
 - **Command** for `java-test-results.txt`: `mvnw.cmd -f <service>/pom.xml --batch-mode clean verify -DfailIfNoTests=true` for each service; the file keeps only the `Tests run` and `BUILD` lines.
 
 **Commit identifiers.** The commit messages of this branch were rewritten later on 22 November 2026 without changing any file, so the commits named here have new identifiers with identical content: 7f94c1c is now 8406866. No data file was changed; `java-test-results.txt` keeps the earlier identifier in its header lines.

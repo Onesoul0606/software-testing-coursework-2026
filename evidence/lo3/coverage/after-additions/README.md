@@ -1,6 +1,6 @@
 # Structural coverage after the 22 November additions
 
-Second JaCoCo measurement of the Java tests, taken after the tests and the fix added on 22 November 2026. Compare it with the [baseline](../lo34-coverage-2026-11-22-baseline/README.md) of the same day.
+Second JaCoCo measurement of the Java tests, taken after the tests and the fix added on 22 November 2026. Compare it with the [baseline](../baseline/README.md) of the same day.
 
 - **Date:** 22 November 2026 (local run).
 - **Commit:** 8406866.
