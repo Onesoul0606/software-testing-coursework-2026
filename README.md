@@ -6,9 +6,7 @@ Repository: Onesoul0606/software-testing-coursework-2026 on GitHub. GitHub Actio
 
 ## Where things are
 
-- `docs/coursework/LO1.md` to `LO5.md`: one note per learning outcome.
-- `docs/coursework/TRACEABILITY.md`: each requirement with its tests, results, targets and CI stage.
-- `docs/coursework/REVIEW_FINDINGS.md`: the findings of the code review.
+- `docs/coursework/LO1.md` to `LO5.md`: one note per learning outcome. LO1 has the traceability table and LO5 the review findings.
 - `evidence/`: recorded results. `evidence/README.md` lists the folders.
 - `drone-service/`, `area-editor-service/`, `frontend/`: the application with its Java and Node tests.
 - `tests/`: the Python HTTP suites, the route reference, the CI gate runner and the response-time script.
