@@ -58,7 +58,7 @@ Coverage says which code the Java tests execute. The mutation scores in LO3.md s
 
 ## Performance and human evidence
 
-Until 22 November, performance had no justified limit and no measurement. On that day I set the R6 limit and then measured against it. The limit of 1000 ms for the 95th percentile, the two workloads and the validity rule are stated in LO1.md and were committed (c846ec7) before any timing was collected. The data is in `evidence/lo4/response-time/`.
+Until 22 November, performance had no justified limit and no measurement. On that day I set the R6 limit and then measured against it. The limit of 1000 ms for the 95th percentile, the two workloads and the validity rule are stated in LO1.md and were committed (c846ec7) before any timing was collected. After that commit, at 02:06 on 22 November, two short pilot runs (20 and 10 requests per workload) were made to check the script; they were not kept as evidence. The data is in `evidence/lo4/response-time/`.
 
 | Workload | Measured requests | Invalid responses | Median | p95 | 95% bootstrap interval for p95 | Limit | Met |
 | --- | --- | --- | --- | --- | --- | --- | --- |
