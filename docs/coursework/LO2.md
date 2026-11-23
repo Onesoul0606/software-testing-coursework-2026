@@ -21,7 +21,7 @@ The table compares the seven planned activities with what was done. It was compi
 | Planned activity | Level | Actual result | Status |
 | --- | --- | --- | --- |
 | P1 Validate the reference and fixture | Supporting | Nine calibration methods pass; they run as the first CI gate | Completed |
-| P2 Check supporting predicates | Unit | `ValidationTests` and `GeometryRegressionTests`; 8/8 coordinate classes and 12/12 boundary slots | Completed for coordinates. Polygon conditions are only partly exercised (60.3% of `ValidationService` branches) |
+| P2 Check supporting predicates | Unit | `ValidationTests` and `GeometryRegressionTests`; 8/8 coordinate classes and 12/12 boundary slots | Completed for coordinates. Polygon conditions were only partly exercised at the baseline (60.3% of `ValidationService` branches; 81.7% after the 22 November additions) |
 | P3 Test planner and geometry collaboration | Integration | `PathPlanningRegressionTests` and the enclosed-start observation | Partial on 1 November. A failed return was reached on 22 November (`FailedReturnTests`); neither 50,000-step limit has been reached |
 | P4 Test acquisition and merging | Integration | `RestrictedAreaProviderTests`, 29/29 source frames, six envelope inputs; 14/14 provider branches | Completed |
 | P5 Inspect complete HTTP routes and edit visibility | System | 7/12 route scenarios with complete evidence on 1 November; 12/12 after the five tests added on 22 November | Completed late |
@@ -40,7 +40,7 @@ This register was written on 22 November 2026. It collects the risks that the pl
 | The fixture does not represent the live ILP service, so tests pass on unrealistic data | The fixture uses the existing ILP schemas and records every request it serves | No test runs against the live service, so real data shapes and latency are unknown |
 | Instrumentation changes the behaviour it observes | Spies call the real methods, and the instrumented result is compared with an uninstrumented control | Overhead was not measured, and the separately launched System JVMs carry no spies |
 | A fault test fails for the wrong reason, for example because an earlier dependency failed | Each fault case keeps earlier endpoints healthy and checks the journal for the intended endpoint | A server journal shows what was received, not every client attempt |
-| Hard-to-trigger cases (failed return, search limits) consume the available time | Cheaper model and boundary checks were scheduled first; limits were not lowered to force a witness | Those cases remain unobserved |
+| Hard-to-trigger cases (failed return, search limits) consume the available time | Cheaper model and boundary checks were scheduled first; limits were not lowered to force a witness | A failed return was reached on 22 November; the two search limits remain unobserved |
 | The local toolchain differs from CI | Hosted runs on Ubuntu record tool versions and JAR hashes | The local Docker daemon failed on 30 October, so the container stage has only hosted evidence; hosted failure injection is unverified |
 | Tests and code share one author, so the same misunderstanding can appear in both | Expected values come from an independent state model and a separate geometric reference; inspection used a checklist fixed beforehand | One reviewer who knows the code; no independent tester |
 | Work was not committed while it was done, so its order cannot be verified | From 22 November, changes are committed in small steps | The order of the October work cannot be recovered; see [Repository history](#repository-history) |
