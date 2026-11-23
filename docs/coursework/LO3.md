@@ -18,7 +18,7 @@ The October techniques were boundary values, source combinations, source-directe
 | Route scenarios | 7/12 with complete System evidence | `http-observations/` |
 | Source faults | 11/14 distinct eligible cells | `http-observations/` |
 
-The boundary slots are the below, exact and above binary64 neighbours at both bounds of both axes. The CRUD model has three states per record (absent, no-fly, bounded) and 18 distinct transitions. The October trace covered 14 of them and all three states; M10, M12, M13 and M15 were missing. Full state visitation does not cover these action differences, which is why I count transitions. The provider's disassembly has seven conditional instructions, giving 14 static directions.
+The boundary slots are the below, exact and above binary64 neighbours at both bounds of both axes. The CRUD model has three states per record (absent, no-fly, bounded) and 18 distinct transitions. They are numbered M01-M18: from absent, create no-fly (M01), create bounded (M02), get (M03), valid update (M04), delete (M05) and invalid create (M06); then, for a no-fly and a bounded record respectively, get (M07, M08), same-type partial update (M09, M10), conversion to the other type (M11, M12), semantic rejection (M13, M14), geometry rejection (M15, M16) and delete (M17, M18). The October trace covered 14 of them and all three states; M10, M12, M13 and M15 were missing. Full state visitation does not cover these action differences, which is why I count transitions. The provider's disassembly has seven conditional instructions, giving 14 static directions.
 
 ## Routes and faults
 
@@ -57,13 +57,13 @@ The third step measured how well the Java tests detect small seeded faults. PIT 
 | Service | Mutants | Detected | Survived | Not executed by any test | Mutation score | Test strength |
 | --- | --- | --- | --- | --- | --- | --- |
 | drone-service, first run | 468 | 276 | 141 | 51 | 59.0% | 66.2% |
-| area-editor-service, first run | 183 | 118 | 33 | 32 | 64.5% | 78.1% |
+| area-editor-service, first run (clean re-run of 23 November) | 175 | 112 | 33 | 30 | 64.0% | 77.2% |
 | drone-service, after six added methods | 468 | 278 | 139 | 51 | 59.4% | 66.7% |
 | area-editor-service, after six added methods | 175 | 135 | 36 | 4 | 77.1% | 78.9% |
 
 `RestrictedAreaProvider` scored 8/8. `PathPlanningService` scored 117/217 (53.9%) in the first run, far below what its line coverage of 81% suggests. Executing a line and checking what it computes are different things, and mutation testing shows the difference where coverage cannot.
 
-I read thirteen survivors against the source. Two are equivalent, two differ only for an input that hits a tolerance or a coordinate limit exactly, and nine are real gaps. Three of the gaps were weak tests for a stated requirement, and I closed them with six methods in `PolygonValidityTests` and `EnclosingZoneTests`. One was that every valid polygon in the earlier tests was a triangle, so the comparison of non-adjacent edges was never needed. The second run is higher partly because those six methods were aimed at survivors, so I use the first-run scores when interpreting the result. The editor's mutant count also differs between the runs (183 and 175) for unchanged code, which I could not explain.
+I read thirteen survivors against the source. Two are equivalent, two differ only for an input that hits a tolerance or a coordinate limit exactly, and nine are real gaps. Three of the gaps were weak tests for a stated requirement, and I closed them with six methods in `PolygonValidityTests` and `EnclosingZoneTests`. One was that every valid polygon in the earlier tests was a triangle, so the comparison of non-adjacent edges was never needed. The second run is higher partly because those six methods were aimed at survivors, so I use the first-run scores when interpreting the result. The editor's first-run row is from a re-run on 23 November 2026. The run recorded on 22 November gave 183 mutants with 118 detected (64.5%), but those figures did not reproduce: the same commit (8683727) built from clean gives 175 mutants with 112 detected (64.0%). The 22 November command had no `clean`, and both later runs produce 175 mutants for the same source, so I use the clean figures. Both files are in `evidence/lo3/mutation/` and the 22 November file is unchanged.
 
 As an estimate of residual faults the scores are weak. One defect found at 59% detection would suggest about 0.7 remaining, but that rests on a single defect which inspection found. What the survivors show reliably is where the tests are thin: the point-on-segment and segment-intersection arithmetic in `GeometryService` and `AreaNormalizer` keeps 44 survivors and carries R3. I set no mutation target.
 

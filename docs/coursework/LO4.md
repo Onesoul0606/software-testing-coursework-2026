@@ -41,12 +41,12 @@ The third snapshot (`evidence/lo3/coverage/final/`) was taken after all tests ad
 
 The four classes below the target miss 149 branches. I looked at each line that JaCoCo reports with a missed branch and grouped them by reason:
 
-- 14 are in code that I judge unreachable or defensive, for example the re-check of a finished path and the second greedy scan (review finding F3). No test is planned for them.
-- 12 have no known triggering input: the 50,000-step limits and a greedy fallback that makes progress, which needs a very large obstacle field, and one case of reaching a known position again by a shorter path. They stay open until such a workload is built.
-- 22 are schedule lookups that mix defensive null checks with untested cases. None is planned, because availability has no requirement.
-- 101 are reachable but not yet tested by a Java test. Examples are the building of a multi-delivery trip (23 branches, which only the HTTP suite exercises), the cost and move-limit rejections behind F6 (10 branches), the point-on-segment and touching-segment cases in `GeometryService` and `AreaNormalizer`, and the checks on each operand of a malformed area.
+- 14 are in code that I judge unreachable or defensive, for example the re-check of a finished path and the second greedy scan (review finding F3). Action: none; no test is planned for them.
+- 12 have no known triggering input: the 50,000-step limits and a greedy fallback that makes progress, which needs a very large obstacle field, and one case of reaching a known position again by a shorter path. Action: they stay open until such a workload is built.
+- 22 are schedule lookups that mix defensive null checks with untested cases. Action: none is planned, because availability has no requirement.
+- 101 are reachable but not yet tested by a Java test. Examples are the building of a multi-delivery trip (23 branches, which only the HTTP suite exercises), the cost and move-limit rejections behind F6 (10 branches), the point-on-segment and touching-segment cases in `GeometryService` and `AreaNormalizer`, and the checks on each operand of a malformed area. Action: first add points just before and after each end of an edge and the two missing touching arrangements, which support R3, and one malformed area per operand in `AreaNormalizer` and `EditorAreaAdapter`, which supports R5; the multi-delivery and accounting tests wait for a requirement decision.
 
-The untested ones that bear on a requirement are the geometry and normalisation cases marked R3 and R5; they are the first to add. Leaving out the 14 unreachable or defensive branches and the 12 with no known input would raise the planner only to 157/226 (69.5%), so the target cannot be met there without the multi-dispatch and accounting tests. I did not add tests only to raise these figures.
+The untested ones that bear on a requirement are these geometry cases (R3) and malformed-area cases (R5); they are the first to add. Leaving out the 14 unreachable or defensive branches and the 12 with no known input would raise the planner only to 157/226 (69.5%), so the target cannot be met there without the multi-dispatch and accounting tests. I did not add tests only to raise these figures.
 
 ## How the testing could improve
 
@@ -54,7 +54,7 @@ The search limits need a workload large enough to exhaust them. The caps should 
 
 ## What mutation testing adds
 
-Coverage says which code the Java tests execute. The mutation scores in LO3.md say how often the tests notice when that code is changed: 59.0% of 468 seeded faults in the drone service's in-scope classes and 64.5% of 183 in the editor's in the first run. About one executed mutant in three survives in the drone service (test strength 66.2%). As an estimate of residual faults the scores carry little weight here, with one real defect found. They are more useful as a map: the geometric predicates that R3 depends on have the most survivors. I set no mutation target on 22 November, because a figure chosen after seeing the result would only restate the result.
+Coverage says which code the Java tests execute. The mutation scores in LO3.md say how often the tests notice when that code is changed: 59.0% of 468 seeded faults in the drone service's in-scope classes and 64.0% of 175 in the editor's in the first run (the editor figure is from the clean re-run described in LO3.md). About one executed mutant in three survives in the drone service (test strength 66.2%). As an estimate of residual faults the scores carry little weight here, with one real defect found. They are more useful as a map: the geometric predicates that R3 depends on have the most survivors. I set no mutation target on 22 November, because a figure chosen after seeing the result would only restate the result.
 
 ## Performance and human evidence
 
@@ -67,6 +67,8 @@ Until 22 November, performance had no justified limit and no measurement. On tha
 
 Each workload was measured in three runs with freshly started services, with 20 warm-up requests discarded and 200 measured per run. The percentile uses the nearest-rank method, and the interval is a percentile bootstrap with 10,000 resamples.
 
-The result is narrow. One client sent requests one after another on the same machine as the services, the ILP service was a local fixture, and both routes are a few moves long. The two workloads do not discriminate against the limit: the observed p95 is about one twentieth of 1000 ms. A workload at realistic delivery scale is missing, with longer routes, several dispatches in one request and many restricted areas.
+Requests within one run are not independent of each other, and the 600 requests of a workload come from three runs in one session. The bootstrap interval therefore covers only the variation within those runs, not the difference between sessions. On 23 November 2026 I ran the same script three more times, one after another, at commit 901f994 with the same defaults (`evidence/lo4/response-time-repeat/`). The pooled p95 of the three repeats was 60.5, 60.7 and 61.1 ms for W1 and 57.7, 61.3 and 60.3 ms for W2, each from 600 requests with no invalid response. Over the four measurements the p95 lies between 46.4 and 61.3 ms, so the interval of the first session does not contain the later values. All of them are far below the limit.
+
+The result is narrow. One client sent requests one after another on the same machine as the services, the ILP service was a local fixture, and both routes are a few moves long. The two workloads do not discriminate against the limit: every observed p95 is less than one fifteenth of 1000 ms. A workload at realistic delivery scale is missing, with longer routes, several dispatches in one request and many restricted areas.
 
 Error interpretation needs suitable roles and nonleading tasks with real users. Status and string tests cannot establish that people understand the messages.

@@ -6,16 +6,16 @@ I inspected route construction and restriction acquisition on 30 October 2026 us
 
 I checked contracts, loop/exit boundaries, complete route connections, failure propagation, copying and identity, coordinate assumptions, resource use and diagnosis. The inspection produced six findings:
 
-| Finding | Location | Severity | What happened |
-| --- | --- | --- | --- |
-| F1 Path reconstruction prepends to an `ArrayList`, so the work is quadratic | `PathPlanningService.java:527` | Cosmetic | Deferred; no timing effect was observed |
-| F2 Canonical ring identity keeps 2n full strings before choosing the minimum | `AreaNormalizer.java:49-57` | Cosmetic | Deferred; it needs a workload with large polygons to matter |
-| F3 The greedy fallback repeats the same sixteen-direction scan | `PathPlanningService.java:559-570` | Cosmetic | Deferred; the second scan is unreachable code |
-| F4 Normalisation errors lack stable source, entry and rule fields | `AreaNormalizer.java:12-40`, `EditorAreaAdapter.java:8-18` | Cosmetic | Deferred; it affects private diagnosis only |
-| F5 A search move within one step of longitude +/-180 or latitude +/-90 left the valid range and reached region validation, so a valid dispatch was refused | `PathPlanningService.java:442-445`, `:550`, `:562` | Severe, within a narrow input region | Fixed on 22 November 2026, test first: commit 6950c16 adds the failing `ReviewFindingTests`, commit 8406866 skips out-of-range candidates |
-| F6 A path is added to the response before the cost check, so a path rejected on cost stays in the response while the totals omit it | `PathPlanningService.java:65`, `:81-83`, `:299` | Moderate | Deferred; a known limitation of the original service that needs a requirement decision |
+| Finding | Location | Criterion | Severity | What happened |
+| --- | --- | --- | --- | --- |
+| F1 Path reconstruction prepends to an `ArrayList`, so the work is quadratic | `PathPlanningService.java:527` | RC-07 Complexity and resources | Cosmetic | Deferred; no timing effect was observed |
+| F2 Canonical ring identity keeps 2n full strings before choosing the minimum | `AreaNormalizer.java:49-57` | RC-07 Complexity and resources | Cosmetic | Deferred; it needs a workload with large polygons to matter |
+| F3 The greedy fallback repeats the same sixteen-direction scan | `PathPlanningService.java:559-570` | RC-02 Control flow and termination | Cosmetic | Deferred; the second scan is unreachable code |
+| F4 Normalisation errors lack stable source, entry and rule fields | `AreaNormalizer.java:12-40`, `EditorAreaAdapter.java:8-18` | RC-08 Testability and maintenance | Cosmetic | Deferred; it affects private diagnosis only |
+| F5 A search move within one step of longitude +/-180 or latitude +/-90 left the valid range and reached region validation, so a valid dispatch was refused | `PathPlanningService.java:442-445`, `:550`, `:562` | RC-06 Numerical and boundary behaviour | Severe, within a narrow input region | Fixed on 22 November 2026, test first: commit 6950c16 adds the failing `ReviewFindingTests`, commit 8406866 skips out-of-range candidates |
+| F6 A path is added to the response before the cost check, so a path rejected on cost stays in the response while the totals omit it | `PathPlanningService.java:65`, `:81-83`, `:299` | RC-01 Requirements and contract | Moderate | Deferred; a known limitation of the original service that needs a requirement decision |
 
-Line references are to commit 8406866. Severity uses four levels: critical, severe, moderate and cosmetic. The table was written on 22 November 2026; at the inspection F5 was an unexecuted risk, and the output before and after its fix is in `evidence/lo5/review-f5-fix/`. One of the six findings was confirmed as a defect and fixed. None concerns a route entering a no-fly zone. The inspection did not measure how often any of these occur, and a single reviewer who already knew the code is more likely to miss problems than an independent one.
+The criterion is the checklist entry under which the finding was recorded. Line references are to commit 8406866. Severity uses four levels: critical, severe, moderate and cosmetic. The table was written on 22 November 2026; at the inspection F5 was an unexecuted risk, and the output before and after its fix is in `evidence/lo5/review-f5-fix/`. One of the six findings was confirmed as a defect and fixed. None concerns a route entering a no-fly zone. The inspection did not measure how often any of these occur, and a single reviewer who already knew the code is more likely to miss problems than an independent one.
 
 I also checked alternative explanations. Final-connection and return-clearing guards exist; invalid source failures propagate; A* improvements create new nodes rather than rewriting queued scores. Missing tests do not prove these mechanisms are absent.
 
@@ -29,7 +29,7 @@ One sequential job avoids transferring JARs and sharing mutable fixtures between
 
 `tests/ci/run_suite.py` discovers exact identities and records actual unittest outcomes in an owned worker. Missing/import-invalid/zero/under-minimum discovery, skips, errors, cleanup failures and timeout cannot pass. The supervisor checks the record against the actual worker exit. Fresh output directories protect earlier results.
 
-The helper controls (`evidence/lo5/failure-propagation/failure-propagation.json`) cover fourteen failure/ownership situations, including skipped tests, collection failure, interruption, timeout and missing Java. These controlled automation checks are separate from the test catalogue and are not SUT defects.
+The helper controls (`evidence/lo5/failure-propagation/failure-propagation.json`) cover fourteen cases: thirteen failure or ownership situations, including skipped tests, collection failure, interruption, timeout and missing Java, and one passing control. These controlled automation checks are separate from the test catalogue and are not SUT defects.
 
 ## Verification results
 

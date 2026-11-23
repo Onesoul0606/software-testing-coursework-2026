@@ -35,8 +35,8 @@ Build both JARs and install the frontend dependencies before the HTTP tests and 
 
 Mutation testing is run by hand through a Maven profile that is not bound to `verify`, so normal builds and CI do not run it. It takes about three minutes for the drone service and under half a minute for the editor, and writes its report to `target/pit-reports`:
 
-    .\drone-service\mvnw.cmd -f drone-service/pom.xml --batch-mode -Pmutation test-compile org.pitest:pitest-maven:mutationCoverage
-    .\area-editor-service\mvnw.cmd -f area-editor-service/pom.xml --batch-mode -Pmutation test-compile org.pitest:pitest-maven:mutationCoverage
+    .\drone-service\mvnw.cmd -f drone-service/pom.xml --batch-mode -Pmutation clean test-compile org.pitest:pitest-maven:mutationCoverage
+    .\area-editor-service\mvnw.cmd -f area-editor-service/pom.xml --batch-mode -Pmutation clean test-compile org.pitest:pitest-maven:mutationCoverage
 
 The R6 response-time measurement is also run by hand and is not part of CI:
 
