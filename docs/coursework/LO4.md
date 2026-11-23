@@ -37,7 +37,7 @@ I use branch coverage to find untested logic, not as a completion criterion. A g
 | `PathPlanningService` | 145/238 (60.9%) | 80% | No |
 | `ValidationService` | 76/126 (60.3%) | 80% | No |
 
-Five of the eight classes missed the target at the baseline. In `PathPlanningService` the maximum-cost rejection and the multi-dispatch trip building need only different fixture data, while the failed-return and greedy-fallback branches need the triggers discussed below, which are uncertain. In `ValidationService`, `GeometryService`, `AreaNormalizer` and `EditorAreaAdapter` the missed branches sit inside compound conditions on null, missing and out-of-range operands; one input per operand that independently decides the outcome would cover them. The per-branch list of reasons had not been written at the baseline.
+Five of the eight classes missed the target at the baseline. In `PathPlanningService` the maximum-cost rejection and the multi-dispatch trip building need only different fixture data, while the failed-return and greedy-fallback branches need the triggers discussed below, which were uncertain at the baseline; a failed-return trigger was found later that day. In `ValidationService`, `GeometryService`, `AreaNormalizer` and `EditorAreaAdapter` the missed branches sit inside compound conditions on null, missing and out-of-range operands; one input per operand that independently decides the outcome would cover them. The per-branch list of reasons had not been written at the baseline.
 
 ### Position after the 22 November additions
 
@@ -86,7 +86,7 @@ Of the 149 missed branches in these four classes, 14 are in code that I judge un
 
 ## How the testing could improve
 
-Start with missing model actions and stronger bounded/start/target System observations, using full independent state and meaningful positive controls. These can progress while harder triggers are investigated.
+Start with missing model actions and stronger bounded/start/target System observations, using full independent state and meaningful positive controls. These can progress while harder triggers are investigated. Both were done on 22 November (18/18 transitions and the bounded, blocked-start and blocked-target scenarios); what comes first now is stated at the end of the [unexecuted-branch list](#unexecuted-branches-in-the-classes-below-the-target).
 
 For failed return and caps, first establish valid data that reaches the intended stage and a test-scoped way to observe the exit. I wrote on 1 November that static routes may allow retracing, so that a natural failed-return trigger was uncertain. On 22 November a trigger was found: a delivery point inside a cup whose only opening lies between two legal move directions. The caps are still unobserved. Do not lower caps or change the planner just to obtain a witness.
 
@@ -96,7 +96,7 @@ For transport, keep earlier endpoints healthy and observe the actual client atte
 
 ## What mutation testing adds
 
-The coverage figures say which code the Java tests execute. The [mutation scores](LO3.md#mutation-testing) say how often the tests notice when that code is changed: 59.0% of 468 seeded faults in the drone service's in-scope classes and 64.5% of 183 in the editor's, measured on 22 November before any test was written in response. About one executed mutant in three survives in the drone service (test strength 66.2%), so a substantial part of the code that is executed is not checked closely enough to detect a wrong operator or a shifted boundary.
+The coverage figures say which code the Java tests execute. The [mutation scores](LO3.md#mutation-testing) say how often the tests notice when that code is changed: 59.0% of 468 seeded faults in the drone service's in-scope classes and 64.5% of 183 in the editor's, measured on 22 November before any test was written in response. After the six methods written in response the figures are 59.4% of 468 and 77.1% of 175. In the first run about one executed mutant in three survives in the drone service (test strength 66.2%), so a substantial part of the code that is executed is not checked closely enough to detect a wrong operator or a shifted boundary.
 
 Treated as an estimate of residual faults, the scores carry little weight here. The method assumes that seeded faults are detected at the same rate as real ones. With one real defect found in the drone service and none in the editor, the arithmetic gives less than one remaining fault in the first and nothing at all for the second, and neither number means much. The scores are more useful as a map: `RestrictedAreaProvider` is at 8/8, while the geometric predicates that R3 depends on have the most survivors. I set no mutation target on 22 November. A figure chosen after seeing the result would only restate the result.
 

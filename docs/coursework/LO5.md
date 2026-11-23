@@ -27,7 +27,7 @@ One sequential job avoids transferring JARs and sharing mutable fixtures between
 
 [run_suite.py](../../tests/ci/run_suite.py) discovers exact identities and records actual unittest outcomes in an owned worker. Missing/import-invalid/zero/under-minimum discovery, skips, errors, cleanup failures and timeout cannot pass. The supervisor checks the record against the actual worker exit. Fresh output directories protect earlier results.
 
-The [helper controls](../../evidence/coursework/lo53/failure-propagation.json) cover fourteen failure/ownership situations, including skipped tests, collection failure, interruption, timeout and missing Java. These controlled automation checks are separate from the 79-test catalogue and are not SUT defects.
+The [helper controls](../../evidence/coursework/lo53/failure-propagation.json) cover fourteen failure/ownership situations, including skipped tests, collection failure, interruption, timeout and missing Java. These controlled automation checks are separate from the test catalogue and are not SUT defects.
 
 ## Verification results
 
@@ -60,4 +60,4 @@ Selected negative controls show different failure mechanisms:
 
 These are controlled automation tests, not product defects. The saved [helper-control implementation](../../evidence/coursework/lo53/check_failures.py) defines the wrapper inputs and exit checks; its historical `coursework-http-windows/http/cleanup.json` and `owned-processes.json` inputs are not retained, so it cannot independently replay all fourteen controls from this submission. The actual workflow attempts logs and down separately after an attempted container stage. Experiment-driver success does not turn a failed gate into a pass.
 
-Hosted failure injection, cancellation and recovery from runner loss remain unverified. Automation repeats selected tests; it does not supply missing return/cap, runtime coverage, performance or human results.
+Hosted failure injection, cancellation and recovery from runner loss remain unverified. Automation repeats selected tests; it does not supply results that no test produces. The return, runtime-coverage and performance results that were missing on 1 November came from tests and measurements added on 22 November; the response-time script and the mutation profile are run by hand and are not pipeline stages. The search-limit and human results are still missing.

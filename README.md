@@ -19,7 +19,7 @@ The portfolio and self-evaluation are separate submission documents.
 
 ## Test provenance
 
-The catalogue has 79 methods:
+On 1 November the catalogue had 79 methods:
 
 - Two context-load tests came from the original ILP projects.
 - Forty-eight were added during SUT preparation and integration: 38 Java, three Node and seven HTTP methods.

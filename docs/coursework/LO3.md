@@ -1,6 +1,6 @@
 # LO3 Results and evaluation
 
-The catalogue contains 31 V2 Java, 18 V3 Java, three Node, nine reference-calibration, seven preparation-stage HTTP and eleven coursework HTTP methods: 79 identities. Assertions, frames, fault variants and repeated runs are not extra methods.
+On 1 November the catalogue contained 31 V2 Java, 18 V3 Java, three Node, nine reference-calibration, seven preparation-stage HTTP and eleven coursework HTTP methods: 79 identities. Assertions, frames, fault variants and repeated runs are not extra methods. The [22 November additions](#additions-on-22-november-2026) bring it to 101.
 
 The retained [Java XML](../../evidence/coursework/lo31/final-surefire/) records 47 behavioural passes from the final 27 October campaign. That date is taken from the application log timestamps inside the reports' `system-out` (2026-10-27T17:55); the reports carry no suite-level timestamp attribute, and this repository's Git history starts on 1 November, so the date cannot be confirmed from Git. The two original context-load methods are excluded from this count; their XML is not included. The 30 October local workflow records [three Node passes](../../evidence/coursework/lo54/cases/positive/step-09.stdout), [nine calibration passes](../../evidence/coursework/lo54/cases/positive/gates/oracle/summary.json), [seven baseline HTTP passes](../../evidence/coursework/lo54/cases/positive/step-10.stderr) and [eleven coursework HTTP passes](../../evidence/coursework/lo54/cases/positive/gates/coursework-http/summary.json). Detailed HTTP observations below come from the earlier LO2 run. These are historical executions.
 
@@ -90,7 +90,7 @@ The fixed yield campaign consists of the two final Java component verification r
 
 D counts distinct confirmed product-defect discoveries attributable to that campaign. I found none: D=0, E=47, so yield is 0/47. Deliberate 500/503 responses and connection refusals matched negative-test expectations. JVM warnings and build failures before discovery were not product discoveries. Existing cost/move/scheduling limitations were already known.
 
-That means no confirmed discoveries in that campaign, not defect-free software or reliability. Later runs and diagnostics are not added retrospectively. The main remaining limits are the narrow reference, missing return/cap and transport cases, unmeasured runtime structure, undefined L95 and absent human interpretation.
+That means no confirmed discoveries in that campaign, not defect-free software or reliability. Later runs and diagnostics are not added retrospectively. At the end of that campaign the main remaining limits were the narrow reference, missing return/cap and transport cases, unmeasured runtime structure, undefined L95 and absent human interpretation. The [22 November additions](#additions-on-22-november-2026) address the return, transport, runtime-structure and L95 items; the narrow reference, the caps and human interpretation remain.
 
 ## Additions on 22 November 2026
 
