@@ -2,7 +2,7 @@
 
 This repository holds the system I tested for the Software Testing course: the area editor, the drone-delivery service and the React map. It combines the ILP V2 drone project with the V3 editor and frontend project. The planner combines the original ILP restrictions with the areas accepted by the editor. Only limits 0/-1 block its 2D routes.
 
-Repository: Onesoul0606/software-testing-coursework-2026 on GitHub. GitHub Actions run 41258347505 passed all build, test and fixture-based container stages on 1 November 2026 at clean commit 9abc9a4.
+Repository: Onesoul0606/software-testing-coursework-2026 on GitHub. GitHub Actions run 41258347505 passed all build, test and fixture-based container stages on 1 November 2026 at clean commit 9abc9a4. Run 45504897052 passed the same stages with all 101 test methods of the current suite on 24 November 2026 at clean commit 0dc36d2. On the same day a deliberately broken control run, 45505517018, failed at the calibration gate with exit code 1. Its branch was deleted and never merged. The Software Testing LO5 document (5.4) describes both runs.
 
 ## Where things are
 
@@ -13,7 +13,7 @@ Repository: Onesoul0606/software-testing-coursework-2026 on GitHub. GitHub Actio
 
 The portfolio and the self-evaluation are separate submission documents.
 
-The suite has 101 test methods: 63 Java, three Node, nine calibration, seven baseline HTTP and nineteen coursework HTTP. The Software Testing LO3 document (3.1) says where they came from. The hosted run of 1 November covers the 79 methods that existed then. The 22 methods added on 22 November 2026 have only been run locally.
+The suite has 101 test methods: 63 Java, three Node, nine calibration, seven baseline HTTP and nineteen coursework HTTP. The Software Testing LO3 document (3.1) says where they came from. The hosted run of 1 November covers the 79 methods that existed then. The hosted run of 24 November 2026 covers all 101, including the 22 methods added on 22 November.
 
 ## Build and test
 
