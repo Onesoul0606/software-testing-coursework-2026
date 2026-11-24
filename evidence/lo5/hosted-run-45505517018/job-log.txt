@@ -1,0 +1,326 @@
+baseline	Set up job	﻿2026-11-24T22:56:26.4890651Z Current runner version: '2.338.2'
+baseline	Set up job	2026-11-24T22:56:26.4918673Z ##[group]Runner Image Provisioner
+baseline	Set up job	2026-11-24T22:56:26.4919595Z Hosted Compute Agent
+baseline	Set up job	2026-11-24T22:56:26.4920149Z Version: 20261111.635
+baseline	Set up job	2026-11-24T22:56:26.4920886Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+baseline	Set up job	2026-11-24T22:56:26.4921619Z Build Date: 2026-11-11T01:49:01Z
+baseline	Set up job	2026-11-24T22:56:26.4922291Z Worker ID: {c1eef491-e05a-464e-a855-095f03d85383}
+baseline	Set up job	2026-11-24T22:56:26.4922977Z Region: eastus3
+baseline	Set up job	2026-11-24T22:56:26.4923508Z Cloud: Azure
+baseline	Set up job	2026-11-24T22:56:26.4924072Z ##[endgroup]
+baseline	Set up job	2026-11-24T22:56:26.4925394Z ##[group]Operating System
+baseline	Set up job	2026-11-24T22:56:26.4925966Z Ubuntu
+baseline	Set up job	2026-11-24T22:56:26.4926516Z 24.04.5
+baseline	Set up job	2026-11-24T22:56:26.4927004Z LTS
+baseline	Set up job	2026-11-24T22:56:26.4927510Z ##[endgroup]
+baseline	Set up job	2026-11-24T22:56:26.4928427Z ##[group]Runner Image
+baseline	Set up job	2026-11-24T22:56:26.4929064Z Image: ubuntu-24.04
+baseline	Set up job	2026-11-24T22:56:26.4929704Z Version: 20261116.376.1
+baseline	Set up job	2026-11-24T22:56:26.4930722Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261116.376/images/ubuntu/Ubuntu2404-Readme.md
+baseline	Set up job	2026-11-24T22:56:26.4932447Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261116.376
+baseline	Set up job	2026-11-24T22:56:26.4933352Z ##[endgroup]
+baseline	Set up job	2026-11-24T22:56:26.4934421Z ##[group]GITHUB_TOKEN Permissions
+baseline	Set up job	2026-11-24T22:56:26.4936557Z Contents: read
+baseline	Set up job	2026-11-24T22:56:26.4937193Z Metadata: read
+baseline	Set up job	2026-11-24T22:56:26.4937994Z ##[endgroup]
+baseline	Set up job	2026-11-24T22:56:26.4940203Z Secret source: Actions
+baseline	Set up job	2026-11-24T22:56:26.4941117Z Cache mode: write
+baseline	Set up job	2026-11-24T22:56:26.4942112Z Prepare workflow directory
+baseline	Set up job	2026-11-24T22:56:26.5375070Z Prepare all required actions
+baseline	Set up job	2026-11-24T22:56:26.5444717Z Getting action download info
+baseline	Set up job	2026-11-24T22:56:26.8250613Z Download action repository 'actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8' (SHA:08c6903cd8c0fde910a37f88322edcfb5dd907a8)
+baseline	Set up job	2026-11-24T22:56:27.0154832Z Download action repository 'actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165' (SHA:dded0888837ed1f317902acf8a20df0ad188d165)
+baseline	Set up job	2026-11-24T22:56:28.0108217Z Download action repository 'actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903' (SHA:2028fbc5c25fe9cf00d9f06a71cc4710d4507903)
+baseline	Set up job	2026-11-24T22:56:28.2252450Z Download action repository 'actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c' (SHA:e797f83bcb11b83ae66e0230d6156d7c80228e7c)
+baseline	Set up job	2026-11-24T22:56:28.4391022Z Download action repository 'actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f' (SHA:b7c566a772e6b6bfb58ed0dc250532a479d7789f)
+baseline	Set up job	2026-11-24T22:56:28.7848657Z Complete job name: baseline
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	﻿2026-11-24T22:56:28.8749437Z ##[group]Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8750879Z with:
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8751679Z   persist-credentials: false
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8752606Z   fetch-depth: 1
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8753490Z   repository: Onesoul0606/software-testing-coursework-2026
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8758498Z   token: ***
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8759304Z   ssh-strict: true
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8760084Z   ssh-user: git
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8760844Z   clean: true
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8761640Z   sparse-checkout-cone-mode: true
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8762450Z   fetch-tags: false
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8763240Z   show-progress: true
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8764009Z   lfs: false
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8764750Z   submodules: false
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8765575Z   set-safe-directory: true
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:28.8766641Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.1838012Z Syncing repository: Onesoul0606/software-testing-coursework-2026
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.1842186Z ##[group]Getting Git version info
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.1844735Z Working directory is '/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026'
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.1848702Z [command]/usr/bin/git version
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.1950938Z git version 2.56.1
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.1985918Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2011296Z Temporarily overriding HOME='/home/runner/work/_temp/3902c7a7-8ec1-48d3-afe8-b43b4b014f9d' before making global git config changes
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2014353Z Adding repository directory to the temporary git global config as a safe directory
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2017939Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2121760Z Deleting the contents of '/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026'
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2125036Z ##[group]Initializing the repository
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2131010Z [command]/usr/bin/git init /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2299268Z hint: Using 'master' as the name for the initial branch. This default branch name
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2316093Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2322769Z hint: to use in all of your new repositories, which will suppress this warning,
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2349086Z hint: call:
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2352378Z hint:
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2354491Z hint: 	git config --global init.defaultBranch <name>
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2356782Z hint:
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2359032Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2361874Z hint: 'development'. The just-created branch can be renamed via this command:
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2367257Z hint:
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2369342Z hint: 	git branch -m <name>
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2371859Z hint:
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2373655Z hint: Disable this message with "git config set advice.defaultBranchName false"
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2392856Z Initialized empty Git repository in /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.git/
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2402019Z [command]/usr/bin/git remote add origin https://github.com/Onesoul0606/software-testing-coursework-2026
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2414586Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2416848Z ##[group]Disabling automatic garbage collection
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2418837Z [command]/usr/bin/git config --local gc.auto 0
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2486928Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2489516Z ##[group]Setting up auth
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2491058Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.2545250Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.3050115Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.3072087Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.3289464Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.3353454Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.3366488Z ##[group]Fetching the repository
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.3383139Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +06f018f54e5830c24e9c6e8e1aac13b804564ba1:refs/remotes/origin/ci-negative-control
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7791903Z From https://github.com/Onesoul0606/software-testing-coursework-2026
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7805961Z  * [new ref]         06f018f54e5830c24e9c6e8e1aac13b804564ba1 -> origin/ci-negative-control
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7823722Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7825898Z ##[group]Determining the checkout info
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7828492Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7833119Z [command]/usr/bin/git sparse-checkout disable
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7882122Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7921152Z ##[group]Checking out the ref
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.7926031Z [command]/usr/bin/git checkout --progress --force -B ci-negative-control refs/remotes/origin/ci-negative-control
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8146265Z Switched to a new branch 'ci-negative-control'
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8153383Z branch 'ci-negative-control' set up to track 'origin/ci-negative-control'.
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8178003Z ##[endgroup]
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8223014Z [command]/usr/bin/git log -1 --format=%H
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8253902Z 06f018f54e5830c24e9c6e8e1aac13b804564ba1
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8266387Z ##[group]Removing auth
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8271158Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8308059Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8514637Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8535481Z http.https://github.com/.extraheader
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8547262Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8586804Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+baseline	Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:29.8881366Z ##[endgroup]
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	﻿2026-11-24T22:56:29.9272385Z ##[group]Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9273686Z with:
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9274233Z   distribution: temurin
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9274946Z   java-version: 21
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9275598Z   cache: maven
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9278254Z   cache-dependency-path: drone-service/pom.xml
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	area-editor-service/pom.xml
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	drone-service/.mvn/wrapper/maven-wrapper.properties
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	area-editor-service/.mvn/wrapper/maven-wrapper.properties
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9281147Z   java-package: jdk
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9281771Z   check-latest: false
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9282489Z   server-id: github
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9283127Z   server-username: GITHUB_ACTOR
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9283893Z   server-password: GITHUB_TOKEN
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9284711Z   overwrite-settings: true
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9285399Z   job-status: success
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9293158Z   token: ***
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:29.9293772Z ##[endgroup]
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1010575Z ##[group]Installed distributions
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1229065Z Resolved Java 21.0.13+9 from tool-cache
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1231434Z Setting Java 21.0.13+9 as the default
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1246246Z (node:2114) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1249880Z Creating toolchains.xml for JDK version 21 from temurin
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1271074Z (Use `node --trace-deprecation ...` to show where the warning was created)
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1369022Z Writing to /home/runner/.m2/toolchains.xml
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1370412Z 
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1370986Z Java configuration:
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1372830Z   Distribution: temurin
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1374094Z   Version: 21.0.13+9
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1375774Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1377376Z 
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1379148Z ##[endgroup]
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1400494Z Creating settings.xml with server-id: github
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.1430004Z Writing to /home/runner/.m2/settings.xml
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.3880832Z Cache hit for: setup-java-Linux-x64-maven-02d1171f069c14df9dd1f2380391a4b001c43a98981863d6ad9b118cdda8703f
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:30.4010646Z (node:2114) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:31.2072127Z Received 78745255 of 78745255 (100.0%), 104.2 MBs/sec
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:31.2089973Z Cache Size: ~75 MB (78745255 B)
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:31.2161755Z [command]/usr/bin/tar -xf /home/runner/work/_temp/cfe96ab8-3672-47d6-9428-7518d6755fa5/cache.tzst -P -C /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026 --use-compress-program unzstd
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:31.4688475Z Cache restored successfully
+baseline	Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:31.4730454Z Cache restored from key: setup-java-Linux-x64-maven-02d1171f069c14df9dd1f2380391a4b001c43a98981863d6ad9b118cdda8703f
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	﻿2026-11-24T22:56:31.5102811Z ##[group]Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5103572Z with:
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5103878Z   node-version: 22
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5104177Z   cache: npm
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5104572Z   cache-dependency-path: frontend/package-lock.json
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5105014Z   always-auth: false
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5105399Z   check-latest: false
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5107901Z   token: ***
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5108289Z   package-manager-cache: true
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5108646Z env:
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5109088Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5109731Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.5110234Z ##[endgroup]
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.6690550Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.6692337Z (node:2140) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.6694321Z (Use `node --trace-deprecation ...` to show where the warning was created)
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:31.6695925Z ##[group]Environment details
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.1894619Z node: v22.23.5
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.1930291Z npm: 10.9.9
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.1933959Z yarn: 1.22.22
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.1935062Z ##[endgroup]
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.1935978Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.3449153Z /home/runner/.npm
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.4971112Z (node:2140) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.4976677Z Cache hit for: node-cache-Linux-x64-npm-29d8f40c8dc0bb067cab0717bd49a0b1e0a81637b3e4657243b676dd52847634
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.8234154Z Received 22086304 of 22086304 (100.0%), 83.9 MBs/sec
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.8235791Z Cache Size: ~21 MB (22086304 B)
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.8294848Z [command]/usr/bin/tar -xf /home/runner/work/_temp/c3b9984d-696d-4a0a-8cc6-263d9d0d0c42/cache.tzst -P -C /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026 --use-compress-program unzstd
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.8914291Z Cache restored successfully
+baseline	Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903	2026-11-24T22:56:32.8927418Z Cache restored from key: node-cache-Linux-x64-npm-29d8f40c8dc0bb067cab0717bd49a0b1e0a81637b3e4657243b676dd52847634
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	﻿2026-11-24T22:56:32.9125472Z ##[group]Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9125950Z with:
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9126335Z   python-version: 3.11
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9126657Z   check-latest: false
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9129108Z   token: ***
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9129427Z   update-environment: true
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9129846Z   allow-prereleases: false
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9130177Z   freethreaded: false
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9130539Z env:
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9130940Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9131495Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:32.9132007Z ##[endgroup]
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:33.0558843Z ##[group]Installed versions
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:33.2263227Z (node:2187) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:33.2282752Z Successfully set up CPython (3.11.18)
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:33.2288428Z (Use `node --trace-deprecation ...` to show where the warning was created)
+baseline	Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c	2026-11-24T22:56:33.2289383Z ##[endgroup]
+baseline	Record checkout and toolchain identity	﻿2026-11-24T22:56:33.4805089Z ##[group]Run mkdir -p .build/ci
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4805571Z ^[[36;1mmkdir -p .build/ci^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4805911Z ^[[36;1m{^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4806522Z ^[[36;1m  printf 'event=%s\nrun=%s\nattempt=%s\nevent_sha=%s\n' "$GITHUB_EVENT_NAME" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$GITHUB_SHA"^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4807502Z ^[[36;1m  git rev-parse HEAD^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4807988Z ^[[36;1m  git status --porcelain^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4808360Z ^[[36;1m  uname -a^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4808656Z ^[[36;1m  java -version^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4808904Z ^[[36;1m  node --version^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4809154Z ^[[36;1m  npm --version^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4809404Z ^[[36;1m  python --version^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4809796Z ^[[36;1m  sh drone-service/mvnw -f drone-service/pom.xml --batch-mode --version^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4810366Z ^[[36;1m  sh area-editor-service/mvnw -f area-editor-service/pom.xml --batch-mode --version^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4810806Z ^[[36;1m  docker compose version^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4811133Z ^[[36;1m} > .build/ci/identity.txt 2>&1^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.4812032Z ^[[36;1msha256sum drone-service/pom.xml area-editor-service/pom.xml drone-service/.mvn/wrapper/maven-wrapper.properties area-editor-service/.mvn/wrapper/maven-wrapper.properties frontend/package-lock.json > .build/ci/config.sha256^[[0m
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8402014Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8402404Z env:
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8402730Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8403206Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8403640Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8404065Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8404474Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8404855Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8405251Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8405628Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+baseline	Record checkout and toolchain identity	2026-11-24T22:56:33.8405969Z ##[endgroup]
+baseline	Independent oracle calibration	﻿2026-11-24T22:56:37.3640055Z ##[group]Run python -B tests/ci/run_suite.py --suite oracle --timeout 60 --output ".build/ci/lo53/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/oracle"
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3640978Z ^[[36;1mpython -B tests/ci/run_suite.py --suite oracle --timeout 60 --output ".build/ci/lo53/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}/oracle"^[[0m
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3655763Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3656106Z env:
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3656430Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3656908Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3657350Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3658068Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3658488Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3658873Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3659302Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3659678Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+baseline	Independent oracle calibration	2026-11-24T22:56:37.3660007Z ##[endgroup]
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6171119Z test_adjacent_binary64_clearance_is_unresolved_not_safe (test_route_reference.RectangleReferenceTests.test_adjacent_binary64_clearance_is_unresolved_not_safe) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6190260Z test_analytic_crossing_interval_and_disjoint_control (test_route_reference.RectangleReferenceTests.test_analytic_crossing_interval_and_disjoint_control) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6192548Z test_inclusive_contact_directions_and_zero_length (test_route_reference.RectangleReferenceTests.test_inclusive_contact_directions_and_zero_length) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6194787Z test_rejects_invalid_and_nonrectangular_domain (test_route_reference.RectangleReferenceTests.test_rejects_invalid_and_nonrectangular_domain) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6197263Z test_safe_structured_route_keeps_hover_and_return_observations (test_route_reference.RectangleReferenceTests.test_safe_structured_route_keeps_hover_and_return_observations) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6199534Z test_separate_entries_are_not_concatenated_and_empty_is_not_success (test_route_reference.RectangleReferenceTests.test_separate_entries_are_not_concatenated_and_empty_is_not_success) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6201424Z test_strict_depot_threshold_and_remaining_connection (test_route_reference.RectangleReferenceTests.test_strict_depot_threshold_and_remaining_connection) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6203283Z test_thin_positive_area_crossing_with_both_endpoints_outside (test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside) ... FAIL
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6205473Z test_unsafe_later_segment_delivery_entry_and_return_are_detected (test_route_reference.RectangleReferenceTests.test_unsafe_later_segment_delivery_entry_and_return_are_detected) ... ok
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6206641Z 
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6207091Z ======================================================================
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6208860Z FAIL: test_thin_positive_area_crossing_with_both_endpoints_outside (test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside)
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6210399Z ----------------------------------------------------------------------
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6211162Z Traceback (most recent call last):
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6213094Z   File "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/integration/test_route_reference.py", line 44, in test_thin_positive_area_crossing_with_both_endpoints_outside
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6215253Z     self.assertEqual(SAFE, classify((-1, 0), (1, 0), thin)[0])
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6216075Z AssertionError: 'SAFE' != 'UNSAFE'
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6216776Z - SAFE
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6217299Z + UNSAFE
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6218129Z ? ++
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6218489Z 
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6218626Z 
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6219507Z ----------------------------------------------------------------------
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6220243Z Ran 9 tests in 0.013s
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6220695Z 
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6221040Z FAILED (failures=1)
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6229690Z {"suite": "oracle", "status": "TEST_FAILURE", "worker_exit": 1, "gate_exit": 1, "output": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.build/ci/lo53/45505517018-1/oracle"}
+baseline	Independent oracle calibration	2026-11-24T22:56:37.6299333Z ##[error]Process completed with exit code 1.
+baseline	Retain available diagnostics	﻿2026-11-24T22:56:37.6424669Z ##[group]Run actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6425089Z with:
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6425319Z   name: ci-diagnostics-45505517018-1
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6426411Z   path: .build/ci/*.txt
+baseline	Retain available diagnostics	.build/ci/*.sha256
+baseline	Retain available diagnostics	.build/ci/*.log
+baseline	Retain available diagnostics	.build/integration-*.log
+baseline	Retain available diagnostics	.build/ci/lo53/45505517018-1/
+baseline	Retain available diagnostics	drone-service/target/surefire-reports/*.xml
+baseline	Retain available diagnostics	drone-service/target/surefire-reports/*.txt
+baseline	Retain available diagnostics	area-editor-service/target/surefire-reports/*.xml
+baseline	Retain available diagnostics	area-editor-service/target/surefire-reports/*.txt
+baseline	Retain available diagnostics	
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6427504Z   include-hidden-files: true
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6428008Z   if-no-files-found: error
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6428262Z   retention-days: 90
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6428491Z   compression-level: 6
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6428730Z   overwrite: false
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6429094Z env:
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6429429Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6429901Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6430401Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6430837Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6431251Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6431669Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6432087Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6432588Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+baseline	Retain available diagnostics	2026-11-24T22:56:37.6432919Z ##[endgroup]
+baseline	Retain available diagnostics	2026-11-24T22:56:37.8288926Z Multiple search paths detected. Calculating the least common ancestor of all paths
+baseline	Retain available diagnostics	2026-11-24T22:56:37.8304680Z The least common ancestor is /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026. This will be the root directory of the artifact
+baseline	Retain available diagnostics	2026-11-24T22:56:37.8306741Z With the provided path, there will be 8 files uploaded
+baseline	Retain available diagnostics	2026-11-24T22:56:37.8307953Z Artifact name is valid!
+baseline	Retain available diagnostics	2026-11-24T22:56:37.8308593Z Root directory input is valid!
+baseline	Retain available diagnostics	2026-11-24T22:56:38.0878723Z Beginning upload of artifact content to blob storage
+baseline	Retain available diagnostics	2026-11-24T22:56:38.2357378Z Uploaded bytes 6612
+baseline	Retain available diagnostics	2026-11-24T22:56:38.2668673Z Finished uploading artifact content to blob storage!
+baseline	Retain available diagnostics	2026-11-24T22:56:38.2691655Z SHA256 digest of uploaded artifact zip is a0e543029647240e310d527243c0a68d6090046fc78528b4c46e2854404f2dbd
+baseline	Retain available diagnostics	2026-11-24T22:56:38.2698406Z Finalizing artifact upload
+baseline	Retain available diagnostics	2026-11-24T22:56:38.6935043Z Artifact ci-diagnostics-45505517018-1.zip successfully finalized. Artifact ID 14972408578
+baseline	Retain available diagnostics	2026-11-24T22:56:38.6936667Z Artifact ci-diagnostics-45505517018-1 has been successfully uploaded! Final size is 6612 bytes. Artifact ID is 14972408578
+baseline	Retain available diagnostics	2026-11-24T22:56:38.6941781Z Artifact download URL: https://github.com/Onesoul0606/software-testing-coursework-2026/actions/runs/45505517018/artifacts/14972408578
+baseline	Post Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	﻿2026-11-24T22:56:38.7232863Z Post job cleanup.
+baseline	Post Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:38.8655904Z (node:2590) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+baseline	Post Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165	2026-11-24T22:56:38.8657725Z (Use `node --trace-deprecation ...` to show where the warning was created)
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	﻿2026-11-24T22:56:38.8889117Z Post job cleanup.
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0301524Z [command]/usr/bin/git version
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0372822Z git version 2.56.1
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0450604Z Temporarily overriding HOME='/home/runner/work/_temp/16398000-0c15-4aff-9b09-56b5990d5070' before making global git config changes
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0451904Z Adding repository directory to the temporary git global config as a safe directory
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0453262Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0515039Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0609462Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.0990991Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+baseline	Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8	2026-11-24T22:56:39.1080875Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+baseline	Complete job	﻿2026-11-24T22:56:39.1612687Z Cleaning up orphan processes

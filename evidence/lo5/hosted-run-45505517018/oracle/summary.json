@@ -1,0 +1,150 @@
+{
+  "schema": "st-unittest-gate-v1",
+  "suite": "oracle",
+  "run_id": "oracle",
+  "started_utc": "2026-11-24T22:56:37.494560+00:00",
+  "finished_utc": "2026-11-24T22:56:37.614452+00:00",
+  "elapsed_seconds": 0.1198889350000023,
+  "git": {
+    "head": {
+      "exit": 0,
+      "value": "06f018f54e5830c24e9c6e8e1aac13b804564ba1\n"
+    },
+    "status": {
+      "exit": 0,
+      "value": ""
+    }
+  },
+  "command": [
+    "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python",
+    "-B",
+    "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/ci/run_suite.py",
+    "--suite",
+    "oracle",
+    "--output",
+    "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.build/ci/lo53/45505517018-1/oracle",
+    "--timeout",
+    "60",
+    "--worker"
+  ],
+  "worker_pid": 2576,
+  "worker_exit": 1,
+  "gate_exit": 1,
+  "status": "TEST_FAILURE",
+  "boundary": null,
+  "forced_cleanup": null,
+  "evidence_error": null,
+  "runner": {
+    "status": "TEST_FAILURE",
+    "gate_exit_code": 1,
+    "started_utc": "2026-11-24T22:56:37.586742+00:00",
+    "finished_utc": "2026-11-24T22:56:37.600121+00:00",
+    "discovery": {
+      "pattern": "test_route_reference.py",
+      "minimum_tests": 9,
+      "discovered": 9,
+      "inventory": [
+        "test_route_reference.RectangleReferenceTests.test_adjacent_binary64_clearance_is_unresolved_not_safe",
+        "test_route_reference.RectangleReferenceTests.test_analytic_crossing_interval_and_disjoint_control",
+        "test_route_reference.RectangleReferenceTests.test_inclusive_contact_directions_and_zero_length",
+        "test_route_reference.RectangleReferenceTests.test_rejects_invalid_and_nonrectangular_domain",
+        "test_route_reference.RectangleReferenceTests.test_safe_structured_route_keeps_hover_and_return_observations",
+        "test_route_reference.RectangleReferenceTests.test_separate_entries_are_not_concatenated_and_empty_is_not_success",
+        "test_route_reference.RectangleReferenceTests.test_strict_depot_threshold_and_remaining_connection",
+        "test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside",
+        "test_route_reference.RectangleReferenceTests.test_unsafe_later_segment_delivery_entry_and_return_are_detected"
+      ],
+      "import_errors": []
+    },
+    "counts": {
+      "discovered": 9,
+      "started": 9,
+      "executed_non_skipped": 9,
+      "passed": 8,
+      "failed": 1,
+      "errored": 0,
+      "skipped": 0,
+      "unfinished": 0,
+      "unittest_failure_events": 1,
+      "unittest_error_events": 0,
+      "unittest_skip_events": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0
+    },
+    "methods": {
+      "test_route_reference.RectangleReferenceTests.test_adjacent_binary64_clearance_is_unresolved_not_safe": {
+        "started_utc": "2026-11-24T22:56:37.586863+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.587403+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_analytic_crossing_interval_and_disjoint_control": {
+        "started_utc": "2026-11-24T22:56:37.587431+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.587853+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_inclusive_contact_directions_and_zero_length": {
+        "started_utc": "2026-11-24T22:56:37.587871+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.589001+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_rejects_invalid_and_nonrectangular_domain": {
+        "started_utc": "2026-11-24T22:56:37.589030+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.589218+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_safe_structured_route_keeps_hover_and_return_observations": {
+        "started_utc": "2026-11-24T22:56:37.589235+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.591003+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_separate_entries_are_not_concatenated_and_empty_is_not_success": {
+        "started_utc": "2026-11-24T22:56:37.591032+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.592382+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_strict_depot_threshold_and_remaining_connection": {
+        "started_utc": "2026-11-24T22:56:37.592401+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.593590+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside": {
+        "started_utc": "2026-11-24T22:56:37.593612+00:00",
+        "outcome": "failed",
+        "finished_utc": "2026-11-24T22:56:37.594923+00:00"
+      },
+      "test_route_reference.RectangleReferenceTests.test_unsafe_later_segment_delivery_entry_and_return_are_detected": {
+        "started_utc": "2026-11-24T22:56:37.594943+00:00",
+        "outcome": "passed",
+        "finished_utc": "2026-11-24T22:56:37.600011+00:00"
+      }
+    },
+    "subtest_events": [],
+    "failures": [
+      [
+        "test_route_reference.RectangleReferenceTests.test_thin_positive_area_crossing_with_both_endpoints_outside",
+        "Traceback (most recent call last):\n  File \"/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/tests/integration/test_route_reference.py\", line 44, in test_thin_positive_area_crossing_with_both_endpoints_outside\n    self.assertEqual(SAFE, classify((-1, 0), (1, 0), thin)[0])\nAssertionError: 'SAFE' != 'UNSAFE'\n- SAFE\n+ UNSAFE\n? ++\n\n"
+      ]
+    ],
+    "errors": [],
+    "skips": [],
+    "extra_cleanup_errors": []
+  },
+  "raw_logs": {
+    "stdout.log": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.build/ci/lo53/45505517018-1/oracle/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr.log": {
+      "path": "/home/runner/work/software-testing-coursework-2026/software-testing-coursework-2026/.build/ci/lo53/45505517018-1/oracle/stderr.log",
+      "bytes": 2317,
+      "sha256": "c2d5684649c732793953384557b4407d64fb722fd68d6825489df6cc6d6f80f9"
+    }
+  },
+  "execution_context": {
+    "declared_github_actions": true,
+    "github_run_id": "45505517018",
+    "github_run_attempt": "1",
+    "github_sha": "06f018f54e5830c24e9c6e8e1aac13b804564ba1"
+  }
+}

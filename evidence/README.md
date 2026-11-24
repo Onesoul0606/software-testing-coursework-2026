@@ -19,6 +19,8 @@ Recorded results that the documents in `docs/` refer to. A record is filed under
 - `lo5/failure-propagation/`: thirteen controlled failure cases and one passing control of `tests/ci/run_suite.py` with their exit codes, and the script that ran them. LO5 (5.3). 30 October 2026 according to the run folder name in the data.
 - `lo5/pipeline-replays/`: three local replays of the workflow's shell blocks. LO3 (3.3) and LO5 (5.4). Run through Git Bash on Windows. 30 October 2026.
 - `lo5/hosted-run-41258347505/`: eight files copied unchanged from the artifact of GitHub Actions run 41258347505, which checked out commit 9abc9a4. LO5 (5.4). 1 November 2026.
+- `lo5/hosted-run-45504897052/`: the passing GitHub Actions run 45504897052 of all 101 test methods at commit 0dc36d2, with the `gh run view` output, the run metadata, the complete job log and the same eight artifact files, all unchanged. LO5 (5.4). 24 November 2026.
+- `lo5/hosted-run-45505517018/`: the deliberately failing control run 45505517018 at commit 06f018f, with the `gh run view` output, the run metadata, the complete job log, three artifact files and the message and diff of the control commit, which was on a branch that was deleted after the run and never merged. LO5 (5.4). 24 November 2026.
 
 Sub-criteria 1.4, 2.2 and 4.4 are analysis in the LO notes and have no result files.
 

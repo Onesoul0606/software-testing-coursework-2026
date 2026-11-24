@@ -1,0 +1,37 @@
+
+X ci-negative-control Build and test · 45505517018
+Triggered via push less than a minute ago
+
+JOBS
+X baseline in 16s (ID 138839591167)
+  ✓ Set up job
+  ✓ Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+  ✓ Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165
+  ✓ Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
+  ✓ Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+  ✓ Record checkout and toolchain identity
+  X Independent oracle calibration
+  - V2 build and tests
+  - V3 build and tests
+  - Frontend build, lint and tests
+  - Inherited real-service integration
+  - Coursework actual-process HTTP tests
+  - Build and verify container deployment (fixture ILP)
+  - Container logs and cleanup
+  ✓ Retain available diagnostics
+  - Post Run actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+  - Post Run actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
+  ✓ Post Run actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165
+  ✓ Post Run actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+  ✓ Complete job
+
+ANNOTATIONS
+X Process completed with exit code 1.
+baseline: .github#41
+
+
+ARTIFACTS
+ci-diagnostics-45505517018-1
+
+To see what failed, try: gh run view 45505517018 --log-failed
+View this run on GitHub: https://github.com/Onesoul0606/software-testing-coursework-2026/actions/runs/45505517018

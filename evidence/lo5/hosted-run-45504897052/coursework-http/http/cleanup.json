@@ -1,0 +1,29 @@
+{
+  "processes": [
+    {
+      "pid": 3346,
+      "exit_code": 143
+    },
+    {
+      "pid": 3384,
+      "exit_code": 143
+    },
+    {
+      "pid": 3423,
+      "exit_code": 143
+    },
+    {
+      "pid": 3534,
+      "exit_code": 143
+    }
+  ],
+  "server_threads_alive": [
+    false,
+    false
+  ],
+  "active_requests": [
+    0,
+    0
+  ],
+  "errors": []
+}

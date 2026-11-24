@@ -1,0 +1,43 @@
+commit 06f018f54e5830c24e9c6e8e1aac13b804564ba1
+parent 0dc36d287ce81a74c42f92308a02330658ae52d4
+branch ci-negative-control (deleted after the run; never merged)
+
+Deliberate negative control: break one calibration assertion (do not merge)
+
+This commit is a deliberate negative control for the CI pipeline. It is
+expected to fail and must never be merged into main.
+
+test_thin_positive_area_crossing_with_both_endpoints_outside in
+tests/integration/test_route_reference.py now expects SAFE where the
+reference correctly answers UNSAFE, so the calibration gate must fail.
+
+The workflow only starts on pushes to main and st-coursework, so this
+branch adds its own name to the push filter. Nothing else is changed.
+
+
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+index 97db6f4..313c37b 100644
+--- a/.github/workflows/ci.yml
++++ b/.github/workflows/ci.yml
+@@ -1,7 +1,7 @@
+ name: Build and test
+ on:
+   push:
+-    branches: [main, st-coursework]
++    branches: [main, st-coursework, ci-negative-control]
+   pull_request:
+ permissions:
+   contents: read
+diff --git a/tests/integration/test_route_reference.py b/tests/integration/test_route_reference.py
+index 754a6b9..3837868 100644
+--- a/tests/integration/test_route_reference.py
++++ b/tests/integration/test_route_reference.py
+@@ -41,7 +41,7 @@ class RectangleReferenceTests(unittest.TestCase):
+ 
+     def test_thin_positive_area_crossing_with_both_endpoints_outside(self):
+         thin = Rectangle("thin", 0, Fraction(-1, 16), Fraction(1, 65536), Fraction(1, 16))
+-        self.assertEqual(UNSAFE, classify((-1, 0), (1, 0), thin)[0])
++        self.assertEqual(SAFE, classify((-1, 0), (1, 0), thin)[0])
+ 
+     def test_adjacent_binary64_clearance_is_unresolved_not_safe(self):
+         y = Decimal(str(math.nextafter(1.0, math.inf)))
