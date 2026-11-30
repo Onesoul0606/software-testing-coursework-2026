@@ -10,8 +10,8 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.*;
 
 /**
- * R1 polygon validity cases that the first tests left out (added 22 November 2026).
- * Each case was chosen after mutation testing showed that no existing test distinguished it.
+ * R1 polygon validity cases beyond the triangles in ValidationTests.
+ * Each case was chosen because mutation testing showed that no other test distinguished it.
  */
 class PolygonValidityTests {
     private final ValidationService validation = new ValidationService();

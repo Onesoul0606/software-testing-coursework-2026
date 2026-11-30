@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-/** Tests written from the LO5.1 review findings (added 22 November 2026); see docs/Software_Testing_LO5.pdf (5.1). */
+/** Tests written from the LO5.1 review findings; see docs/Software_Testing_LO5.pdf (5.1). */
 class ReviewFindingTests {
     private final IlpRestClient ilp = mock(IlpRestClient.class);
     private final RestrictedAreaProvider areas = mock(RestrictedAreaProvider.class);

@@ -58,7 +58,7 @@ def resolve_java():
             'settings': settings.stderr, 'notes': notes}
 
 
-# Failed-return scenario (added 22 November 2026): the delivery point lies inside a cup of thin no-fly walls.
+# Failed-return scenario: the delivery point lies inside a cup of thin no-fly walls.
 # The approach waypoint is reachable in six moves (one at 67.5 degrees, five due east) and sees the delivery
 # point through a slit in the top wall. See FailedReturnTests.java for the same construction at Integration level.
 MOVE = 0.00015
@@ -534,7 +534,7 @@ class CourseworkRouteTests(unittest.TestCase):
             self.ilp.release.set()
         self.capture('body-released-in-finally-after-public-refusal')
 
-    # ---- Added 22 November 2026: the five route scenarios and three fault cells missing from the first suite ----
+    # ---- Route scenarios: bounded zone, blocked start and target, exact contact, failed return. Fault cells: refused connections, editor held-body timeout ----
 
     def test_cw_bounded_zone_across_the_direct_route_does_not_block(self):
         baseline = self.safe()

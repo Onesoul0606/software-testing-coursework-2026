@@ -26,7 +26,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 
-/** R7 error catalogue for the planner: failure classes E10-E12 (added 22 November 2026). */
+/** R7 error catalogue for the planner: failure classes E10-E12. */
 class ErrorCatalogueTests {
     /** Raw exception detail: a stack frame, an exception type or a Java/Spring/application package name. */
     private static final Pattern LEAK = Pattern.compile(

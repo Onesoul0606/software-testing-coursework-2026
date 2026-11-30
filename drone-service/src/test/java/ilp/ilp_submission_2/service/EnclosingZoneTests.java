@@ -18,8 +18,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 /**
- * R3: a route that lies wholly inside one no-fly zone crosses none of its edges (added 22 November 2026).
- * Mutation testing showed that the earlier blocked-start and blocked-target tests would still pass if the
+ * R3: a route that lies wholly inside one no-fly zone crosses none of its edges.
+ * Mutation testing showed that the blocked-start and blocked-target tests would still pass if the
  * point-in-zone check were removed, because in those cases the edge-crossing check alone blocks the route.
  */
 class EnclosingZoneTests {

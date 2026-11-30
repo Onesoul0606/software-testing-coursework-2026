@@ -254,7 +254,7 @@ class CourseworkTechniqueTests {
         for (Command command : commands) model.execute(command);
     }
 
-    /** Added 22 November 2026: the four transitions the first trace left out (M10, M12, M13, M15). */
+    /** The four transitions the other trace leaves out (M10, M12, M13, M15). */
     @Test void independentCrudModelCoversRemainingNoFlyAndBoundedTransitions() throws Exception {
         var model = new CrudModel();
         var commands = List.of(

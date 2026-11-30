@@ -26,7 +26,7 @@ import java.util.regex.Pattern;
 import static org.junit.jupiter.api.Assertions.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 
-/** R7 error catalogue for the editor: failure classes E1-E9 (added 22 November 2026). */
+/** R7 error catalogue for the editor: failure classes E1-E9. */
 @SpringBootTest
 @AutoConfigureMockMvc
 class ErrorCatalogueTests {

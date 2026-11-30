@@ -29,7 +29,7 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
 /**
- * Route scenario "safe outward leg followed by a failed return" (added 22 November 2026).
+ * Route scenario "safe outward leg followed by a failed return".
  *
  * The delivery point sits inside a cup of thin no-fly walls with one slit. A waypoint outside the cup can see the
  * delivery point through the slit, so the outward leg can finish. From the delivery point every one of the sixteen
